@@ -2,11 +2,11 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1f3f7a">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="German-Learning-App-Icon-192.png">
-<link rel="apple-touch-icon" href="German-Learning-App-Icon-192.png">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+
 <title>تعلّم الألماني</title>
 <style>
 :root{--g:#1f3f7a;--g2:#2d5aa8;--gold:#e08a2e;--bg:#f2f5fb;--card:#fff;--tx:#1c2433;--mut:#66728a;--bad:#c0392b;--ok:#1e8e4e;--line:#dbe2ef}
@@ -50,7 +50,7 @@ th{font-size:13px;color:var(--mut);font-weight:600}
 .fb.ok{background:#e6f6ec;color:#14673a}.fb.bad{background:#fdebe8;color:#8e2418}
 .tiles{display:flex;flex-wrap:wrap;gap:8px;direction:ltr;min-height:52px;padding:8px;border-radius:12px}
 .tiles.ans{border-bottom:2px solid var(--line);background:#fff;margin-bottom:8px}
-.tile{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;font-size:19px;font-weight:600;color:var(--tx)}
+.tile{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;font-size:19px;font-weight:600;color:var(--tx);font-family:"Trebuchet MS","Fira Sans",Roboto,"Segoe UI",Arial,sans-serif;direction:ltr}
 .bub{max-width:85%;padding:10px 12px;border-radius:14px;margin:8px 0;direction:ltr;text-align:left}
 .bub.o{background:#fff;border:1px solid var(--line);margin-right:auto}
 .bub.m{background:#dbe6f7;margin-left:auto}
@@ -67,7 +67,7 @@ nav.bar a{flex:1;text-align:center;padding:9px 0 7px;color:var(--mut);text-decor
 nav.bar a b{display:block;font-size:21px}
 nav.bar a.on{color:var(--g);font-weight:700}
 </style>
-</head>
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"></head>
 <body>
 <div id="app"></div>
 <nav class="bar" id="nav"></nav>
@@ -171,7 +171,7 @@ const UNITS = [
  <tr><td><span class="de">er / sie / es ist</span></td><td>هو / هي</td><td><span class="de">sie sind</span></td><td>هم</td></tr>
  <tr><td colspan="2"></td><td><span class="de">Sie sind</span></td><td>حضرتك (رسمي)</td></tr></table>
  <p>الجمل الأساسية لتعريف نفسك: <span class="de">Ich heiße …</span> (اسمي)، <span class="de">Ich komme aus …</span> (أنا من)، <span class="de">Ich wohne in …</span> (بسكن في)، <span class="de">Ich bin … Jahre alt</span> (عمري).</p>
- <div class="note">مفيش في الألماني جملة "أنا اسمي" بالفعل sein. بنقول <span class="de">Ich heiße Ali</span> مش <span class="de">Ich bin heiße</span>.</div>`,
+ <div class="note">مفيش في الألماني جملة "أنا اسمي" بالفعل <span class="de">sein</span>. بنقول <span class="de">Ich heiße Ali</span> مش <span class="de">Ich bin heiße</span>.</div>`,
  ex:{de:"Ich komme aus Ägypten. Ich wohne in Kairo.",ar:"أنا من مصر. بسكن في القاهرة."},
  words:[W("ich","أنا"),W("du","أنت"),W("er","هو"),W("sie","هي (أو هم)"),W("wir","احنا"),W("ihr","أنتم"),W("heißen","اسمه (فعل)"),W("Ägypten","مصر"),W("Kairo","القاهرة"),W("müde","تعبان"),W("hier","هنا"),W("sehr","جدًا")],
  phrases:[["Ich heiße Moaaz.","اسمي معاذ."],["Wie heißt du?","اسمك إيه؟"],["Woher kommst du?","من أين أنت؟"],["Ich komme aus Ägypten.","أنا من مصر."],["Ich wohne in Kairo.","أنا بسكن في القاهرة."],["Freut mich!","تشرفت!"]],
@@ -204,7 +204,7 @@ const UNITS = [
  <tr><td><span class="de">du hast</span></td><td><span class="de">ihr habt</span></td></tr>
  <tr><td><span class="de">er / sie / es hat</span></td><td><span class="de">sie / Sie haben</span></td></tr></table>
  <p>بنستخدمه في تعبيرات كتير: <span class="de">Ich habe Hunger</span> (أنا جعان، حرفيًا "عندي جوع")، <span class="de">Ich habe Durst</span>، <span class="de">Ich habe Zeit</span>.</p>
- <div class="note">للنفي مع الأسماء بنستخدم <span class="de">kein / keine</span>: <span class="de">Ich habe keine Zeit</span> (معنديش وقت). تفاصيل أكتر عن النفي في وحدة الأسئلة. وكمان: بعد haben المذكر بيبقى <span class="de">einen</span> مش <span class="de">ein</span> (<span class="de">Ich habe einen Bruder</span>)، وده هنشرحه في وحدة الطلب.</div>`,
+ <div class="note">للنفي مع الأسماء بنستخدم <span class="de">kein / keine</span>: <span class="de">Ich habe keine Zeit</span> (معنديش وقت). تفاصيل أكتر عن النفي في وحدة الأسئلة. وكمان: بعد <span class="de">haben</span> المذكر بيبقى <span class="de">einen</span> مش <span class="de">ein</span> (<span class="de">Ich habe einen Bruder</span>)، وده هنشرحه في وحدة الطلب.</div>`,
  ex:{de:"Ich habe Hunger und Durst.",ar:"أنا جعان وعطشان."},
  words:[W("haben","يملك / عنده"),W("Hunger","جوع","der"),W("Durst","عطش","der"),W("Zeit","وقت","die"),W("Bruder","أخ","der"),W("Schwester","أخت","die"),W("Auto","سيارة","das"),W("Geld","فلوس","das")],
  phrases:[["Ich habe Hunger.","أنا جعان."],["Ich habe Durst.","أنا عطشان."],["Ich habe keine Zeit.","معنديش وقت."],["Hast du Geschwister?","عندك إخوات؟"],["Ich habe einen Bruder und eine Schwester.","عندي أخ وأخت."]],
@@ -226,9 +226,9 @@ const UNITS = [
 {
  id:"a1-4", lvl:"A1", t:"الأسماء وأدوات التعريف (der / die / das)", de:"Nomen & Artikel",
  intro:`<p>كل اسم في الألماني ليه جنس: <span class="de">der</span> (مذكر)، <span class="de">die</span> (مؤنث)، <span class="de">das</span> (محايد). الجنس مش دايمًا منطقي (<span class="de">das Mädchen</span> البنت محايد!). فالقاعدة الذهبية: <b>احفظ الاسم مع أداة التعريف دايمًا</b>.</p>
- <p>"ein / eine" معناها "واحد/ة" (نكرة): <span class="de">ein Tisch</span> (مذكر ومحايد: ein)، <span class="de">eine Tür</span> (مؤنث: eine).</p>
+ <p>"<span class="de">ein</span> / <span class="de">eine</span>" معناها "واحد/ة" (نكرة): <span class="de">ein Tisch</span> (مذكر ومحايد: <span class="de">ein</span>)، <span class="de">eine Tür</span> (مؤنث: <span class="de">eine</span>).</p>
  <div class="note">قواعد مساعدة (بتنجح في الغالب): الأسماء المنتهية بـ <span class="de">-ung</span> و<span class="de">-heit</span> و<span class="de">-keit</span> و<span class="de">-schaft</span> و<span class="de">-ion</span> بتكون <span class="de">die</span>. والمنتهية بـ <span class="de">-chen</span> و<span class="de">-lein</span> بتكون <span class="de">das</span>.</div>
- <div class="warn">الجمع (Plural) هيتشرح في النسخة الجاية. دلوقتي ركز على الجنس.</div>`,
+ <div class="warn">الجمع (<span class="de">Plural</span>) هيتشرح في النسخة الجاية. دلوقتي ركز على الجنس.</div>`,
  ex:{de:"Der Hund ist müde. Die Katze ist auch müde.",ar:"الكلب تعبان. والقطة كمان تعبانة."},
  words:[W("Mann","رجل","der"),W("Frau","امرأة / سيدة","die"),W("Kind","طفل","das"),W("Tisch","طاولة","der"),W("Tür","باب","die"),W("Buch","كتاب","das"),W("Haus","بيت","das"),W("Katze","قطة","die"),W("Hund","كلب","der"),W("Familie","عائلة","die"),W("Mutter","أم","die"),W("Stuhl","كرسي","der"),W("Fenster","شباك","das"),W("Stadt","مدينة","die"),W("Lehrer","معلم","der")],
  phrases:[["Das ist ein Buch.","ده كتاب."],["Die Frau hat einen Hund.","السيدة عندها كلب."],["Der Tisch ist hier.","الطاولة هنا."]],
@@ -304,7 +304,7 @@ const UNITS = [
 {
  id:"a1-7", lvl:"A1", t:"في الكافيه: أطلب وأدفع", de:"Im Café",
  intro:`<p>للطلب بنستخدم <span class="de">Ich möchte …</span> (أنا أود / عايز). الأدب أحسن من <span class="de">Ich will</span> (أنا أريد، قوية).</p>
- <p><b>الحالة المفعولية (Akkusativ):</b> بعد <span class="de">möchte</span> و<span class="de">haben</span> بيتغير شيء واحد بس: المذكر <span class="de">ein → einen</span>. المؤنث والمحايد زي ما هم:</p>
+ <p><b>الحالة المفعولية (<span class="de">Akkusativ</span>):</b> بعد <span class="de">möchte</span> و<span class="de">haben</span> بيتغير شيء واحد بس: المذكر <span class="de">ein → einen</span>. المؤنث والمحايد زي ما هم:</p>
  <table>
  <tr><td><span class="de">der Kaffee</span></td><td><span class="de">Ich möchte <b>einen</b> Kaffee.</span></td></tr>
  <tr><td><span class="de">die Suppe</span></td><td><span class="de">Ich möchte <b>eine</b> Suppe.</span></td></tr>
@@ -336,12 +336,12 @@ const UNITS = [
  id:"a1-8", lvl:"A1", t:"الجمع (Plural)", de:"Plural",
  intro:`<p>في الألماني الجمع له أشكال كتير، ومفيش قاعدة تغطي كل حاجة. ده أهم شيء: <b>أداة التعريف للجمع دايمًا <span class="de">die</span></b> مهما كان جنس الاسم المفرد (<span class="de">der Tisch → die Tische</span>).</p>
  <table><tr><th>النوع</th><th>مثال</th></tr>
- <tr><td>+ e (وأحيانًا umlaut)</td><td><span class="de">Tisch → Tische</span><br><span class="de">Stuhl → Stühle</span><br><span class="de">Hund → Hunde</span></td></tr>
- <tr><td>+ er (مع umlaut غالبًا)</td><td><span class="de">Buch → Bücher</span><br><span class="de">Haus → Häuser</span><br><span class="de">Kind → Kinder</span></td></tr>
+ <tr><td>+ e (وأحيانًا <span class="de">umlaut</span>)</td><td><span class="de">Tisch → Tische</span><br><span class="de">Stuhl → Stühle</span><br><span class="de">Hund → Hunde</span></td></tr>
+ <tr><td>+ er (مع <span class="de">umlaut</span> غالبًا)</td><td><span class="de">Buch → Bücher</span><br><span class="de">Haus → Häuser</span><br><span class="de">Kind → Kinder</span></td></tr>
  <tr><td>+ (e)n (الأسماء المؤنثة غالبًا)</td><td><span class="de">Frau → Frauen</span><br><span class="de">Tür → Türen</span><br><span class="de">Schule → Schulen</span></td></tr>
  <tr><td>+ s (كلمات أجنبية)</td><td><span class="de">Auto → Autos</span><br><span class="de">Kaffee → Kaffees</span></td></tr>
- <tr><td>من غير تغيير (أو umlaut بس)</td><td><span class="de">Fenster → Fenster</span><br><span class="de">Lehrer → Lehrer</span><br><span class="de">Apfel → Äpfel</span><br><span class="de">Bruder → Brüder</span></td></tr></table>
- <div class="note">نصيحة: احفظ كل اسم مع الجمع بتاعه، زي ما بتحفظه مع der/die/das. الاسم المؤنث الأغلبية بتاخد -(e)n. وفي الكلمات المنتهية بـ -er و-el (<span class="de">Lehrer</span>, <span class="de">Fenster</span>) غالبًا الجمع زي المفرد.</div>`,
+ <tr><td>من غير تغيير (أو <span class="de">umlaut</span> بس)</td><td><span class="de">Fenster → Fenster</span><br><span class="de">Lehrer → Lehrer</span><br><span class="de">Apfel → Äpfel</span><br><span class="de">Bruder → Brüder</span></td></tr></table>
+ <div class="note">نصيحة: احفظ كل اسم مع الجمع بتاعه، زي ما بتحفظه مع <span class="de">der/die/das</span>. الاسم المؤنث الأغلبية بتاخد -(e)n. وفي الكلمات المنتهية بـ -er و-el (<span class="de">Lehrer</span>, <span class="de">Fenster</span>) غالبًا الجمع زي المفرد.</div>`,
  ex:{de:"Die Kinder sind müde. Wir haben zwei Autos.",ar:"الأطفال تعبانين. عندنا عربيتين."},
  words:[W("Tisch","طاولة","der","Tische"),W("Stuhl","كرسي","der","Stühle"),W("Buch","كتاب","das","Bücher"),W("Haus","بيت","das","Häuser"),W("Kind","طفل","das","Kinder"),W("Auto","سيارة","das","Autos"),W("Frau","امرأة / سيدة","die","Frauen"),W("Katze","قطة","die","Katzen"),W("Hund","كلب","der","Hunde"),W("Mann","رجل","der","Männer"),W("Tür","باب","die","Türen"),W("Schule","مدرسة","die","Schulen"),W("Bruder","أخ","der","Brüder"),W("Schwester","أخت","die","Schwestern"),W("Mutter","أم","die","Mütter"),W("Apfel","تفاحة","der","Äpfel"),W("Fenster","شباك","das","Fenster"),W("Lehrer","معلم","der","Lehrer"),W("Stadt","مدينة","die","Städte"),W("Familie","عائلة","die","Familien"),W("Freund","صديق","der","Freunde"),W("Kaffee","قهوة","der","Kaffees")],
  phrases:[["Ich habe zwei Brüder und eine Schwester.","عندي أخين وأخت."],["Die Kinder sind müde.","الأطفال تعبانين."],["Wir haben zwei Autos.","عندنا عربيتين."]],
@@ -366,14 +366,14 @@ const UNITS = [
 },
 {
  id:"a1-9", lvl:"A1", t:"المفعول به (Akkusativ) وmein / dein", de:"Akkusativ",
- intro:`<p>المفعول به (اللي بيقع عليه الفعل) بيتسمى <b>Akkusativ</b>. التغيير الوحيد في أدوات التعريف: <b>المذكر بس</b>.</p>
+ intro:`<p>المفعول به (اللي بيقع عليه الفعل) بيتسمى <b><span class="de">Akkusativ</span></b>. التغيير الوحيد في أدوات التعريف: <b>المذكر بس</b>.</p>
  <table><tr><th></th><th>الفاعل</th><th>المفعول به</th></tr>
  <tr><td>مذكر</td><td><span class="de">der / ein / mein</span></td><td><span class="de"><b>den / einen / meinen</b></span></td></tr>
  <tr><td>مؤنث</td><td><span class="de">die / eine / meine</span></td><td><span class="de">die / eine / meine</span></td></tr>
  <tr><td>محايد</td><td><span class="de">das / ein / mein</span></td><td><span class="de">das / ein / mein</span></td></tr></table>
  <p>مثال: <span class="de">Der Mann kauft <b>einen</b> Computer.</span> (الرجل هو الفاعل، الكمبيوتر هو المفعول به المذكر). و<span class="de">Die Frau liest <b>die</b> Zeitung.</span> (مؤنث، ما اتغيرش).</p>
  <p><span class="de">mein</span> (بتاعي) و<span class="de">dein</span> (بتاعك) بيتصرفوا زي <span class="de">ein</span> و<span class="de">kein</span>: <span class="de">mein Bruder</span>، <span class="de">meine Schwester</span>، <span class="de">mein Auto</span>، وفي المفعول به: <span class="de">meinen Bruder</span>.</p>
- <div class="note">أفعال بتغيّر الحرف المتحرك مع du و er/sie/es: <span class="de">sehen → du siehst, er sieht</span><br><span class="de">lesen → du liest, er liest</span><br><span class="de">essen → du isst, er isst</span>. مع ich و wir و sie ما فيش تغيير.</div>`,
+ <div class="note">أفعال بتغيّر الحرف المتحرك مع du و <span class="de">er/sie/es</span>: <span class="de">sehen → du siehst, er sieht</span><br><span class="de">lesen → du liest, er liest</span><br><span class="de">essen → du isst, er isst</span>. مع <span class="de">ich</span> و <span class="de">wir</span> و <span class="de">sie</span> ما فيش تغيير.</div>`,
  ex:{de:"Ich sehe den Film. Er kauft einen Computer.",ar:"أنا بشوف الفيلم. هو بيشتري كمبيوتر."},
  words:[W("sehen","يشوف"),W("kaufen","يشتري"),W("brauchen","يحتاج"),W("lesen","يقرأ"),W("essen","يأكل"),W("suchen","يدوّر على"),W("mein","بتاعي (ملكي)"),W("dein","بتاعك"),W("Zeitung","جريدة","die","Zeitungen"),W("Handy","موبايل","das","Handys"),W("Computer","كمبيوتر","der","Computer"),W("Tasche","شنطة","die","Taschen"),W("Film","فيلم","der","Filme")],
  phrases:[["Ich sehe den Film.","أنا بشوف الفيلم."],["Er kauft einen Computer.","هو بيشتري كمبيوتر."],["Ich suche meine Tasche.","أنا بدور على شنطتي."],["Ich brauche ein Handy.","أنا محتاج موبايل."]],
@@ -403,16 +403,16 @@ const UNITS = [
 },
 {
  id:"a1-10", lvl:"A1", t:"الأفعال المساعدة (können, müssen, wollen, dürfen)", de:"Modalverben",
- intro:`<p>الأفعال المساعدة (Modalverben) بتقول لو أنت <b>تقدر</b> أو <b>لازم</b> أو <b>عايز</b> أو <b>مسموح لك</b>. أهم قاعدة: الفعل المساعد في المكان رقم 2، والفعل الأساسي (المصدر) <b>في آخر الجملة</b>.</p>
+ intro:`<p>الأفعال المساعدة (<span class="de">Modalverben</span>) بتقول لو أنت <b>تقدر</b> أو <b>لازم</b> أو <b>عايز</b> أو <b>مسموح لك</b>. أهم قاعدة: الفعل المساعد في المكان رقم 2، والفعل الأساسي (المصدر) <b>في آخر الجملة</b>.</p>
  <p><span class="de">Ich kann Deutsch sprechen.</span><br><span class="de">Ich muss jetzt gehen.</span></p>
- <table style="font-size:13px"><tr><th></th><th>können</th><th>müssen</th><th>wollen</th><th>dürfen</th><th>möchten</th></tr>
+ <table style="font-size:13px"><tr><th></th><th><span class="de">können</span></th><th><span class="de">müssen</span></th><th><span class="de">wollen</span></th><th><span class="de">dürfen</span></th><th><span class="de">möchten</span></th></tr>
  <tr><td><span class="de">ich</span></td><td><span class="de">kann</span></td><td><span class="de">muss</span></td><td><span class="de">will</span></td><td><span class="de">darf</span></td><td><span class="de">möchte</span></td></tr>
  <tr><td><span class="de">du</span></td><td><span class="de">kannst</span></td><td><span class="de">musst</span></td><td><span class="de">willst</span></td><td><span class="de">darfst</span></td><td><span class="de">möchtest</span></td></tr>
  <tr><td><span class="de">er/sie</span></td><td><span class="de">kann</span></td><td><span class="de">muss</span></td><td><span class="de">will</span></td><td><span class="de">darf</span></td><td><span class="de">möchte</span></td></tr>
  <tr><td><span class="de">wir</span></td><td><span class="de">können</span></td><td><span class="de">müssen</span></td><td><span class="de">wollen</span></td><td><span class="de">dürfen</span></td><td><span class="de">möchten</span></td></tr>
  <tr><td><span class="de">ihr</span></td><td><span class="de">könnt</span></td><td><span class="de">müsst</span></td><td><span class="de">wollt</span></td><td><span class="de">dürft</span></td><td><span class="de">möchtet</span></td></tr>
  <tr><td><span class="de">sie/Sie</span></td><td><span class="de">können</span></td><td><span class="de">müssen</span></td><td><span class="de">wollen</span></td><td><span class="de">dürfen</span></td><td><span class="de">möchten</span></td></tr></table>
- <div class="note">لاحظ: مع ich وer/sie/es الفعل المساعد <b>من غير نهاية</b> (<span class="de">ich kann, er kann</span>). وفي جمل مفيدة للمحادثة: <span class="de">Ich verstehe nicht</span> و<span class="de">Können Sie das bitte wiederholen?</span> و<span class="de">Sprechen Sie bitte langsam.</span></div>`,
+ <div class="note">لاحظ: مع <span class="de">ich</span> وer/<span class="de">sie</span>/es الفعل المساعد <b>من غير نهاية</b> (<span class="de">ich kann, er kann</span>). وفي جمل مفيدة للمحادثة: <span class="de">Ich verstehe nicht</span> و<span class="de">Können Sie das bitte wiederholen?</span> و<span class="de">Sprechen Sie bitte langsam.</span></div>`,
  ex:{de:"Ich kann ein bisschen Deutsch sprechen.",ar:"أنا أقدر أتكلم شوية ألماني."},
  words:[W("können","يقدر (can)"),W("müssen","لازم (must)"),W("wollen","يريد (عايز بقوة)"),W("dürfen","مسموح له"),W("sprechen","يتكلم"),W("gehen","يمشي / يروح"),W("schlafen","ينام"),W("bleiben","يبقى في مكانه"),W("warten","يستنى"),W("verstehen","يفهم"),W("wiederholen","يعيد / يكرر"),W("langsam","ببطء"),W("Deutsch","ألماني (اللغة)"),W("Englisch","إنجليزي (اللغة)"),W("ein bisschen","شوية"),W("noch einmal","مرة تانية")],
  phrases:[["Ich kann ein bisschen Deutsch sprechen.","أنا أقدر أتكلم شوية ألماني."],["Sprechen Sie Englisch?","حضرتك بتتكلم إنجليزي؟"],["Ich verstehe nicht.","أنا مش فاهم."],["Können Sie das bitte wiederholen?","ممكن تعيد ده من فضلك؟"],["Noch einmal, bitte.","مرة تانية من فضلك."],["Sprechen Sie bitte langsam.","اتكلم ببطء من فضلك."],["Ich muss jetzt gehen.","لازم أمشي دلوقتي."]],
@@ -444,7 +444,7 @@ const UNITS = [
  intro:`<p><b>الساعة:</b> <span class="de">Wie spät ist es?</span> (الساعة كام؟)<br><span class="de">Es ist drei Uhr.</span> (الساعة 3)<br><span class="de">Es ist Viertel nach drei</span> (3:15)<br><span class="de">Es ist Viertel vor vier</span> (3:45).</p>
  <div class="warn"><b>فخ مشهور:</b> <span class="de">halb vier</span> = <b>3:30</b> (نص ساعة قبل الرابعة)، مش 4:30! بتقول "نص الساعة الجاية".</div>
  <p><b>حروف الجر مع الوقت:</b> <span class="de">um</span> مع الساعة (<span class="de">um drei Uhr</span>)، <span class="de">am</span> مع الأيام (<span class="de">am Montag</span>)، <span class="de">im</span> مع الشهور (<span class="de">im Januar</span>).</p>
- <p>الأيام الأسبوع كلها <span class="de">der</span>: Montag (الإثنين)، Dienstag، Mittwoch، Donnerstag، Freitag، Samstag، Sonntag. والشهور كمان <span class="de">der</span>: Januar … Dezember.</p>
+ <p>الأيام الأسبوع كلها <span class="de">der</span>: <span class="de">Montag</span> (الإثنين)، <span class="de">Dienstag</span>، <span class="de">Mittwoch</span>، <span class="de">Donnerstag</span>، <span class="de">Freitag</span>، <span class="de">Samstag</span>، <span class="de">Sonntag</span>. والشهور كمان <span class="de">der</span>: <span class="de">Januar</span> … <span class="de">Dezember</span>.</p>
  <div class="note">كلمة <span class="de">morgen</span> (حرف صغير) = بكرة. و<span class="de">der Morgen</span> (حرف كبير) = الصباح. و<span class="de">Guten Morgen</span> = صباح الخير.</div>`,
  ex:{de:"Ich komme am Samstag um drei Uhr.",ar:"هاجي يوم السبت الساعة تلاتة."},
  words:[W("Montag","الإثنين","der"),W("Dienstag","الثلاثاء","der"),W("Mittwoch","الأربعاء","der"),W("Donnerstag","الخميس","der"),W("Freitag","الجمعة","der"),W("Samstag","السبت","der"),W("Sonntag","الأحد","der"),W("Tag","يوم","der","Tage"),W("Woche","أسبوع","die","Wochen"),W("Monat","شهر","der","Monate"),W("Uhr","الساعة (الوقت/الجهاز)","die"),W("Stunde","ساعة (مدة)","die","Stunden"),W("Minute","دقيقة","die","Minuten"),W("Morgen","صباح","der"),W("Abend","مساء","der"),W("Nacht","ليل","die","Nächte"),W("gestern","امبارح"),W("morgen","بكرة"),W("früh","بدري"),W("spät","متأخر"),W("halb","نص"),W("Viertel","ربع","das"),W("Januar","يناير","der"),W("Februar","فبراير","der"),W("März","مارس","der"),W("April","أبريل","der"),W("Mai","مايو","der"),W("Juni","يونيو","der"),W("Juli","يوليو","der"),W("August","أغسطس","der"),W("September","سبتمبر","der"),W("Oktober","أكتوبر","der"),W("November","نوفمبر","der"),W("Dezember","ديسمبر","der")],
@@ -507,7 +507,7 @@ const UNITS = [
 },
 {
  id:"a2-2", lvl:"A2", t:"الماضي القريب: haben + التصريف التالت", de:"Perfekt mit haben",
- intro:`<p>في الكلام اليومي الماضي بيتعمل بـ <span class="de">haben</span> + التصريف التالت (Partizip): <span class="de">Ich habe Fußball gespielt.</span> (لعبت كورة). الفعل <span class="de">haben</span> بيتصرف عادي، والتصريف التالت بيروح آخر الجملة.</p>
+ intro:`<p>في الكلام اليومي الماضي بيتعمل بـ <span class="de">haben</span> + التصريف التالت (<span class="de">Partizip</span>): <span class="de">Ich habe Fußball gespielt.</span> (لعبت كورة). الفعل <span class="de">haben</span> بيتصرف عادي، والتصريف التالت بيروح آخر الجملة.</p>
  <table>
  <tr><th>الفعل</th><th>التصريف التالت</th><th>مثال</th></tr>
  <tr><td><span class="de">machen</span></td><td><span class="de">gemacht</span></td><td><span class="de">Ich habe das gemacht.</span></td></tr>
@@ -580,13 +580,13 @@ const UNITS = [
  id:"a2-4", lvl:"A2", t:"حالة المفعول غير المباشر (Dativ)", de:"Dativ",
  intro:`<p>عرفت الـ <span class="de">Akkusativ</span> (المفعول المباشر). الـ <span class="de">Dativ</span> هو المفعول غير المباشر: ليه / معاه / من عنده. الأدوات بتتغير تاني:</p>
  <table>
- <tr><th></th><th>der (مذكر)</th><th>die (مؤنث)</th><th>das (محايد)</th><th>جمع</th></tr>
- <tr><td>Akkusativ</td><td><span class="de">den</span></td><td><span class="de">die</span></td><td><span class="de">das</span></td><td><span class="de">die</span></td></tr>
- <tr><td>Dativ</td><td><span class="de">dem</span></td><td><span class="de">der</span></td><td><span class="de">dem</span></td><td><span class="de">den + n</span></td></tr></table>
- <p>أفعال مشهورة بتاخد Dativ: <span class="de">helfen</span> (يساعد)، <span class="de">danken</span> (يشكر)، <span class="de">gefallen</span> (يعجب)، <span class="de">gehören</span> (يخص / ملك لـ).</p>
+ <tr><th></th><th><span class="de">der</span> (مذكر)</th><th><span class="de">die</span> (مؤنث)</th><th><span class="de">das</span> (محايد)</th><th>جمع</th></tr>
+ <tr><td><span class="de">Akkusativ</span></td><td><span class="de">den</span></td><td><span class="de">die</span></td><td><span class="de">das</span></td><td><span class="de">die</span></td></tr>
+ <tr><td><span class="de">Dativ</span></td><td><span class="de">dem</span></td><td><span class="de">der</span></td><td><span class="de">dem</span></td><td><span class="de">den + n</span></td></tr></table>
+ <p>أفعال مشهورة بتاخد <span class="de">Dativ</span>: <span class="de">helfen</span> (يساعد)، <span class="de">danken</span> (يشكر)، <span class="de">gefallen</span> (يعجب)، <span class="de">gehören</span> (يخص / ملك لـ).</p>
  <table>
  <tr><td><span class="de">mit</span> مع/بـ</td><td><span class="de">mit dem Bus</span></td><td>بالأتوبيس</td></tr>
- <tr><td><span class="de">zu</span> إلى</td><td><span class="de">zum Arzt</span> (= zu dem)</td><td>للدكتور</td></tr>
+ <tr><td><span class="de">zu</span> إلى</td><td><span class="de">zum Arzt</span> (= zu <span class="de">dem</span>)</td><td>للدكتور</td></tr>
  <tr><td><span class="de">von</span> من</td><td><span class="de">von der Arbeit</span></td><td>من الشغل</td></tr>
  <tr><td><span class="de">bei</span> عند/في</td><td><span class="de">bei der Arbeit</span></td><td>في الشغل</td></tr>
  <tr><td><span class="de">nach</span> إلى (بلاد/اتجاهات)</td><td><span class="de">nach Hause</span></td><td>البيت (رايح)</td></tr></table>
@@ -610,20 +610,20 @@ const UNITS = [
  ],
  dlg:{title:"في المحطة",turns:[
   {o:"Entschuldigung, wie komme ich zum Bahnhof?",oa:"لو سمحت، أروح محطة القطر إزاي؟",me:["Fahren Sie mit dem Bus.","Sie fahren mit den Bus.","Mit der Bus fahren Sie.","Fahren Sie zum Bus mit dem Bahnhof."]},
-  {o:"Danke! Und das Ticket?",oa:"شكرًا! والتذكرة؟",me:["Das gehört dem Fahrer. Kaufen Sie es beim Fahrer.","Das Ticket ist dem Bus.","Sie helfen das Ticket.","Der Ticket gefällt mir."]},
+  {o:"Danke! Und das Ticket?",oa:"شكرًا! والتذكرة؟",me:["Das können Sie beim Fahrer kaufen.","Das Ticket ist dem Bus.","Sie helfen das Ticket.","Der Ticket gefällt mir."]},
   {o:"Vielen Dank für Ihre Hilfe!",oa:"شكرًا جدًا على مساعدتك!",me:["Gern geschehen!","Ich danke dem.","Das gefällt dem Bus.","Mit den Kindern!"]}
  ]}
 },
 
 {
  id:"a2-5", lvl:"A2", t:"في السوبر ماركت: بشتري وأدفع", de:"Im Supermarkt",
- intro:`<p>مراجعة عملية لكل اللي فات: مضارع، Akkusativ، أسئلة، وأرقام. جمل أساسية للتسوّق:</p>
+ intro:`<p>مراجعة عملية لكل اللي فات: مضارع، <span class="de">Akkusativ</span>، أسئلة، وأرقام. جمل أساسية للتسوّق:</p>
  <table>
  <tr><td><span class="de">Ich brauche …</span></td><td>أنا محتاج …</td></tr>
  <tr><td><span class="de">Was kostet das?</span></td><td>ده بكام؟</td></tr>
  <tr><td><span class="de">Das kostet zwei Euro.</span></td><td>ده بـ ٢ يورو.</td></tr>
- <tr><td><span class="de">Ich nehme das Brot.</span></td><td>هاخد العيش. (Brot محايد: das)</td></tr>
- <tr><td><span class="de">Ich nehme den Käse.</span></td><td>هاخد الجبنة. (Käse مذكر: den)</td></tr>
+ <tr><td><span class="de">Ich nehme das Brot.</span></td><td>هاخد العيش. (<span class="de">Brot</span> محايد: <span class="de">das</span>)</td></tr>
+ <tr><td><span class="de">Ich nehme den Käse.</span></td><td>هاخد الجبنة. (<span class="de">Käse</span> مذكر: <span class="de">den</span>)</td></tr>
  <tr><td><span class="de">Bar oder mit Karte?</span></td><td>كاش ولا كارت؟</td></tr></table>
  <div class="note">لاحظ الفعل <span class="de">nehmen</span> شاذ: <span class="de">ich nehme</span> بس <span class="de">du nimmst</span>, <span class="de">er nimmt</span>.</div>`,
  ex:{de:"Ich brauche Milch und Eier.",ar:"محتاج لبن وبيض."},
@@ -651,15 +651,15 @@ const UNITS = [
 },
 {
  id:"a2-6", lvl:"A2", t:"عند الدكتور", de:"Beim Arzt",
- intro:`<p>موقف مهم: بتحجز ميعاد وبتوصف اللي مضايقك. لاحظ <span class="de">beim Arzt</span> = bei + dem (Dativ).</p>
+ intro:`<p>موقف مهم: بتحجز ميعاد وبتوصف اللي مضايقك. لاحظ <span class="de">beim Arzt</span> = <span class="de">bei</span> + <span class="de">dem</span> (<span class="de">Dativ</span>).</p>
  <table>
  <tr><td><span class="de">Ich habe Kopfschmerzen.</span></td><td>راسي بتوجعني.</td></tr>
  <tr><td><span class="de">Mein Bauch tut weh.</span></td><td>بطني بتوجعني.</td></tr>
  <tr><td><span class="de">Ich habe Fieber.</span></td><td>عندي سخونية.</td></tr>
  <tr><td><span class="de">Ich habe eine Erkältung.</span></td><td>عندي برد (زكام).</td></tr>
- <tr><td><span class="de">Ich brauche einen Termin.</span></td><td>محتاج ميعاد. (Termin مذكر: einen)</td></tr></table>
+ <tr><td><span class="de">Ich brauche einen Termin.</span></td><td>محتاج ميعاد. (<span class="de">Termin</span> مذكر: <span class="de">einen</span>)</td></tr></table>
  <p>الفعل المساعد <span class="de">sollen</span> (المفروض) بيتصرف زي <span class="de">müssen</span>: <span class="de">ich soll</span>, <span class="de">du sollst</span>, <span class="de">er soll</span>, <span class="de">wir sollen</span>.</p>
- <div class="note"><span class="de">weh tun</span> فعل منفصل: <span class="de">Der Kopf tut weh.</span> ومع حد بنقول بالـ Dativ: <span class="de">Der Kopf tut mir weh.</span> (راسي بتوجعني أنا).</div>`,
+ <div class="note"><span class="de">weh tun</span> فعل منفصل: <span class="de">Der Kopf tut weh.</span> ومع حد بنقول بالـ <span class="de">Dativ</span>: <span class="de">Der Kopf tut mir weh.</span> (راسي بتوجعني أنا).</div>`,
  ex:{de:"Der Kopf tut mir weh.",ar:"راسي بتوجعني."},
  words:[W("Ärztin","دكتورة (طبيبة)","die","Ärztinnen"),W("Praxis","عيادة","die","Praxen"),W("Kopf","راس","der","Köpfe"),W("Bauch","بطن","der","Bäuche"),W("Erkältung","زكام","die","Erkältungen"),W("Fieber","سخونية","das"),W("Tablette","قرص دوا","die","Tabletten"),W("krank","عيان"),W("weh tun","يوجع"),W("sollen","المفروض (فعل مساعد)"),W("Apotheke","صيدلية","die","Apotheken"),W("Rezept","روشتة","das","Rezepte")],
  phrases:[["Ich brauche einen Termin.","محتاج ميعاد."],["Ich habe Kopfschmerzen.","راسي بتوجعني."],["Mein Bauch tut weh.","بطني بتوجعني."],["Sie sollen eine Tablette nehmen.","المفروض تاخد قرص."],["Gehen Sie zur Apotheke.","روح الصيدلية."]],
@@ -704,7 +704,7 @@ const UNITS = [
   {s:"Ich hoffe, dass es morgen nicht ___.",a:"regnet",o:["regnet","regnen","regnete","regnest"]},
   {s:"Sie glaubt, dass er müde ___.",a:"ist",o:["ist","bist","sein","war"]}
  ],
- tiles:[["Ich bleibe zu Hause weil ich krank bin","قاعد في البيت عشان أنا عيان"],["Ich denke dass Deutsch wichtig ist","أعتقد إن الألماني مهم"],["Er ist froh dass er bestanden hat","هو فرحان إنه نجح"],["Weil ich müde bin bleibe ich","عشان أنا تعبان قاعد"]],
+ tiles:[["Ich bleibe zu Hause weil ich krank bin","قاعد في البيت عشان أنا عيان"],["Ich denke dass Deutsch wichtig ist","أعتقد إن الألماني مهم"],["Er ist froh dass er bestanden hat","هو فرحان إنه نجح"],["Weil ich müde bin bleibe ich hier","عشان أنا تعبان قاعد هنا"]],
  qs:[
   {q:"بعد <span class='de'>weil</span> الفعل بيروح فين؟",o:["آخر الجملة","تاني كلمة","قبل الفاعل","مش بيتغير"],a:0},
   {q:"'بتعلم ألماني عشان عايز اشتغل في ألمانيا':",o:["Ich lerne Deutsch, weil ich in Deutschland arbeiten will.","Ich lerne Deutsch, weil ich will arbeiten.","Weil ich lerne Deutsch, arbeiten will ich.","Ich lerne, dass ich arbeiten will."],a:0},
@@ -751,7 +751,7 @@ const UNITS = [
 
 {
  id:"b1-3", lvl:"B1", t:"الماضي البسيط للأفعال المساعدة (musste, konnte ...)", de:"Präteritum: Modalverben",
- intro:`<p>اتعلمنا الماضي بـ <span class="de">haben/sein</span> + التصريف التالت. بس الأفعال المساعدة و <span class="de">haben</span> و <span class="de">sein</span> في الكلام اليومي بتتقال في الماضي البسيط (Präteritum):</p>
+ intro:`<p>اتعلمنا الماضي بـ <span class="de">haben/sein</span> + التصريف التالت. بس الأفعال المساعدة و <span class="de">haben</span> و <span class="de">sein</span> في الكلام اليومي بتتقال في الماضي البسيط (<span class="de">Präteritum</span>):</p>
  <table>
  <tr><td><span class="de">müssen</span></td><td><span class="de">ich musste</span></td><td>كان لازم</td></tr>
  <tr><td><span class="de">können</span></td><td><span class="de">ich konnte</span></td><td>قدرت / كنت أقدر</td></tr>
@@ -790,11 +790,11 @@ const UNITS = [
  id:"b1-4", lvl:"B1", t:"جمل الوصل (der, die, das ... اللي)", de:"Relativsätze",
  intro:`<p>"اللي" في الألماني بتتعمل بأدوات التعريف نفسها، والفعل بيروح الآخر زي جمل <span class="de">weil</span>:</p>
  <table>
- <tr><td><span class="de">Der Mann, der dort steht, ist mein Lehrer.</span></td><td>الراجل اللي واقف هناك معلمي. (فاعل: der)</td></tr>
- <tr><td><span class="de">Das Buch, das ich lese, ist gut.</span></td><td>الكتاب اللي بقراه حلو. (مفعول محايد: das)</td></tr>
- <tr><td><span class="de">Der Film, den ich gesehen habe, war toll.</span></td><td>الفيلم اللي شفته كان جامد. (مفعول مذكر: den)</td></tr>
- <tr><td><span class="de">Die Frau, die ich helfe, ist nett.</span></td><td>الست اللي بساعدها لطيفة. (مفعول مؤنث: die)</td></tr></table>
- <p>يعني نفس جدول الـ Nominativ/Akkusativ اللي عرفته. والفعل في جملة الوصل بيروح الآخر.</p>
+ <tr><td><span class="de">Der Mann, der dort steht, ist mein Lehrer.</span></td><td>الراجل اللي واقف هناك معلمي. (فاعل: <span class="de">der</span>)</td></tr>
+ <tr><td><span class="de">Das Buch, das ich lese, ist gut.</span></td><td>الكتاب اللي بقراه حلو. (مفعول محايد: <span class="de">das</span>)</td></tr>
+ <tr><td><span class="de">Der Film, den ich gesehen habe, war toll.</span></td><td>الفيلم اللي شفته كان جامد. (مفعول مذكر: <span class="de">den</span>)</td></tr>
+ <tr><td><span class="de">Die Frau, die ich kenne, ist nett.</span></td><td>الست اللي أعرفها لطيفة. (مفعول مؤنث: <span class="de">die</span>)</td></tr></table>
+ <p>يعني نفس جدول الـ <span class="de">Nominativ/Akkusativ</span> اللي عرفته. والفعل في جملة الوصل بيروح الآخر.</p>
  <div class="note">مع حروف الجر بتيجي قبل أداة الوصل: <span class="de">Der Freund, mit dem ich wohne</span> (الصاحب اللي ساكن معاه).</div>`,
  ex:{de:"Das Buch, das ich lese, ist sehr gut.",ar:"الكتاب اللي بقراه حلو جدًا."},
  words:[W("nett","لطيف / ظريف"),W("dort","هناك"),W("stehen","يقف"),W("liegen","موجود / مرمي (مكان)"),W("gefallen","يعجب"),W("kennen","يعرف (شخص/حاجة)"),W("zeigen","يري / يوري"),W("erklären","يشرح"),W("Nachbar","جار","der","Nachbarn"),W("Gegend","منطقة / حي","die","Gegenden"),W("Geschenk","هدية","das","Geschenke"),W("Geschichte","قصة / حكاية","die","Geschichten")],
@@ -803,7 +803,7 @@ const UNITS = [
   {s:"Der Mann, ___ dort steht, ist mein Lehrer.",a:"der",o:["der","den","dem","die"]},
   {s:"Das Buch, ___ ich lese, ist gut.",a:"das",o:["das","der","den","dem"]},
   {s:"Der Film, ___ ich gesehen habe, war toll.",a:"den",o:["den","der","das","dem"]},
-  {s:"Die Frau, ___ ich helfe, ist nett.",a:"die",o:["die","der","das","den"]},
+  {s:"Die Frau, ___ ich kenne, ist nett.",a:"die",o:["die","der","das","den"]},
   {s:"Das ist das Haus, ___ ich kaufen will.",a:"das",o:["das","den","der","dem"]},
   {s:"Der Freund, mit ___ ich wohne, kommt aus Kairo.",a:"dem",o:["dem","den","der","das"]}
  ],
@@ -824,7 +824,7 @@ const UNITS = [
  id:"b1-5", lvl:"B1", t:"السفر والفندق", de:"Reisen & Hotel",
  intro:`<p>موقف كامل: بتحجز أوضة وبتوصل الفندق. مراجعة لكل القواعد اللي فاتت في موقف واحد:</p>
  <table>
- <tr><td><span class="de">Ich habe ein Zimmer reserviert.</span></td><td>حاجز أوضة. (Perfekt)</td></tr>
+ <tr><td><span class="de">Ich habe ein Zimmer reserviert.</span></td><td>حاجز أوضة. (<span class="de">Perfekt</span>)</td></tr>
  <tr><td><span class="de">Ich habe eine Reservierung auf den Namen Nabawy.</span></td><td>عندي حجز باسم نبوي.</td></tr>
  <tr><td><span class="de">Ein Doppelzimmer mit Frühstück, bitte.</span></td><td>أوضة دبل بالفطار لو سمحت.</td></tr>
  <tr><td><span class="de">Für zwei Nächte.</span></td><td>لمدة ليلتين.</td></tr>
@@ -892,29 +892,29 @@ const UNITS = [
 const PLACE = [
  ["a0-2","<span class='de'>zwölf</span> =",["12","2","20","22"]],
  ["a1-1","<span class='de'>Guten Abend</span> بتتقال؟",["بالمساء","الصبح","قبل النوم","وانت ماشي"]],
- ["a1-2","Du ___ aus Ägypten.",["bist","bin","ist","sind"]],
- ["a1-2","Ich ___ Moaaz.",["heiße","bin","heißt","habe"]],
- ["a1-3","Er ___ einen Bruder.",["hat","habe","hast","haben"]],
- ["a1-4","___ Frau ist müde.",["Die","Der","Das","Den"]],
- ["a1-5","Wir ___ in Kairo. (wohnen)",["wohnen","wohnt","wohne","wohnst"]],
- ["a1-6","Heute ___ ich Deutsch.",["lerne","lernst","lernt","lernen"]],
- ["a1-7","Ich möchte ___ Kaffee.",["einen","ein","eine","einem"]],
+ ["a1-2","<span class='de'>Du ___ aus Ägypten.</span>",["bist","bin","ist","sind"]],
+ ["a1-2","<span class='de'>Ich ___ Moaaz.</span>",["heiße","bin","heißt","habe"]],
+ ["a1-3","<span class='de'>Er ___ einen Bruder.</span>",["hat","habe","hast","haben"]],
+ ["a1-4","<span class='de'>___ Frau ist müde.</span>",["Die","Der","Das","Den"]],
+ ["a1-5","<span class='de'>Wir ___ in Kairo. (wohnen)</span>",["wohnen","wohnt","wohne","wohnst"]],
+ ["a1-6","<span class='de'>Heute ___ ich Deutsch.</span>",["lerne","lernst","lernt","lernen"]],
+ ["a1-7","<span class='de'>Ich möchte ___ Kaffee.</span>",["einen","ein","eine","einem"]],
  ["a1-8","Plural von <span class='de'>Buch</span>:",["Bücher","Buchs","Bucher","Buchen"]],
- ["a1-9","Ich sehe ___ Mann.",["den","der","dem","die"]],
- ["a1-10","Ich ___ jetzt gehen.",["muss","musst","müssen","müsst"]],
+ ["a1-9","<span class='de'>Ich sehe ___ Mann.</span>",["den","der","dem","die"]],
+ ["a1-10","<span class='de'>Ich ___ jetzt gehen.</span>",["muss","musst","müssen","müsst"]],
  ["a1-11","<span class='de'>halb vier</span> =",["3:30","4:30","3:45","4:15"]],
- ["a2-1","Ich stehe um 6 Uhr ___.",["auf","an","mit","ein"]],
- ["a2-2","Ich habe Fußball ___.",["gespielt","spielen","spielt","gespielen"]],
- ["a2-3","Wir ___ nach Berlin gefahren.",["sind","haben","waren","sein"]],
- ["a2-4","Ich helfe ___ Mann.",["dem","den","der","das"]],
- ["a2-5","Du ___ das Brot. (nehmen)",["nimmst","nehmst","nehme","nimmt"]],
- ["a2-6","Ich gehe ___ Arzt.",["zum","zur","zu die","bei"]],
- ["b1-1","Ich lerne Deutsch, ___ ich in Deutschland arbeiten will.",["weil","dass","als","ob"]],
- ["b1-2","___ ich ein Kind war, wohnten wir in Kairo.",["Als","Wenn","Ob","Dass"]],
- ["b1-3","Ich ___ gestern arbeiten. (كان لازم)",["musste","müsste","müssen","gemusst"]],
- ["b1-4","Der Film, ___ ich gesehen habe, war toll.",["den","der","das","dem"]],
- ["b1-5","Ich habe ein Zimmer ___.",["reserviert","reservieren","reservierte","reservieret"]],
- ["b1-6","Ich habe vor, ins Kino ___ gehen.",["zu","mit","für","ohne"]]
+ ["a2-1","<span class='de'>Ich stehe um 6 Uhr ___.</span>",["auf","an","mit","ein"]],
+ ["a2-2","<span class='de'>Ich habe Fußball ___.</span>",["gespielt","spielen","spielt","gespielen"]],
+ ["a2-3","<span class='de'>Wir ___ nach Berlin gefahren.</span>",["sind","haben","waren","sein"]],
+ ["a2-4","<span class='de'>Ich helfe ___ Mann.</span>",["dem","den","der","das"]],
+ ["a2-5","<span class='de'>Du ___ das Brot. (nehmen)</span>",["nimmst","nehmst","nehme","nimmt"]],
+ ["a2-6","<span class='de'>Ich gehe ___ Arzt.</span>",["zum","zur","zu die","bei"]],
+ ["b1-1","<span class='de'>Ich lerne Deutsch, ___ ich in Deutschland arbeiten will.</span>",["weil","dass","als","ob"]],
+ ["b1-2","<span class='de'>___ ich ein Kind war, wohnten wir in Kairo.</span>",["Als","Wenn","Ob","Dass"]],
+ ["b1-3","<span class='de'>Ich ___ gestern arbeiten. (كان لازم)</span>",["musste","müsste","müssen","gemusst"]],
+ ["b1-4","<span class='de'>Der Film, ___ ich gesehen habe, war toll.</span>",["den","der","das","dem"]],
+ ["b1-5","<span class='de'>Ich habe ein Zimmer ___.</span>",["reserviert","reservieren","reservierte","reservieret"]],
+ ["b1-6","<span class='de'>Ich habe vor, ins Kino ___ gehen.</span>",["zu","mit","für","ohne"]]
 ];
 
 /* ================= STATE ================= */
@@ -1074,7 +1074,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 6 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 7 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -1245,7 +1245,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 6 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 7 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
 }
