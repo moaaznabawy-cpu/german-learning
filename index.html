@@ -174,14 +174,14 @@ const UNITS = [
  <div class="note">مفيش في الألماني جملة "أنا اسمي" بالفعل <span class="de">sein</span>. بنقول <span class="de">Ich heiße Ali</span> مش <span class="de">Ich bin heiße</span>.</div>`,
  ex:{de:"Ich komme aus Ägypten. Ich wohne in Kairo.",ar:"أنا من مصر. بسكن في القاهرة."},
  words:[W("ich","أنا"),W("du","أنت"),W("er","هو"),W("sie","هي (أو هم)"),W("wir","احنا"),W("ihr","أنتم"),W("heißen","اسمه (فعل)"),W("Ägypten","مصر"),W("Kairo","القاهرة"),W("müde","تعبان"),W("hier","هنا"),W("sehr","جدًا")],
- phrases:[["Ich heiße Moaaz.","اسمي معاذ."],["Wie heißt du?","اسمك إيه؟"],["Woher kommst du?","من أين أنت؟"],["Ich komme aus Ägypten.","أنا من مصر."],["Ich wohne in Kairo.","أنا بسكن في القاهرة."],["Freut mich!","تشرفت!"]],
+ phrases:[["Ich heiße Alex.","اسمي أليكس."],["Wie heißt du?","اسمك إيه؟"],["Woher kommst du?","من أين أنت؟"],["Ich komme aus Ägypten.","أنا من مصر."],["Ich wohne in Kairo.","أنا بسكن في القاهرة."],["Freut mich!","تشرفت!"]],
  gaps:[
   {s:"Ich ___ müde.",a:"bin",o:["bin","bist","ist","sind"]},
   {s:"Du ___ hier.",a:"bist",o:["bist","bin","ist","seid"]},
   {s:"Er ___ sehr müde.",a:"ist",o:["ist","bist","sind","bin"]},
   {s:"Wir ___ hier.",a:"sind",o:["sind","seid","ist","bin"]},
   {s:"Ihr ___ müde.",a:"seid",o:["seid","sind","bist","ist"]},
-  {s:"Ich ___ Moaaz.",a:"heiße",o:["heiße","bin","heißt","habe"]},
+  {s:"Ich ___ Alex.",a:"heiße",o:["heiße","bin","heißt","habe"]},
   {s:"Ich ___ aus Ägypten.",a:"komme",o:["komme","kommst","kommen","bin komme"]}
  ],
  tiles:[["Ich bin müde","أنا تعبان"],["Wir sind hier","احنا هنا"],["Er ist sehr müde","هو تعبان جدًا"],["Ich komme aus Ägypten","أنا من مصر"],["Ich wohne in Kairo","أنا بسكن في القاهرة"]],
@@ -190,7 +190,7 @@ const UNITS = [
   {q:"أي جملة صح؟",o:["Ich heiße Ali.","Ich bin heiße Ali.","Ich habe Ali.","Ich heißt Ali."],a:0}
  ],
  dlg:{title:"أول لقاء",turns:[
-  {o:"Hallo! Wie heißt du?",oa:"أهلا! اسمك إيه؟",me:["Ich heiße Moaaz.","Ich bin Kairo.","Ich habe Moaaz.","Ich heißt Moaaz."]},
+  {o:"Hallo! Wie heißt du?",oa:"أهلا! اسمك إيه؟",me:["Ich heiße Alex.","Ich bin Kairo.","Ich habe Alex.","Ich heißt Alex."]},
   {o:"Freut mich! Woher kommst du?",oa:"تشرفت! من أين أنت؟",me:["Ich komme aus Ägypten.","Ich wohne aus Ägypten.","Ich bin Ägypten.","Ich komme in Ägypten."]},
   {o:"Und wo wohnst du?",oa:"وإنت بتسكن فين؟",me:["Ich wohne in Kairo.","Ich komme Kairo.","Ich bin wohne Kairo.","Ich wohnst in Kairo."]},
   {o:"Schön! Tschüss!",oa:"جميل! مع السلامة!",me:["Tschüss!","Guten Morgen!","Ja, bitte.","Ich heiße Tschüss."]}
@@ -500,7 +500,7 @@ const UNITS = [
   {q:"<span class='de'>einkaufen</span> يعني؟",o:["يتسوّق","يبيع","يدفع","يطبخ"],a:0}
  ],
  dlg:{title:"دعوة للسينما",turns:[
-  {o:"Hallo Moaaz! Gehst du heute mit ins Kino?",oa:"أهلا معاذ! رايح معانا السينما النهاردة؟",me:["Ja, gern! Wann fängt der Film an?","Ich fange das Kino an.","Das Kino geht aus.","Ich rufe das Kino an."]},
+  {o:"Hallo Alex! Gehst du heute mit ins Kino?",oa:"أهلا أليكس! رايح معانا السينما النهاردة؟",me:["Ja, gern! Wann fängt der Film an?","Ich fange das Kino an.","Das Kino geht aus.","Ich rufe das Kino an."]},
   {o:"Er fängt um acht Uhr an.",oa:"بيبدأ الساعة تمنية.",me:["Gut, ich komme mit.","Gut, ich stehe das Kino.","Ich lade das Kino ein.","Ich sehe fern das Kino."]},
   {o:"Super! Ich rufe dich später an.",oa:"تمام! هكلمك بعدين.",me:["Okay, bis später!","Ich stehe später auf.","Du fängst später an.","Ich sehe später fern, danke."]}
  ]}
@@ -825,7 +825,7 @@ const UNITS = [
  intro:`<p>موقف كامل: بتحجز أوضة وبتوصل الفندق. مراجعة لكل القواعد اللي فاتت في موقف واحد:</p>
  <table>
  <tr><td><span class="de">Ich habe ein Zimmer reserviert.</span></td><td>حاجز أوضة. (<span class="de">Perfekt</span>)</td></tr>
- <tr><td><span class="de">Ich habe eine Reservierung auf den Namen Nabawy.</span></td><td>عندي حجز باسم نبوي.</td></tr>
+ <tr><td><span class="de">Ich habe eine Reservierung auf den Namen Alex.</span></td><td>عندي حجز باسم أليكس.</td></tr>
  <tr><td><span class="de">Ein Doppelzimmer mit Frühstück, bitte.</span></td><td>أوضة دبل بالفطار لو سمحت.</td></tr>
  <tr><td><span class="de">Für zwei Nächte.</span></td><td>لمدة ليلتين.</td></tr>
  <tr><td><span class="de">Kann ich mit Karte zahlen?</span></td><td>ممكن أدفع بالكارت؟</td></tr></table>
@@ -848,7 +848,7 @@ const UNITS = [
   {q:"<span class='de'>Wir sind geflogen</span> - ليه <span class='de'>sind</span>؟",o:["fliegen فعل حركة بياخد sein","غلط","عشان الماضي البسيط","عشان الجمع"],a:0}
  ],
  dlg:{title:"في ريسيبشن الفندق",turns:[
-  {o:"Guten Abend! Kann ich Ihnen helfen?",oa:"مساء الخير! أقدر أساعدك؟",me:["Ja, ich habe ein Zimmer reserviert, auf den Namen Nabawy.","Ja, ich habe reservieren ein Zimmer.","Ich bin ein Zimmer.","Ich will reserviert haben."]},
+  {o:"Guten Abend! Kann ich Ihnen helfen?",oa:"مساء الخير! أقدر أساعدك؟",me:["Ja, ich habe ein Zimmer reserviert, auf den Namen Alex.","Ja, ich habe reservieren ein Zimmer.","Ich bin ein Zimmer.","Ich will reserviert haben."]},
   {o:"Ja, ein Doppelzimmer für zwei Nächte, mit Frühstück. Ihren Pass, bitte.",oa:"أيوه، أوضة دبل ليلتين بالفطار. الباسبور لو سمحت.",me:["Hier, bitte. Ist das Frühstück inklusive?","Hier ist mein Zimmer.","Ich habe den Pass reserviert.","Das Frühstück ist mein Pass."]},
   {o:"Ja, es ist inklusive. Guten Aufenthalt!",oa:"أيوه شامل. إقامة سعيدة!",me:["Danke! Wann gibt es Frühstück?","Danke, ich bin inklusive.","Das Frühstück ist gewesen.","Ich habe geflogen, danke."]}
  ]}
@@ -881,7 +881,7 @@ const UNITS = [
   {q:"<span class='de'>Hast du Lust?</span> يعني؟",o:["عندك نية / مزاج؟","عندك فلوس؟","جعان؟","عندك وقت؟"],a:0}
  ],
  dlg:{title:"مكالمة مع صاحب",turns:[
-  {o:"Hallo Moaaz! Wie war deine Woche?",oa:"أهلا معاذ! كان أسبوعك إزاي؟",me:["Stressig! Ich musste viel arbeiten, weil der Chef viele Termine gemacht hat.","Stressig, weil ich habe arbeiten müssen gewesen.","Meine Woche war gemacht.","Ich habe stressig gearbeitet gemusst."]},
+  {o:"Hallo Alex! Wie war deine Woche?",oa:"أهلا أليكس! كان أسبوعك إزاي؟",me:["Stressig! Ich musste viel arbeiten, weil der Chef viele Termine gemacht hat.","Stressig, weil ich habe arbeiten müssen gewesen.","Meine Woche war gemacht.","Ich habe stressig gearbeitet gemusst."]},
   {o:"Oh je! Und was hast du am Wochenende vor?",oa:"أوه! وناوي تعمل إيه في نهاية الأسبوع؟",me:["Ich habe vor, am Samstag ins Kino zu gehen. Hast du Lust mitzukommen?","Ich habe vor dass ich gehe ins Kino.","Ich will vor haben Kino.","Am Samstag habe ich vor gegangen."]},
   {o:"Gute Idee! Ich weiß nicht, ob ich Zeit habe, aber ich rufe dich an, wenn ich es weiß.",oa:"فكرة حلوة! مش عارف لو عندي وقت، بس هكلمك لما أعرف.",me:["Super! Ich hoffe, dass du mitkommst.","Super, ich hoffe dass du kommst mit gewesen.","Ich hoffe ob du kommst.","Wenn du kommst, hoffe ich dass."]}
  ]}
@@ -893,7 +893,7 @@ const PLACE = [
  ["a0-2","<span class='de'>zwölf</span> =",["12","2","20","22"]],
  ["a1-1","<span class='de'>Guten Abend</span> بتتقال؟",["بالمساء","الصبح","قبل النوم","وانت ماشي"]],
  ["a1-2","<span class='de'>Du ___ aus Ägypten.</span>",["bist","bin","ist","sind"]],
- ["a1-2","<span class='de'>Ich ___ Moaaz.</span>",["heiße","bin","heißt","habe"]],
+ ["a1-2","<span class='de'>Ich ___ Alex.</span>",["heiße","bin","heißt","habe"]],
  ["a1-3","<span class='de'>Er ___ einen Bruder.</span>",["hat","habe","hast","haben"]],
  ["a1-4","<span class='de'>___ Frau ist müde.</span>",["Die","Der","Das","Den"]],
  ["a1-5","<span class='de'>Wir ___ in Kairo. (wohnen)</span>",["wohnen","wohnt","wohne","wohnst"]],
@@ -920,7 +920,7 @@ const PLACE = [
 /* ================= STATE ================= */
 const KEY = "german_learning_v1";
 let memFallback = false;
-function blank(){return {v:1,units:{},cards:{},days:{},speak:{},known:{},placed:false,minutes:0,stars:0}}
+function blank(){return {name:"Alex",v:1,units:{},cards:{},days:{},speak:{},known:{},placed:false,minutes:0,stars:0}}
 let S = blank();
 function load(){
   try{const r=localStorage.getItem(KEY); if(r){const o=JSON.parse(r); S=Object.assign(blank(),o);} }
@@ -1048,6 +1048,10 @@ function exOk(e){
 
 /* ================= VIEWS ================= */
 const app=$("#app");
+function NM(v){const n=String((S&&S.name)||"Alex").trim()||"Alex";const safe=n.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));return String(v).split("Alex").join(safe)}
+const _ih=Object.getOwnPropertyDescriptor(Element.prototype,"innerHTML");
+Object.defineProperty(app,"innerHTML",{configurable:true,get(){return _ih.get.call(app)},set(v){_ih.set.call(app,NM(v))}});
+
 function setNav(on){
   $("#nav").innerHTML=[["#/","🏠","الرئيسية"],["#/review","🔁","مراجعة"],["#/speak","🎙","كلام"],["#/me","⚙️","أنا"]].map(([h,i,t])=>`<a href="${h}" class="${on===h?"on":""}"><b>${i}</b>${t}</a>`).join("");
 }
@@ -1240,12 +1244,14 @@ function viewSpeak(id){
 function viewMe(){
   setNav("#/me");
   app.innerHTML=head("أنا")+`<main>
+  <div class="card"><h3>اسمك</h3><div class="mut">بيتسأل مرة واحدة وبيتحفظ على الجهاز بس، ومش بيتبعت لأي حتة.</div><input id="nm" value="${esc(S.name||"Alex")}" maxlength="24" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccd;font:inherit;margin:8px 0"><button class="btn alt" id="nmsave">حفظ الاسم</button></div>
   <div class="card"><h3>الصوت</h3><div class="mut">${TTS.ok?(TTS.loaded?(TTS.hasDe?"صوت ألماني متاح ✓":"مفيش صوت ألماني متثبّت"):"لسه بيحمّل الأصوات... جرّب الزرار"):"الصوت مش مدعوم"}</div><div class="row"><button class="btn alt" onclick="speak('Guten Tag! Wie geht es dir?')">جرّب 🔊</button><button class="btn alt" onclick="speak('Guten Tag! Wie geht es dir?',true)">🐢 بطيء</button></div></div>
   <div class="card"><h3>نسخة احتياطية</h3><div class="mut">انسخ النص ده واحتفظ بيه. ولو التقدم ضاع، الصقه في الخانة تحت.</div>
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
   <div class="card mut">النسخة 7 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
 }
