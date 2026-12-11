@@ -1087,6 +1087,7 @@ function viewUnit(id){
   setNav("#/"); const st=S.units[id]||(S.units[id]={});
   let h=head(esc(u.t),"#/")+`<main>
   <div class="card">${u.intro}</div>
+  <div class="card"><h3>سماع وإملاء</h3><div class="mut">تسمع الجملة وتختار معناها، وبعدها تكتبها من السمع. وفيه سرعة أبطأ.</div><a class="btn" href="#/listen/${u.id}" style="display:inline-block;margin-top:8px">ابدأ تمرين السماع</a></div>
   <div class="card"><h3>مثال</h3><div class="row"><div class="de" style="font-size:20px">${esc(u.ex.de)}</div>${sayBtn(u.ex.de)}</div><div class="mut">${esc(u.ex.ar)}</div></div>
   <div class="card"><h3>الكلمات (${u.words.length})</h3><table>`+u.words.map(w=>`<tr><td style="width:44px">${sayBtn(full(w))}</td><td><span class="de">${esc(full(w))}</span>${w.pl?`<div class="mut de" style="font-weight:400">Pl: die ${esc(w.pl)}</div>`:""}</td><td>${esc(w.ar)}</td></tr>`).join("")+`</table></div>`;
   if(u.phrases.length) h+=`<div class="card"><h3>جمل</h3>`+u.phrases.map(p=>`<div class="row" style="margin:6px 0"><div style="flex:1"><span class="de">${esc(p[0])}</span><div class="mut">${esc(p[1])}</div></div>${sayBtn(p[0])}</div>`).join("")+`</div>`;
@@ -1212,6 +1213,87 @@ async function startRec(key,btn,status){
     status.innerHTML=`<div class="warn">مقدرتش أفتح المايك (${esc(e.name||"error")}). اسمح للمايك لـ Chrome من إعدادات الموقع. ولو الملف مفتوح من تطبيق الملفات وبيرفض، ابعتلي وأنا أجرب طريقة تانية.</div>`;
   }
 }
+/* ================= LISTENING (work order 1, item 4) ================= */
+function speakRate(text, rate) {
+  if (!TTS.ok) { toast("الجهاز مش بيدعم الصوت هنا. جرّب Chrome."); return; }
+  try {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(String(text).replace(/[…]/g, ""));
+    u.lang = "de-DE"; if (TTS.voice) u.voice = TTS.voice; u.rate = rate;
+    speechSynthesis.speak(u);
+  } catch (e) { toast("حصلت مشكلة في الصوت"); }
+}
+function listenItems(u) {
+  const items = [];
+  (u.phrases || []).forEach((p) => { if (p[0] && p[1]) items.push({ de: p[0], ar: p[1] }); });
+  if (!items.length && u.ex && u.ex.de) items.push({ de: u.ex.de, ar: u.ex.ar });
+  (u.dlg && u.dlg.turns ? u.dlg.turns : []).forEach((t) => { if (t.o && t.oa) items.push({ de: t.o, ar: t.oa }); });
+  return items;
+}
+function viewListen(id) {
+  const u = unitById(id); if (!u) { location.hash = "#/"; return; }
+  setNav("#/");
+  const items = listenItems(u);
+  if (!items.length) { app.innerHTML = head("تمرين سماع", "#/unit/" + id) + `<main><div class="card"><h3>الوحدة دي مفيهاش جمل بعد</h3></div></main>`; return; }
+  const others = [];
+  UNITS.forEach((x) => listenItems(x).forEach((it) => { if (it.ar) others.push(it.ar); }));
+  let i = 0, stage = "meaning", right = 0, tries = 0;
+  const done = () => {
+    const st = S.listen || (S.listen = {});
+    const prev = st[id] || { best: 0 };
+    st[id] = { best: Math.max(prev.best || 0, right), last: right, of: items.length, day: dayStr(new Date()) };
+    save();
+    app.innerHTML = head("تمرين سماع", "#/unit/" + id) + `<main>
+      <div class="card"><h3>خلصت</h3><div class="big">${right} من ${items.length}</div>
+      <div class="mut">كل جملة سمعتها واخترت معناها، وبعدها كتبتها من السمع.</div></div>
+      <div class="card"><button class="btn" id="again">جرّب تاني</button></div></main>`;
+    $("#again").onclick = () => viewListen(id);
+  };
+  const round = () => {
+    if (i >= items.length) { done(); return; }
+    const it = items[i];
+    if (stage === "meaning") {
+      const wrongs = others.filter((a) => a !== it.ar).sort(() => Math.random() - 0.5).slice(0, 3);
+      const opts = [it.ar, ...wrongs].sort(() => Math.random() - 0.5);
+      app.innerHTML = head("تمرين سماع", "#/unit/" + id) + `<main>
+        <div class="card"><h3>اسمع واختار المعنى (${i + 1}/${items.length})</h3>
+        <div class="row"><button class="btn" id="play">▶ اسمع</button><button class="btn alt" id="slow">أبطأ ×0.75</button></div>
+        <div class="mut">اسمع الجملة الأول، وبعدين اختار معناها.</div></div>
+        <div class="card">${opts.map((o, k) => `<button class="btn alt" data-k="${k}" style="display:block;width:100%;margin:6px 0;text-align:right">${esc(o)}</button>`).join("")}</div></main>`;
+      $("#play").onclick = () => speakRate(it.de, 0.85);
+      $("#slow").onclick = () => speakRate(it.de, 0.75);
+      speakRate(it.de, 0.85);
+      app.querySelectorAll("[data-k]").forEach((b) => {
+        b.onclick = () => {
+          tries += 1;
+          if (opts[+b.dataset.k] === it.ar) { right += 1; toast("صح ✓"); stage = "dictation"; round(); }
+          else { b.style.borderColor = "#c0392b"; toast("مش دي. اسمع تاني."); }
+        };
+      });
+      return;
+    }
+    // dictation
+    app.innerHTML = head("تمرين سماع", "#/unit/" + id) + `<main>
+      <div class="card"><h3>اكتب اللي سمعته (${i + 1}/${items.length})</h3>
+      <div class="row"><button class="btn" id="play">▶ اسمع</button><button class="btn alt" id="slow">أبطأ ×0.75</button></div>
+      <input id="dict" placeholder="اكتب الجملة بالألماني" style="width:100%;padding:12px;border-radius:12px;border:1px solid #ccd;font:inherit;margin:10px 0">
+      <button class="btn" id="check">تحقق</button>
+      <div class="mut" id="fb"></div></div></main>`;
+    $("#play").onclick = () => speakRate(it.de, 0.85);
+    $("#slow").onclick = () => speakRate(it.de, 0.75);
+    speakRate(it.de, 0.85);
+    $("#check").onclick = () => {
+      const typed = ($("#dict").value || "").trim().toLowerCase().replace(/[.,!?;:]/g, "").replace(/\s+/g, " ");
+      const want = it.de.trim().toLowerCase().replace(/[.,!?;:]/g, "").replace(/\s+/g, " ");
+      const ok = typed === want;
+      if (ok) right += 1;
+      $("#fb").innerHTML = ok ? "صح ✓" : `الصح: <span class="de">${esc(it.de)}</span>`;
+      setTimeout(() => { i += 1; stage = "meaning"; round(); }, ok ? 700 : 1800);
+    };
+  };
+  round();
+}
+
 function viewSpeak(id){
   setNav("#/speak");
   let phrases=[];
@@ -1267,6 +1349,7 @@ function route(){
    case "place":return viewPlace2();
    case "dialog":return viewDialog(p[1]);
    case "speak":return viewSpeak(p[1]);
+    case "listen":return viewListen(p[1]);
    case "me":return viewMe();
    default:return viewHome();
   }
