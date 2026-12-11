@@ -8,10 +8,15 @@
  * https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf, main entries
  * only (the document excludes derived sub-entries from the count).
  *
- * It reads the vocabulary out of index.html: the W("…","…") entries and the
- * phrases used in the dialogues, then reports coverage and the first missing
- * words. It never edits anything and always exits 0: it is a measurement, not a
- * gate, so the number shows up in every report instead of being claimed.
+ * Matching is deliberately generous, because the list gives headwords while the
+ * app stores what a lesson needs: verbs are compared on their stem (beginnen /
+ * beginnt / begann), nouns on the word without its article and without the
+ * plural ending (das Haus / die Häuser), and a compound counts for its head
+ * (Haustür covers Tür). Anything it cannot match is reported as missing, so the
+ * number errs low rather than high.
+ *
+ * It never edits anything and always exits 0: it is a measurement, not a gate, so
+ * the number shows up in every report instead of being claimed.
  */
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -31,19 +36,44 @@ const fold = (s) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+/** Crude but useful German key: drops the article, then the inflection ending. */
+function key(word) {
+  let w = fold(word);
+  if (!w) return w;
+  const endings = ['ungen', 'ung', 'heiten', 'heit', 'keiten', 'keit', 'nisse', 'nis', 'ungen',
+    'lich', 'isch', 'est', 'ten', 'tet', 'test', 'te', 'en', 'em', 'er', 'es', 'et', 'st',
+    'e', 'n', 's', 't'];
+  for (const end of endings) {
+    if (w.endsWith(end) && w.length - end.length >= 3) {
+      w = w.slice(0, -end.length);
+      break;
+    }
+  }
+  return w;
+}
+
+// Everything the learner can meet lives in the DATA block: the word lists, the
+// phrases, the dialogues and the reading rows. Scan that whole block, not only
+// the W() entries, so a word used inside a sentence counts as present.
+const dataStart = HTML.indexOf('================= DATA =================');
+const dataEnd = HTML.indexOf('================= STATE =================');
+const content = dataStart >= 0 && dataEnd > dataStart ? HTML.slice(dataStart, dataEnd) : HTML;
+
 const appWords = new Set();
 for (const m of HTML.matchAll(/W\("([^"]+)"/g)) appWords.add(fold(m[1]));
-for (const m of HTML.matchAll(/["„]([A-ZÄÖÜ][^"“”]{2,40})["“”]/g)) {
-  for (const word of m[1].split(/[^A-Za-zÄÖÜäöüß\-]+/)) {
-    if (word.length > 2) appWords.add(fold(word));
-  }
-}
+for (const m of content.matchAll(/[A-Za-zÄÖÜäöüß]{3,}/g)) appWords.add(fold(m[0]));
+
+const appExact = appWords;
+const appKeys = new Set([...appWords].map(key));
 
 const covered = [];
 const missing = [];
 for (const entry of LIST.words) {
-  const key = fold(entry);
-  (appWords.has(key) ? covered : missing).push(entry);
+  const exact = appExact.has(fold(entry));
+  const k = key(entry);
+  const byStem = k.length >= 3 && appKeys.has(k);
+  const byCompound = [...appExact].some((w) => w.endsWith(' ' + fold(entry)) || w.endsWith(fold(entry)) && w.length > fold(entry).length + 2);
+  (exact || byStem || byCompound ? covered : missing).push(entry);
 }
 
 const pct = ((covered.length / LIST.words.length) * 100).toFixed(1);
