@@ -1070,7 +1070,7 @@ function viewHome(){
   if(!TTS.ok) h+=`<div class="warn">المتصفح ده مش بيدعم الصوت. افتح الملف في Chrome على الموبايل.</div>`;
   if(memFallback) h+=`<div class="warn">المتصفح مش سامح بحفظ التقدّم هنا، فالتقدم هيضيع لما تقفل. افتح الملف من Chrome مباشرة.</div>`;
   if(!S.placed) h+=`<div class="card"><h3>اختبار تحديد المستوى</h3><div class="mut">25 سؤال بيحددوا تبدأ منين، لأنك أخدت ألماني زمان.</div><button class="btn gold" onclick="location.hash='#/place'">ابدأ الاختبار</button></div>`;
-  if(nextU) h+=`<div class="card"><div class="mut">الوحدة الجاية</div><h3>${esc(nextU.t)}</h3><button class="btn" onclick="location.hash='#/unit/${nextU.id}'">كمّل ←</button></div>`;
+  if(nextU) h+=`<div class="card"><div class="mut">الوحدة الجاية</div><h3>${esc(nextU.t)}</h3><button class="btn" onclick="location.hash='#/unit/${nextU.id}'">كمّل ←</button></div>`;   h+=`<div class="card"><h3>امتحان A1 تجريبي</h3><div class="mut">سماع وقراءة وكتابة وكلام، ونتيجة لكل قسم.</div><button class="btn alt" onclick="location.hash='#/exam'">افتح الامتحان</button></div>`;
   h+=`<div class="card row" style="gap:10px"><div><h3>مراجعة</h3><div class="mut">${due} كلمة مستحقة</div></div><button class="btn alt" ${due?"":"disabled"} onclick="location.hash='#/review'">راجع</button></div>`;
   let lv="";
   UNITS.forEach((u,i)=>{
@@ -1350,7 +1350,7 @@ function route(){
    case "dialog":return viewDialog(p[1]);
    case "speak":return viewSpeak(p[1]);
     case "listen":return viewListen(p[1]);
-   case "me":return viewMe();
+   case "me":return viewMe();    case "exam":return p[1]?viewExamPart(p[1]):viewExam();
    default:return viewHome();
   }
 }
@@ -1387,8 +1387,115 @@ function selfTest(){
   S.days["2026-11-24"]=10; T("streak 0 when yesterday missed",streak()===0);
   fake=new Date(2026,11,1,0,5); S.days={"2026-11-30":900,"2026-11-29":900}; T("streak across month boundary",streak()===2);
   NOW=real; S=blank();
+  T("exam sections present", EXAM.horen.length===5&&EXAM.lesen.length===5&&EXAM.schreiben.length===2&&EXAM.sprechen.length===3);
+  T("exam answer indexes valid", EXAM.horen.every(x=>x.a>=0&&x.a<x.o.length)&&EXAM.lesen.every(x=>x.a>=0&&x.a<x.o.length));
+  T("exam total maths", (function(){const b=JSON.stringify(S.exam);S.exam={horen:{score:5,of:5},lesen:{score:4,of:5},schreiben:{score:4,of:4},sprechen:{score:5,of:6}};const t=examTotal();S.exam=b?JSON.parse(b):undefined;return t.got===18&&t.of===20})());
   return {out,fails};
 }
+
+// ---------- A1 mock exam (item 6) ----------
+const EXAM={
+ horen:[
+  {de:"Ich möchte eine Fahrkarte nach Berlin, bitte.",q:"عايز إيه؟",o:["تذكرة قطار لبرلين","فاتورة كهربا","غرفة في فندق"],a:0},
+  {de:"Der Kurs beginnt um halb neun.",q:"الدرس بيبدأ الساعة كام؟",o:["٨:٣٠","٩:٣٠","٩:٠٠"],a:0},
+  {de:"Ich habe Kopfschmerzen und brauche einen Termin.",q:"بيشتكي من إيه؟",o:["صداع","وجع سنان","زكام"],a:0},
+  {de:"Das Zimmer kostet fünfundvierzig Euro pro Nacht.",q:"السعر كام؟",o:["٤٥ يورو في الليلة","٥٤ يورو في الليلة","٤٥ يورو في الأسبوع"],a:0},
+  {de:"Kannst du mir bitte das Salz geben?",q:"بيطلب إيه؟",o:["الملح","السكر","الميّة"],a:0}
+ ],
+ lesen:[
+  {t:"Hallo Sara, ich bin heute Abend nicht zu Hause. Wir treffen uns morgen um sieben im Café. Bis dann, Omar.",q:"هما هيتقابلوا امتى وفين؟",o:["بكرة الساعة ٧ في الكافيه","النهاردة الساعة ٧ في البيت","بكرة الساعة ٩ في الشغل"],a:0},
+  {t:"Apotheke: Montag bis Freitag 8–18 Uhr, Samstag 9–13 Uhr. Sonntag geschlossen.",q:"الصيدلية فاتحة السبت امتى؟",o:["من ٩ لـ ١٣","من ٨ لـ ١٨","مقفولة"],a:0},
+  {t:"Ich wohne in einer kleinen Wohnung im dritten Stock. Sie hat zwei Zimmer und einen Balkon.",q:"الشقة فيها إيه؟",o:["أوضتين وبلكونة","٣ أوض ومطبخ","أوضة واحدة بس"],a:0},
+  {t:"Bitte nicht rauchen. Danke für Ihr Verständnis.",q:"ممنوع إيه؟",o:["التدخين","الأكل","التصوير"],a:0},
+  {t:"Mein Zug fährt um 14:20 von Gleis 5 ab.",q:"القطر بيقوم من رصيف كام؟",o:["رصيف ٥","رصيف ١٤","رصيف ٢"],a:0}
+ ],
+ schreiben:[
+  {task:"اكتب رسالة قصيرة لصاحب البيت: انتقلت للشقة الجديدة ومحتاج مفتاح تاني.",model:"Liebe Frau Weber,\n\nich bin in die neue Wohnung eingezogen. Ich brauche noch einen zweiten Schlüssel. Können Sie mir bitte einen geben?\n\nViele Grüße\nAlex",hint:"ابدأ بالتحية، قول اللي محتاجه في جملة واحدة، واقفل بتحية."},
+  {task:"اكتب دعوة قصيرة لصاحبك للعشا يوم الجمعة الساعة ٨.",model:"Hallo Omar,\n\nhast du am Freitag Zeit? Ich koche Abendessen. Wir essen um 20 Uhr bei mir. Kommst du?\n\nLiebe Grüße\nAlex",hint:"اسأل لو عنده وقت، قول الساعة والمكان، واسأله لو جاي."}
+ ],
+ sprechen:[
+  {task:"عرّف نفسك: الاسم، السن، البلد، اللغات اللي بتتكلمها.",tip:"Ich heiße Alex. Ich bin dreißig Jahre alt. Ich komme aus Ägypten. Ich spreche Arabisch und ein bisschen Deutsch."},
+  {task:"اسأل اللي قدامك يعيد الكلام لأنه مش سامع.",tip:"Wie bitte? Können Sie das bitte wiederholen? Langsamer, bitte."},
+  {task:"اطلب حاجة في مطعم أو محل.",tip:"Ich möchte bitte einen Kaffee und ein Wasser. Was kostet das?"}
+ ]
+};
+function examRes(){return S.exam||(S.exam={});}
+function examPartScore(k){const r=examRes();return (r[k]&&r[k].of)?r[k]:null;}
+function examTotal(){let got=0,of=0;["horen","lesen","schreiben","sprechen"].forEach(k=>{const p=examPartScore(k);if(p){got+=p.score;of+=p.of}});return {got,of};}
+function viewExam(){
+  setNav("#/me");
+  const rows=[["horen","🎧 سماع · Hören",5,"تسمع جملة وتختار معناها"],["lesen","📖 قراءة · Lesen",5,"تقرا نص قصير وتجاوب"],["schreiben","✍️ كتابة · Schreiben",4,"تكتب رسالتين وتقارن بالنموذج"],["sprechen","🎙 كلام · Sprechen",6,"تتكلم ٣ مواقف وتقيّم نفسك"]];
+  let h=head("امتحان A1 تجريبي","#/");
+  h+='<main><div class="card"><h3>بنفس أقسام امتحان Goethe A1</h3><div class="mut">كل قسم لوحده وله نتيجة. الترتيب مش مهم، وتقدر تعيد أي قسم في أي وقت. ده تدريب مش امتحان رسمي.</div></div>';
+  rows.forEach(([k,t,of,d])=>{const p=examPartScore(k);h+=`<div class="card"><h3>${t}</h3><div class="mut">${d}</div><div class="row"><button class="btn" onclick="location.hash='#/exam/${k}'">${p?"أعد القسم":"ابدأ القسم"}</button>${p?`<b>${p.score} من ${p.of}</b>`:""}</div></div>`;});
+  const tot=examTotal();
+  if(tot.of) h+=`<div class="card"><h3>المجموع</h3><div class="big">${tot.got} من ${tot.of}</div><div class="mut">ده مجموع اللي عملته لحد دلوقتي، مش درجة نهائية.</div></div>`;
+  h+='</main>';
+  app.innerHTML=h;
+}
+function viewExamPart(k){
+  setNav("#/me");
+  const back="#/exam";
+  if(k==="horen"||k==="lesen"){
+    const items=EXAM[k], title=k==="horen"?"امتحان · سماع":"امتحان · قراءة";
+    let i=0,right=0;
+    const draw=()=>{
+      if(i>=items.length){
+        const r=examRes(); r[k]={score:right,of:items.length,day:dayStr(new Date())}; save();
+        app.innerHTML=head(title,back)+`<main><div class="card"><h3>خلصت القسم</h3><div class="big">${right} من ${items.length}</div><div class="row"><button class="btn" onclick="location.hash='${back}'">رجوع للامتحان</button><button class="btn alt" onclick="location.hash='#/exam/${k}'">إعادة</button></div></div></main>`;
+        return;
+      }
+      const it=items[i];
+      const idx=shuffle(it.o.map((_,n)=>n));
+      let h=head(title,back)+`<main><div class="card"><div class="mut">سؤال ${i+1} من ${items.length}</div>`;
+      if(k==="horen"){
+        h+=`<button class="btn gold" id="play">🔊 اسمع الجملة</button><div class="mut" id="heard">لو مش سامع، دوس تاني. الزرار البطيء بيشغلها على 0.75.</div>`;
+      }else{
+        h+=`<div class="card" style="background:#f6f8ff"><b style="direction:ltr;display:block;text-align:left">${esc(it.t)}</b></div>`;
+      }
+      h+=`<h3>${esc(it.q)}</h3>`;
+      idx.forEach((n,pos)=>{h+=`<button class="btn alt opt" data-n="${n}" style="width:100%;margin:6px 0">${esc(it.o[n])}</button>`;});
+      h+='</div></main>';
+      app.innerHTML=h;
+      if(k==="horen"){
+        const go=(slow)=>{try{speak(it.de,slow)}catch(e){}};
+        document.getElementById("play").onclick=()=>go(false);
+        const heard=document.getElementById("heard");
+        heard.onclick=()=>go(true);
+      }
+      document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+        const n=+b.dataset.n;
+        if(n===it.a){right++;b.style.background="#d6f5d6";}
+        else{b.style.background="#ffd9d9";document.querySelectorAll(".opt").forEach(x=>{if(+x.dataset.n===it.a)x.style.background="#d6f5d6"})}
+        document.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+        setTimeout(()=>{i++;draw()},n===it.a?450:1200);
+      });
+    };
+    draw();return;
+  }
+  // writing and speaking: tasks with model answer and self-rating
+  const items=EXAM[k], title=k==="schreiben"?"امتحان · كتابة":"امتحان · كلام";
+  let i=0,score=0;
+  const per=k==="schreiben"?2:2;
+  const draw=()=>{
+    if(i>=items.length){
+      const r=examRes(); r[k]={score:score,of:items.length*per,day:dayStr(new Date())}; save();
+      app.innerHTML=head(title,back)+`<main><div class="card"><h3>خلصت القسم</h3><div class="big">${score} من ${items.length*per}</div><div class="mut">التقييم منك لنفسك، وده اللي بيوريك مستواك الحقيقي.</div><div class="row"><button class="btn" onclick="location.hash='${back}'">رجوع للامتحان</button><button class="btn alt" onclick="location.hash='#/exam/${k}'">إعادة</button></div></div></main>`;
+      return;
+    }
+    const it=items[i];
+    let h=head(title,back)+`<main><div class="card"><div class="mut">${k==="schreiben"?"مهمة":"موقف"} ${i+1} من ${items.length}</div><h3>${esc(it.task)}</h3>`;
+    if(k==="schreiben"){h+=`<textarea id="ans" rows="5" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccd;font:inherit;direction:ltr" placeholder="Schreib hier..."></textarea>`;}
+    else{h+=`<button class="btn gold" id="say">🎙 اسمع المثال (لو حبيت)</button>`;}
+    h+=`<div class="card" style="background:#f7f7fb"><div class="mut">نموذج إجابة</div><b style="direction:ltr;display:block;text-align:left;white-space:pre-line">${esc(it.model||it.tip)}</b>${it.hint?`<div class="mut">${esc(it.hint)}</div>`:""}</div>`;
+    h+=`<div class="mut">قيّم نفسك بصراحة:</div><div class="row"><button class="btn" data-s="2">كامل ✓</button><button class="btn alt" data-s="1">ناقص</button><button class="btn alt" data-s="0">مش كتبت / مش قلت</button></div></div></main>`;
+    app.innerHTML=h;
+    if(k==="sprechen"){document.getElementById("say").onclick=()=>{try{speak(it.tip)}catch(e){}};}
+    document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{score+=+b.dataset.s;i++;draw();});
+  };
+  draw();
+}
+
 (function(){
   load();
   if(location.search.indexOf("selftest")>=0){
