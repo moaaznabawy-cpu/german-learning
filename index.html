@@ -1065,7 +1065,7 @@ function viewHome(){
   let h=head("تعلّم الألماني 🇩🇪");
   h+=`<main>
   <div class="card row"><div class="ring" id="ring"><span></span></div>
-  <div><b>هدف النهاردة: 15 دقيقة</b><div class="mut">سلسلة الأيام: <b>${streak()}</b> 🔥 · نجوم: ${S.stars} ⭐</div></div></div>`;
+  <div><a href="#/dash" style="color:inherit;text-decoration:none"><b>هدف النهاردة: 15 دقيقة ›</b></a><div class="mut">سلسلة الأيام: <b>${streak()}</b> 🔥 · نجوم: ${S.stars} ⭐</div></div></div>`;
   if(TTS.ok&&TTS.loaded&&TTS.hasDe===false) h+=`<div class="warn">مش لاقي صوت ألماني على الموبايل. فعّله من: الإعدادات ← إدارة عامة ← اللغة ← تحويل النص إلى كلام ← محرك Google ← تثبيت بيانات الصوت ← ألماني. بعدها اقفل Chrome وافتحه تاني.</div>`;
   if(!TTS.ok) h+=`<div class="warn">المتصفح ده مش بيدعم الصوت. افتح الملف في Chrome على الموبايل.</div>`;
   if(memFallback) h+=`<div class="warn">المتصفح مش سامح بحفظ التقدّم هنا، فالتقدم هيضيع لما تقفل. افتح الملف من Chrome مباشرة.</div>`;
@@ -1350,7 +1350,7 @@ function route(){
    case "dialog":return viewDialog(p[1]);
    case "speak":return viewSpeak(p[1]);
     case "listen":return viewListen(p[1]);
-   case "me":return viewMe();    case "exam":return p[1]?viewExamPart(p[1]):viewExam();
+   case "me":return viewMe();    case "exam":return p[1]?viewExamPart(p[1]):viewExam();    case "dash":return viewDash();
    default:return viewHome();
   }
 }
@@ -1494,6 +1494,47 @@ function viewExamPart(k){
     document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{score+=+b.dataset.s;i++;draw();});
   };
   draw();
+}
+
+
+// ---------- one dashboard (item 7) ----------
+function dashStats(){
+  const lv={};
+  UNITS.forEach(u=>{
+    const L=u.lvl||"?";
+    if(!lv[L]) lv[L]={units:0,done:0,words:0,known:0};
+    lv[L].units++;
+    const st=S.units[u.id]||{};
+    const fin=!!st.done || !!S.known[u.id];
+    if(fin) lv[L].done++;
+    const w=(u.words||[]).length;
+    lv[L].words+=w;
+    if(fin) lv[L].known+=w;
+  });
+  const order=Object.keys(lv).sort();
+  return {lv,order};
+}
+function viewDash(){
+  setNav("#/me");
+  const {lv,order}=dashStats();
+  const sec=todaySec(), goalMin=Math.round(GOAL/60);
+  const doneMin=Math.floor(sec/60);
+  const pct=Math.min(100,Math.round(sec/GOAL*100));
+  let h=head("لوحتي","#/");
+  h+='<main>';
+  h+=`<div class="card"><h3>هدف النهاردة</h3><div class="mut">${doneMin} من ${goalMin} دقيقة · ${pct}٪</div><div style="height:10px;background:#dde3f0;border-radius:6px;overflow:hidden;margin:8px 0"><div style="height:100%;width:${pct}%;background:var(--gold)"></div></div><div class="mut">${pct>=100?"خلصت هدف النهاردة ✓":"فاضل "+Math.max(0,goalMin-doneMin)+" دقيقة"}</div></div>`;
+  h+=`<div class="card row"><div><b>سلسلة الأيام: ${streak()}</b><div class="mut">${streak()?"كمّل كل يوم عشان السلسلة متتقطعش":"ابدأ النهاردة"}</div></div><div><b>${S.stars} ⭐</b><div class="mut">نجوم</div></div></div>`;
+  h+='<div class="card"><h3>الكلمات لكل مستوى</h3><div class="mut">الكلمات اللي في الوحدات اللي خلّصتها أو عرفتها من اختبار تحديد المستوى.</div>';
+  order.forEach(L=>{
+    const x=lv[L];
+    const wp=x.words?Math.round(x.known/x.words*100):0;
+    h+=`<div style="margin:10px 0"><b>${L}</b> <span class="mut">· ${x.done} من ${x.units} وحدة · ${x.known} من ${x.words} كلمة (${wp}٪)</span><div style="height:8px;background:#e9edf6;border-radius:5px;overflow:hidden;margin-top:4px"><div style="height:100%;width:${wp}%;background:#4b7bec"></div></div></div>`;
+  });
+  h+='</div>';
+  const due=dueKeys().length;
+  h+=`<div class="card"><h3>المراجعة</h3><div class="mut">${due?due+" كلمة مستحقة للمراجعة النهاردة":"مفيش مراجعة مستحقة دلوقتي"}</div>${due?`<button class="btn" onclick="location.hash='#/review'">راجع</button>`:""}</div>`;
+  h+='</main>';
+  app.innerHTML=h;
 }
 
 (function(){
