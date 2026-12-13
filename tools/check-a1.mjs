@@ -81,4 +81,7 @@ console.log(`Official Goethe A1 list: ${LIST.words.length} main entries (${LIST.
 console.log(`App vocabulary seen: ${appWords.size} distinct items`);
 console.log(`Covered: ${covered.length}/${LIST.words.length} (${pct}%)`);
 console.log(`Missing: ${missing.length}`);
-console.log(`First missing: ${missing.slice(0, 40).join(', ')}`);
+const showAll = process.argv.includes('--all');
+console.log(showAll
+  ? `Missing words: ${missing.join(', ')}`
+  : `First missing: ${missing.slice(0, 40).join(', ')}`);
