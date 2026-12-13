@@ -41,6 +41,9 @@ for (const file of FILES) {
   for (const [wrong, right] of SPLITS) {
     lines.forEach((line, i) => {
       if (!line.includes(wrong)) return;
+      // a line that shows the wrong form next to the right one is documentation,
+      // not a typo in the content
+      if (line.includes(right)) return;
       bad++;
       console.log(`${file}:${i + 1}  «${wrong}» — الصح «${right}»`);
       console.log(`    ${line.trim().slice(0, 140)}`);
