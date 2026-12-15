@@ -1419,6 +1419,52 @@ const UNITS = [
  tiles:[["Ich bin heute sauer auf ihn","أنا زعلان منه النهاردة"],["Der Film ist sehr spannend","الفيلم مشوّق جدًا"],["Die Aufgabe ist schwierig","المهمة صعبة"],["Das ist wirklich gut","ده بجد كويس"]],
  dlg:null
 },
+{
+ id:"a2-24", lvl:"A2", t:"مفردات: كلمات بتربط الكلام", de:"Wortschatz: Verbinden und Begründen",
+ intro:`<p>كلمات صغيرة بتخلّي كلامك مترابط: سبب، نتيجة، تأكيد، ورفض بأدب.</p>
+<div class="note"><span class="de">deshalb</span> = عشان كده، <span class="de">außerdem</span> = وكمان، <span class="de">doch</span> = بس/بالعكس (بتغيّر معنى الجملة).</div>`,
+ ex:{de:"Ich habe keine Zeit, deshalb komme ich nicht.",ar:"معنديش وقت، عشان كده مش هاجي."},
+ words:[W("außerdem","وكمان"),W("außerhalb","برّه / خارج"),W("deshalb","عشان كده"),W("direkt","مباشرة"),W("doch","بس / بالعكس"),W("dringend","ضروري جدًا"),W("eigentlich","في الحقيقة"),W("einverstanden","موافق"),W("fast","تقريبًا"),W("fleißig","مجتهد"),W("freiwillig","باختياره"),W("diskutieren","يناقش"),W("fotografieren","يصوّر"),W("erreichen","يوصل / يلحق"),W("fallen","يقع"),W("fantastisch","رائع")],
+ qs:[],
+ phrases:[["Ich habe keine Zeit, deshalb komme ich nicht.","معنديش وقت، عشان كده مش هاجي."],["Außerdem ist es zu teuer.","وكمان هو غالي أوي."],["Er wohnt außerhalb der Stadt.","هو ساكن برّه المدينة."],["Ich bin einverstanden.","أنا موافق."],["Es ist dringend, ruf bitte an.","الموضوع ضروري، اتصل من فضلك."],["Eigentlich wollte ich nicht kommen.","في الحقيقة مكنتش ناوي آجي."],["Das ist fast fertig.","ده خلص تقريبًا."],["Sie ist eine fleißige Schülerin.","هي طالبة مجتهدة."],["Er hilft freiwillig.","هو بيساعد باختياره."],["Wir diskutieren das morgen.","هنناقش ده بكرة."],["Darf ich das fotografieren?","ينفع أصوّر ده؟"],["Ich erreiche den Zug nicht.","مش هلحق القطر."],["Pass auf, du fällst!","خد بالك، هتقع!"],["Das Konzert war fantastisch.","الحفلة كانت رائعة."],["Komm direkt nach der Schule.","تعالى مباشرة بعد المدرسة."],["Doch, das stimmt!","بالعكس، ده صح!"]],
+ gaps:[
+  {s:"Ich habe keine Zeit, ___ komme ich nicht.",a:"deshalb",o:["deshalb","außerdem","doch","fast"]},
+  {s:"___ ist es zu teuer.",a:"Außerdem",o:["Außerdem","Deshalb","Fast","Direkt"]},
+  {s:"Er wohnt ___ der Stadt.",a:"außerhalb",o:["außerhalb","außerdem","deshalb","fast"]},
+  {s:"Ich bin ___.",a:"einverstanden",o:["einverstanden","dringend","fleißig","direkt"]},
+  {s:"Es ist ___, ruf bitte an.",a:"dringend",o:["dringend","fast","direkt","fleißig"]},
+  {s:"Das ist ___ fertig.",a:"fast",o:["fast","doch","direkt","außerhalb"]},
+  {s:"Sie ist eine ___ Schülerin.",a:"fleißige",o:["fleißige","fast","direkte","dringende"]},
+  {s:"Wir ___ das morgen.",a:"diskutieren",o:["diskutieren","diskutiere","diskutiert","diskutierte"]},
+  {s:"Ich ___ den Zug nicht.",a:"erreiche",o:["erreiche","erreichen","erreichst","erreicht"]},
+  {s:"Pass auf, du ___!",a:"fällst",o:["fällst","falle","fallen","fällt"]}
+ ],
+ tiles:[["Das ist fast fertig","ده خلص تقريبًا"],["Ich bin einverstanden","أنا موافق"],["Das ist fast fertig","ده خلص تقريبًا"],["Das Konzert war fantastisch","الحفلة كانت رائعة"]],
+ dlg:null
+},
+{
+ id:"a2-25", lvl:"A2", t:"مفردات: مناسبات وحياة", de:"Wortschatz: Feste und Alltag",
+ intro:`<p>كلمات المناسبات والحياة اليومية: حفلات، أجازات، وحاجات بتحصل في يومك.</p>
+<div class="note"><span class="de">Feierabend</span> = نهاية يوم الشغل، <span class="de">Ermäßigung</span> = تخفيض، <span class="de">erkältet</span> = مزكّم/عنده برد.</div>`,
+ ex:{de:"Endlich Feierabend!",ar:"أخيرًا خلصت الشغل!"},
+ words:[W("Feierabend","نهاية يوم الشغل","der","Feierabende"),W("Fest","حفل / مهرجان","das","Feste"),W("Festival","مهرجان","das","Festivals"),W("Feier","احتفال / حفلة"),W("Ermäßigung","تخفيض","die","Ermäßigungen"),W("Fan","مشجّع","der","Fans"),W("Ehefrau","الزوجة","die","Ehefrauen"),W("Babysitter","جليس الأطفال","der","Babysitter"),W("Basketball","كرة السلة","der"),W("Blog","المدونة","der","Blogs"),W("Comic","القصة المصورة","der","Comics"),W("Club","النادي","der","Clubs"),W("Durst","عطش","der"),W("Entschuldigung","المعذرة","die","Entschuldigungen"),W("erkältet","عنده برد"),W("erlaubt","مسموح")],
+ qs:[],
+ phrases:[["Endlich Feierabend!","أخيرًا خلصت الشغل!"],["Das Fest war sehr schön.","الحفل كان جميل جدًا."],["Im Sommer gibt es ein Festival.","في الصيف فيه مهرجان."],["Studenten bekommen eine Ermäßigung.","الطلبة بياخدوا تخفيض."],["Ich bin ein Fan von dieser Mannschaft.","أنا مشجّع للفريق ده."],["Meine Ehefrau arbeitet auch.","مراتي بتشتغل كمان."],["Wir brauchen einen Babysitter.","محتاجين جليس أطفال."],["Er spielt gern Basketball.","هو بيحب يلعب كرة سلة."],["Sie schreibt einen Blog.","هي بتكتب مدونة."],["Der Comic ist für Kinder.","القصة المصورة دي للعيال."],["Wir treffen uns im Club.","هنتقابل في النادي."],["Ich habe Durst, ich brauche Wasser.","أنا عطشان، محتاج ماية."],["Entschuldigung, wo ist der Bahnhof?","المعذرة، فين المحطة؟"],["Ich bin erkältet und bleibe zu Hause.","عندي برد وهقعد في البيت."],["Hier ist Rauchen nicht erlaubt.","التدخين هنا مش مسموح."],["Am Samstag ist keine Schule.","يوم السبت مفيش مدرسة."]],
+ gaps:[
+  {s:"Endlich ___! Ich gehe nach Hause.",a:"Feierabend",o:["Feierabend","Festival","Durst","Fan"]},
+  {s:"Das ___ war sehr schön.",a:"Fest",o:["Fest","Ermäßigung","Comic","Club"]},
+  {s:"Im Sommer gibt es ein ___.",a:"Festival",o:["Festival","Feierabend","Durst","Blog"]},
+  {s:"Studenten bekommen eine ___.",a:"Ermäßigung",o:["Ermäßigung","Ehefrau","Entschuldigung","Fan"]},
+  {s:"Ich bin ein ___ von dieser Mannschaft.",a:"Fan",o:["Fan","Club","Blog","Comic"]},
+  {s:"Meine ___ arbeitet auch.",a:"Ehefrau",o:["Ehefrau","Entschuldigung","Ermäßigung","Fan"]},
+  {s:"Wir brauchen einen ___.",a:"Babysitter",o:["Babysitter","Fan","Club","Blog"]},
+  {s:"Ich habe ___, ich brauche Wasser.",a:"Durst",o:["Durst","Fest","Comic","Club"]},
+  {s:"___, wo ist der Bahnhof?",a:"Entschuldigung",o:["Entschuldigung","Ermäßigung","Ehefrau","Feierabend"]},
+  {s:"Hier ist Rauchen nicht ___.",a:"erlaubt",o:["erlaubt","erkältet","einverstanden","freiwillig"]}
+ ],
+ tiles:[["Endlich Feierabend","أخيرًا خلصت الشغل"],["Das Fest war sehr schön","الحفل كان جميل جدًا"],["Ich habe Durst","أنا عطشان"],["Hier ist Rauchen nicht erlaubt","التدخين هنا مش مسموح"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
