@@ -1350,6 +1350,75 @@ const UNITS = [
  tiles:[["Die Heizung ist kaputt","التدفئة باظت"],["Wir kaufen neue Möbel","احنا بنشتري أثاث جديد"],["Bring bitte den Müll raus","طلّع الزبالة من فضلك"],["Das Paket kommt morgen","الطرد بييجي بكرة"]],
  dlg:null
 },
+{
+ id:"a2-21", lvl:"A2", t:"مفردات: الطبيعة والجو", de:"Wortschatz: Natur und Wetter",
+ intro:`<p>كلمات الجو والطبيعة. سؤال الجو في الألماني: <span class="de">Wie ist das Wetter heute?</span></p>
+<div class="note">مع <span class="de">Es ist ...</span>: <span class="de">Es ist bewölkt / sonnig / windig / neblig.</span> و<span class="de">Es schneit</span> = بتمطر تلج.</div>`,
+ ex:{de:"Heute ist es bewölkt.",ar:"النهاردة غايم."},
+ words:[W("bewölkt","غايم"),W("Wolke","السحابة","die","Wolken"),W("Gewitter","العاصفة الرعدية","das","Gewitter"),W("Schnee","التلج","der"),W("schneien","يتلّج"),W("sonnig","مشمس"),W("windig","فيه هوا"),W("neblig","فيه شبورة"),W("Wald","الغابة","der","Wälder"),W("See","البحيرة","der","Seen"),W("Strand","الشاطئ","der","Strände"),W("Tier","الحيوان","das","Tiere"),W("Vogel","العصفور","der","Vögel"),W("Insel","الجزيرة","die","Inseln"),W("Natur","الطبيعة","die"),W("Landschaft","المنظر الطبيعي","die","Landschaften")],
+ qs:[],
+ phrases:[["Heute ist es bewölkt.","النهاردة غايم."],["Am Himmel sind viele Wolken.","في السما سحاب كتير."],["Im Sommer gibt es oft Gewitter.","في الصيف بتبقى فيه عواصف رعدية كتير."],["Im Winter liegt hier Schnee.","في الشتا التلج بيغطي هنا."],["Es schneit schon wieder.","بيتلّج تاني."],["Morgen wird es sonnig.","بكرة هيبقى مشمس."],["Heute ist es sehr windig.","النهاردة فيه هوا شديد."],["Am Morgen ist es neblig.","الصبح بيبقى فيه شبورة."],["Wir gehen im Wald spazieren.","بنتمشى في الغابة."],["Der See ist sehr tief.","البحيرة عميقة جدًا."],["Am Strand ist es voll.","الشاطئ زحمة."],["Das Tier ist sehr groß.","الحيوان ده كبير جدًا."],["Ein Vogel sitzt auf dem Baum.","عصفور قاعد على الشجرة."],["Wir fahren auf eine Insel.","احنا رايحين جزيرة."],["Ich liebe die Natur.","أنا بحب الطبيعة."],["Die Landschaft ist wunderschön.","المنظر الطبيعي جميل جدًا."]],
+ gaps:[
+  {s:"Heute ist es ___, die Sonne scheint nicht.",a:"bewölkt",o:["bewölkt","sonnig","windig","scharf"]},
+  {s:"Am Himmel sind viele ___.",a:"Wolken",o:["Wolken","Seen","Wälder","Tiere"]},
+  {s:"Im Sommer gibt es oft ein ___.",a:"Gewitter",o:["Gewitter","Schnee","Strand","Vogel"]},
+  {s:"Im Winter liegt hier ___.",a:"Schnee",o:["Schnee","Regen","Wind","Nebel"]},
+  {s:"Es ___ schon wieder, alles ist weiß.",a:"schneit",o:["schneit","schneie","schneien","geschneit"]},
+  {s:"Morgen wird es ___, bis 30 Grad.",a:"sonnig",o:["sonnig","neblig","bewölkt","windig"]},
+  {s:"Wir gehen im ___ spazieren.",a:"Wald",o:["Wald","See","Strand","Tier"]},
+  {s:"Der ___ ist sehr tief.",a:"See",o:["See","Wald","Vogel","Strand"]},
+  {s:"Am ___ ist es heute voll.",a:"Strand",o:["Strand","Wald","See","Tier"]},
+  {s:"Wir fahren auf eine ___.",a:"Insel",o:["Insel","Wolke","Natur","Landschaft"]}
+ ],
+ tiles:[["Heute ist es bewölkt","النهاردة غايم"],["Es schneit schon wieder","بيتلّج تاني"],["Der See ist sehr tief","البحيرة عميقة جدًا"],["Wir gehen im Wald spazieren","بنتمشى في الغابة"]],
+ dlg:null
+},
+{
+ id:"a2-22", lvl:"A2", t:"مفردات: الأكل والمطعم", de:"Wortschatz: Essen und Restaurant",
+ intro:`<p>كلمات المطبخ والمطعم: الأكل، والأدوات، والطعم.</p>
+<div class="note"><span class="de">scharf</span> حامي/حرّاق، <span class="de">süß</span> حلو. و<span class="de">probieren</span> = يجرّب ياكل.</div>`,
+ ex:{de:"Das Hähnchen ist sehr lecker.",ar:"الفرخة لذيذة جدًا."},
+ words:[W("Hähnchen","الفرخة المشوية","das","Hähnchen"),W("Gericht","الطبق (أكلة)","das","Gerichte"),W("Teller","الطبق","der","Teller"),W("Tasse","الفنجان","die","Tassen"),W("Topf","الحلّة","der","Töpfe"),W("Torte","التورتة","die","Torten"),W("Wurst","السجق","die","Würste"),W("Zucker","السكر","der"),W("Zitrone","الليمونة","die","Zitronen"),W("Schokolade","الشوكولاتة","die","Schokoladen"),W("Süßigkeiten","الحلويات","die","Süßigkeiten"),W("süß","حلو"),W("scharf","حامي / حرّاق"),W("probieren","يجرّب"),W("Portion","الحصة","die","Portionen")],
+ qs:[],
+ phrases:[["Das Hähnchen ist sehr lecker.","الفرخة لذيذة جدًا."],["Dieses Gericht ist vegetarisch.","الطبق ده نباتي."],["Der Teller ist leer.","الطبق فاضي."],["Ich trinke eine Tasse Tee.","بشرب فنجان شاي."],["Der Topf steht auf dem Herd.","الحلّة على البوتاجاز."],["Zum Geburtstag gibt es eine Torte.","في عيد الميلاد بتتعمل تورتة."],["Ich kaufe Wurst und Käse.","بشتري سجق وجبنة."],["Ich trinke Kaffee ohne Zucker.","بشرب قهوة من غير سكر."],["Die Zitrone ist sauer.","الليمونة حامضة."],["Kinder mögen Schokolade.","العيال بيحبوا الشوكولاتة."],["Er isst zu viele Süßigkeiten.","هو بياكل حلويات كتير أوي."],["Der Kuchen ist zu süß.","الكيكة حلوة أوي."],["Das Essen ist mir zu scharf.","الأكل حرّاق عليّا أوي."],["Möchten Sie das Gericht probieren?","تحب تجرّب الطبق ده؟"],["Die Portion ist sehr groß.","الحصة كبيرة جدًا."]],
+ gaps:[
+  {s:"Das ___ ist sehr lecker.",a:"Hähnchen",o:["Hähnchen","Teller","Zucker","Topf"]},
+  {s:"Dieses ___ ist vegetarisch.",a:"Gericht",o:["Gericht","Teller","Tasse","Wurst"]},
+  {s:"Der ___ ist leer.",a:"Teller",o:["Teller","Topf","Tasse","Zucker"]},
+  {s:"Ich trinke eine ___ Tee.",a:"Tasse",o:["Tasse","Torte","Wurst","Zitrone"]},
+  {s:"Der ___ steht auf dem Herd.",a:"Topf",o:["Topf","Teller","Zucker","Gericht"]},
+  {s:"Zum Geburtstag gibt es eine ___.",a:"Torte",o:["Torte","Wurst","Zitrone","Tasse"]},
+  {s:"Die ___ ist sauer.",a:"Zitrone",o:["Zitrone","Torte","Schokolade","Portion"]},
+  {s:"Ich trinke Kaffee ohne ___.",a:"Zucker",o:["Zucker","Wurst","Topf","Teller"]},
+  {s:"Das Essen ist mir zu ___.",a:"scharf",o:["scharf","süß","leer","voll"]},
+  {s:"Möchten Sie das Gericht ___?",a:"probieren",o:["probieren","probierst","probiert","probierte"]}
+ ],
+ tiles:[["Das Hähnchen ist sehr lecker","الفرخة لذيذة جدًا"],["Der Teller ist leer","الطبق فاضي"],["Die Portion ist sehr groß","الحصة كبيرة جدًا"],["Ich trinke Kaffee ohne Zucker","بشرب قهوة من غير سكر"]],
+ dlg:null
+},
+{
+ id:"a2-23", lvl:"A2", t:"مفردات: صفات ومشاعر", de:"Wortschatz: Adjektive und Gefühle",
+ intro:`<p>صفات بتقول رأيك في حاجة أو تصف شعورك.</p>
+<div class="note"><span class="de">schade</span> = يا خسارة، و<span class="de">unbedingt</span> = لازم خالص / أكيد.</div>`,
+ ex:{de:"Ich bin heute sauer auf ihn.",ar:"أنا زعلان منه النهاردة."},
+ words:[W("sauer","زعلان / حامض"),W("schade","يا خسارة"),W("schädlich","ضار"),W("schlimm","وحش / صعب"),W("schmutzig","موسّخ"),W("schrecklich","مريع"),W("schwach","ضعيف"),W("schwierig","صعب"),W("spannend","مشوّق"),W("stark","قوي"),W("streng","صارم"),W("sympathisch","لطيف / مقبول"),W("nervös","متوتر"),W("witzig","مضحك"),W("wirklich","بجد / فعلًا"),W("unbedingt","لازم خالص")],
+ qs:[],
+ phrases:[["Ich bin heute sauer auf ihn.","أنا زعلان منه النهاردة."],["Schade, dass du nicht kommst.","يا خسارة إنك مش جاي."],["Rauchen ist schädlich.","التدخين ضار."],["Das ist nicht so schlimm.","ده مش وحش للدرجة دي."],["Deine Schuhe sind schmutzig.","جزمتك موسّخة."],["Das Wetter ist schrecklich.","الجو مريع."],["Ich bin noch schwach.","أنا لسه ضعيف."],["Die Aufgabe ist schwierig.","المهمة صعبة."],["Der Film ist sehr spannend.","الفيلم مشوّق جدًا."],["Er ist sehr stark.","هو قوي جدًا."],["Mein Lehrer ist streng.","أستاذي صارم."],["Sie ist sehr sympathisch.","هي لطيفة جدًا."],["Vor der Prüfung bin ich nervös.","قبل الامتحان ببقى متوتر."],["Er erzählt witzige Geschichten.","هو بيحكي حكايات مضحكة."],["Das ist wirklich gut.","ده بجد كويس."],["Du musst unbedingt kommen.","لازم تيجي خالص."]],
+ gaps:[
+  {s:"Ich bin heute ___ auf ihn.",a:"sauer",o:["sauer","süß","stark","schwach"]},
+  {s:"___, dass du nicht kommst.",a:"Schade",o:["Schade","Schlimm","Stark","Schwach"]},
+  {s:"Rauchen ist ___.",a:"schädlich",o:["schädlich","spannend","witzig","sympathisch"]},
+  {s:"Deine Schuhe sind ___.",a:"schmutzig",o:["schmutzig","sauber","stark","schwach"]},
+  {s:"Das Wetter ist ___.",a:"schrecklich",o:["schrecklich","spannend","süß","witzig"]},
+  {s:"Die Aufgabe ist ___.",a:"schwierig",o:["schwierig","witzig","süß","stark"]},
+  {s:"Der Film ist sehr ___.",a:"spannend",o:["spannend","schwach","schmutzig","sauer"]},
+  {s:"Mein Lehrer ist ___.",a:"streng",o:["streng","witzig","süß","spannend"]},
+  {s:"Vor der Prüfung bin ich ___.",a:"nervös",o:["nervös","stark","sauer","schwach"]},
+  {s:"Du musst ___ kommen.",a:"unbedingt",o:["unbedingt","wirklich","schade","streng"]}
+ ],
+ tiles:[["Ich bin heute sauer auf ihn","أنا زعلان منه النهاردة"],["Der Film ist sehr spannend","الفيلم مشوّق جدًا"],["Die Aufgabe ist schwierig","المهمة صعبة"],["Das ist wirklich gut","ده بجد كويس"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
