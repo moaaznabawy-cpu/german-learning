@@ -1280,6 +1280,76 @@ const UNITS = [
  tiles:[["Das Zimmer ist klein und dunkel","الأوضة صغيرة وضلمة"],["Der Film war wirklich aufregend","الفيلم كان مثير بجد"],["Das Essen ist mir egal","الأكل ما بيفرقش معايا"],["Die Straße ist sehr eng","الشارع ضيّق جدًا"]],
  dlg:null
 },
+{
+ id:"a2-18", lvl:"A2", t:"مفردات: أفعال كل يوم", de:"Wortschatz: Verben im Alltag",
+ intro:`<p>أفعال بتستخدمها وانت بتنظّم البيت وبتحضّر الأكل. الأفعال المنفصلة هنا بتتقطع زي ما اتعلمت في <b>a2-1</b>: الجزء الأول بيروح آخر الجملة.</p>
+<div class="note"><span class="de">Ich mache das Fenster auf.</span> — <span class="de">auf</span> راح الآخر. مع <span class="de">muss</span>: <span class="de">Ich muss das Fenster aufmachen.</span></div>`,
+ ex:{de:"Mach bitte das Fenster auf.",ar:"افتح الشباك من فضلك."},
+ words:[W("aufmachen","يفتح (حاجة مقفولة)"),W("aufpassen","يخد باله"),W("aufräumen","يرتّب"),W("auspacken","يفكّ / يطلّع من الشنطة"),W("einpacken","يحزم / يلمّ"),W("ausruhen","يرتاح (ياخد بريك)"),W("ausgeben","يصرف"),W("backen","يخبز"),W("braten","يشوّح / يقلي"),W("basteln","يعمل حاجة بإيده"),W("bauen","يبني"),W("einziehen","ينتقل للسكن"),W("austragen","يوزّع"),W("eintragen","يسجّل / يكتب في الجدول"),W("aussprechen","ينطق"),W("klappen","يمشي الحال / يظبط")],
+ qs:[],
+ phrases:[["Mach bitte das Fenster auf.","افتح الشباك من فضلك."],["Pass auf die Kinder auf.","خد بالك من العيال."],["Ich räume mein Zimmer auf.","برتّب أوضتي."],["Er packt das Geschenk aus.","هو بيفكّ الهدية."],["Wir packen die Koffer ein.","احنا بنلمّ الشنط."],["Du musst dich ausruhen.","لازم ترتاح."],["Sie gibt zu viel Geld aus.","هي بتصرف فلوس كتير."],["Meine Mutter backt einen Kuchen.","أمي بتخبز كيكة."],["Ich brate das Hähnchen.","بشوّح الفرخة."],["Die Kinder basteln eine Karte.","العيال بيعملوا كارت بإيديهم."],["Sie bauen ein neues Haus.","هما بيبنوا بيت جديد."],["Wir ziehen im Juli ein.","احنا هنتقل في يوليو."],["Der Bote trägt die Post aus.","الموزّع بيوزّع البريد."],["Trag deinen Namen hier ein.","اكتب اسمك هنا."],["Sprich das Wort langsam aus.","انطق الكلمة بالراحة."],["Es klappt heute nicht.","النهاردة مش هيمشي الحال."]],
+ gaps:[
+  {s:"___ bitte das Fenster auf!",a:"Mach",o:["Mach","Macht","Mache","Machen"]},
+  {s:"Pass ___ die Kinder auf!",a:"auf",o:["auf","an","aus","ein"]},
+  {s:"Ich räume mein Zimmer ___.",a:"auf",o:["auf","an","ein","mit"]},
+  {s:"Wir packen die Koffer ___.",a:"ein",o:["ein","auf","aus","zu"]},
+  {s:"Du musst dich ___.",a:"ausruhen",o:["ausruhen","ausruhe","ruhe aus","ausgeruht"]},
+  {s:"Sie gibt zu viel Geld ___.",a:"aus",o:["aus","auf","ein","an"]},
+  {s:"Meine Mutter ___ einen Kuchen.",a:"backt",o:["backt","backe","backen","gebacken"]},
+  {s:"Ich ___ das Hähnchen in der Pfanne.",a:"brate",o:["brate","braten","brät","gebraten"]},
+  {s:"Die Kinder ___ eine Karte.",a:"basteln",o:["basteln","bastelt","bastel","gebastelt"]},
+  {s:"Wir ziehen im Juli ___.",a:"ein",o:["ein","auf","aus","an"]}
+ ],
+ tiles:[["Mach bitte das Fenster auf","افتح الشباك من فضلك"],["Ich räume mein Zimmer auf","برتّب أوضتي"],["Wir packen die Koffer ein","احنا بنلمّ الشنط"],["Du musst dich ausruhen","لازم ترتاح"]],
+ dlg:null
+},
+{
+ id:"a2-19", lvl:"A2", t:"مفردات: الشغل والدراسة", de:"Wortschatz: Arbeit und Ausbildung",
+ intro:`<p>كلمات الشغل والدراسة: التقديم، والخبرة، والراتب، والإجازات.</p>
+<div class="note"><span class="de">sich bewerben um</span> = يتقدّم لوظيفة: <span class="de">Ich bewerbe mich um die Stelle.</span></div>`,
+ ex:{de:"Ich bewerbe mich um die Stelle.",ar:"بتقدّم للوظيفة دي."},
+ words:[W("Ausbildung","التعليم المهني","die","Ausbildungen"),W("Bewerbung","طلب التقديم","die","Bewerbungen"),W("bewerben","يتقدّم لوظيفة"),W("beraten","ينصح / يستشير"),W("berichten","يحكي / يبلّغ"),W("beschreiben","يوصف"),W("bestätigen","يأكّد"),W("begründen","يعلّل / يوضّح السبب"),W("Erfahrung","الخبرة","die","Erfahrungen"),W("Gehalt","الراتب","das","Gehälter"),W("Mitarbeiter","الزميل في الشغل","der","Mitarbeiter"),W("Kenntnisse","المعرفة / المهارات","die","Kenntnisse"),W("kündigen","يستقيل / يفسخ"),W("Feier","حفلة / احتفال","die","Feiern"),W("Feiertag","يوم عطلة رسمية","der","Feiertage"),W("Ferien","الأجازة (المدارس)","die","Ferien")],
+ qs:[],
+ phrases:[["Ich bewerbe mich um die Stelle.","بتقدّم للوظيفة دي."],["Sie hat viel Erfahrung.","عندها خبرة كبيرة."],["Das Gehalt ist gut.","الراتب كويس."],["Mein Mitarbeiter hilft mir.","زميلي بيساعدني."],["Er kündigt nächste Woche.","هو هيستقيل الأسبوع الجاي."],["Wir feiern heute eine Feier.","احنا بنعمل حفلة النهاردة."],["Der erste Mai ist ein Feiertag.","أول مايو يوم عطلة رسمية."],["In den Ferien fahren wir ans Meer.","في الأجازة بنروح البحر."],["Bitte beschreiben Sie das Problem.","من فضلك اوصف المشكلة."],["Können Sie das bestätigen?","تقدر تأكّد ده؟"],["Er begründet seine Entscheidung.","هو بيعلّل قراره."],["Der Arzt berät den Patienten.","الدكتور بينصح المريض."],["Sie berichtet über das Projekt.","هي بتحكي عن المشروع."],["Ich suche eine Ausbildung.","بدور على تعليم مهني."],["Meine Bewerbung ist fertig.","طلب التقديم بتاعي خلص."],["Gute Deutschkenntnisse sind wichtig.","مهارات الألماني الكويسة مهمة."]],
+ gaps:[
+  {s:"Ich bewerbe ___ um die Stelle.",a:"mich",o:["mich","mir","ich","sich"]},
+  {s:"Sie hat viel ___.",a:"Erfahrung",o:["Erfahrung","Bewerbung","Ausbildung","Feier"]},
+  {s:"Das ___ ist gut.",a:"Gehalt",o:["Gehalt","Feiertag","Mitarbeiter","Kenntnisse"]},
+  {s:"Mein ___ hilft mir immer.",a:"Mitarbeiter",o:["Mitarbeiter","Gehalt","Feiertag","Ferien"]},
+  {s:"Er ___ nächste Woche.",a:"kündigt",o:["kündigt","kündige","kündigen","gekündigt"]},
+  {s:"Der erste Mai ist ein ___.",a:"Feiertag",o:["Feiertag","Feier","Ferien","Gehalt"]},
+  {s:"In den ___ fahren wir ans Meer.",a:"Ferien",o:["Ferien","Feier","Feiertage","Kenntnisse"]},
+  {s:"Können Sie das ___?",a:"bestätigen",o:["bestätigen","bestätigt","bestätige","bestätigtet"]},
+  {s:"Der Arzt ___ den Patienten.",a:"berät",o:["berät","berate","beraten","beratenet"]},
+  {s:"Bitte ___ Sie das Problem.",a:"beschreiben",o:["beschreiben","beschreibt","beschreibe","beschrieben"]}
+ ],
+ tiles:[["Ich bewerbe mich um die Stelle","بتقدّم للوظيفة دي"],["Sie hat viel Erfahrung","عندها خبرة كبيرة"],["Das Gehalt ist gut","الراتب كويس"],["In den Ferien fahren wir ans Meer","في الأجازة بنروح البحر"]],
+ dlg:null
+},
+{
+ id:"a2-20", lvl:"A2", t:"مفردات: حاجات في البيت", de:"Wortschatz: Sachen im Haushalt",
+ intro:`<p>حاجات بتلاقيها في البيت أو في المطبخ، ومعاها الكلمة اللي تستخدمها في المحادثة.</p>
+<div class="note"><span class="de">der Müll</span> زبالة، <span class="de">die Heizung</span> التدفئة، <span class="de">das Möbel</span> قطعة أثاث (الجمع <span class="de">die Möbel</span>).</div>`,
+ ex:{de:"Die Heizung ist kaputt.",ar:"التدفئة باظت."},
+ words:[W("Heizung","التدفئة","die","Heizungen"),W("Lampe","اللمبة / الأباجورة","die","Lampen"),W("Möbel","قطعة أثاث","das","Möbel"),W("Keller","القبو","der","Keller"),W("Müll","الزبالة","der"),W("Kette","السلسلة","die","Ketten"),W("Löffel","المعلقة","der","Löffel"),W("Messer","السكينة","das","Messer"),W("Nudel","المكرونة","die","Nudeln"),W("Paket","الطرد","das","Pakete"),W("Postkarte","الكارت البريدي","die","Postkarten"),W("Rucksack","الشنطة الظهر","der","Rucksäcke"),W("Rock","الجيبة","der","Röcke"),W("Pullover","البلوفر","der","Pullover"),W("Mantel","البالطو","der","Mäntel"),W("Haushalt","شغل البيت","der","Haushalte")],
+ qs:[],
+ phrases:[["Die Heizung ist kaputt.","التدفئة باظت."],["Die Lampe ist sehr hell.","اللمبة نورها قوي."],["Wir kaufen neue Möbel.","احنا بنشتري أثاث جديد."],["Der Koffer steht im Keller.","الشنطة في القبو."],["Bring bitte den Müll raus.","طلّع الزبالة من فضلك."],["Sie trägt eine goldene Kette.","هي لابسة سلسلة دهب."],["Ich brauche einen Löffel.","محتاج معلقة."],["Das Messer ist scharf.","السكينة حامية."],["Die Kinder essen Nudeln.","العيال بياكلوا مكرونة."],["Das Paket kommt morgen.","الطرد بييجي بكرة."],["Ich schicke dir eine Postkarte.","هبعتلك كارت بريدي."],["Mein Rucksack ist zu schwer.","شنطة ضهري تقيلة أوي."],["Der Rock ist zu lang.","الجيبة طويلة أوي."],["Der Pullover ist warm.","البلوفر دافي."],["Im Winter trage ich einen Mantel.","في الشتا بلبس بالطو."],["Der Kuchen ist im Kühlschrank.","الكيكة في التلاجة."]],
+ gaps:[
+  {s:"Die ___ ist kaputt, es ist kalt.",a:"Heizung",o:["Heizung","Lampe","Kette","Nudel"]},
+  {s:"Die ___ ist sehr hell.",a:"Lampe",o:["Lampe","Heizung","Möbel","Postkarte"]},
+  {s:"Wir kaufen neue ___.",a:"Möbel",o:["Möbel","Müll","Nudeln","Ketten"]},
+  {s:"Der Koffer steht im ___.",a:"Keller",o:["Keller","Kühlschrank","Mantel","Löffel"]},
+  {s:"Bring bitte den ___ raus.",a:"Müll",o:["Müll","Möbel","Mantel","Keller"]},
+  {s:"Ich brauche einen ___.",a:"Löffel",o:["Löffel","Messer","Mantel","Rucksack"]},
+  {s:"Das ___ ist scharf.",a:"Messer",o:["Messer","Löffel","Paket","Kette"]},
+  {s:"Die Kinder essen ___.",a:"Nudeln",o:["Nudeln","Möbel","Ketten","Postkarten"]},
+  {s:"Das ___ kommt morgen.",a:"Paket",o:["Paket","Messer","Mantel","Keller"]},
+  {s:"Im Winter trage ich einen ___.",a:"Mantel",o:["Mantel","Rock","Pullover","Rucksack"]},
+  {s:"Am Samstag mache ich den ___.",a:"Haushalt",o:["Haushalt","Mantel","Löffel","Keller"]}
+ ],
+ tiles:[["Die Heizung ist kaputt","التدفئة باظت"],["Wir kaufen neue Möbel","احنا بنشتري أثاث جديد"],["Bring bitte den Müll raus","طلّع الزبالة من فضلك"],["Das Paket kommt morgen","الطرد بييجي بكرة"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
