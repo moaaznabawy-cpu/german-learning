@@ -1557,6 +1557,52 @@ const UNITS = [
  tiles:[["Mein Laptop ist neu","اللابتوب بتاعي جديد"],["Meine Mailbox ist voll","صندوق رسايلي مليان"],["Der Motor ist kaputt","الموتور باظ"],["Ich lese gern Krimis","بحب أقرا روايات جريمة"]],
  dlg:null
 },
+{
+ id:"a2-31", lvl:"A2", t:"مفردات: حاجات وناس", de:"Wortschatz: Dinge und Menschen",
+ intro:`<p>أسماء حاجات وناس بتقابلها كل يوم.</p>
+<div class="note"><span class="de">die Person</span> شخص، <span class="de">der Partner</span> الشريك، <span class="de">die Sache</span> الحاجة/الموضوع.</div>`,
+ ex:{de:"Diese Person kenne ich nicht.",ar:"الشخص ده مش عارفه."},
+ words:[W("Person","الشخص","die","Personen"),W("Partner","الشريك","der","Partner"),W("Pferd","الحصان","das","Pferde"),W("Pflanze","النبتة","die","Pflanzen"),W("Ring","الخاتم","der","Ringe"),W("Rose","الوردة","die","Rosen"),W("Rücken","الضهر","der","Rücken"),W("Ruhe","الهدوء","die"),W("Sache","الحاجة / الموضوع","die","Sachen"),W("Reifen","الكاوتش","der","Reifen"),W("Reihe","الصف / الدور","die","Reihen"),W("Rest","الباقي","der","Reste"),W("Rind","البقري","das","Rinder"),W("Radio","الراديو","das","Radios"),W("Rathaus","البلدية","das","Rathäuser"),W("Rätsel","اللغز","das","Rätsel")],
+ qs:[],
+ phrases:[["Diese Person kenne ich nicht.","الشخص ده مش عارفه."],["Mein Partner arbeitet viel.","شريكي بيشتغل كتير."],["Das Pferd läuft schnell.","الحصان بيجري بسرعة."],["Die Pflanze braucht Wasser.","النبتة محتاجة ماية."],["Sie trägt einen goldenen Ring.","هي لابسة خاتم دهب."],["Die Rose riecht gut.","الوردة ريحتها حلوة."],["Mein Rücken tut weh.","ضهري بيوجعني."],["Ich brauche Ruhe.","محتاج هدوء."],["Das ist eine wichtige Sache.","ده موضوع مهم."],["Der Reifen ist platt.","الكاوتش فاضي."],["Wir stehen in der Reihe.","احنا واقفين في الصف."],["Ich esse den Rest später.","هآكل الباقي بعدين."],["Das Rind ist im Kühlschrank.","البقري في التلاجة."],["Ich höre Radio.","بسمع الراديو."],["Das Rathaus ist im Zentrum.","البلدية في الوسط."],["Das Rätsel ist schwer.","اللغز صعب."]],
+ gaps:[
+  {s:"Diese ___ kenne ich nicht.",a:"Person",o:["Person","Pflanze","Rose","Ruhe"]},
+  {s:"Mein ___ arbeitet viel.",a:"Partner",o:["Partner","Pferd","Reifen","Ring"]},
+  {s:"Das ___ läuft schnell.",a:"Pferd",o:["Pferd","Rind","Radio","Rätsel"]},
+  {s:"Die ___ braucht Wasser.",a:"Pflanze",o:["Pflanze","Rose","Reihe","Sache"]},
+  {s:"Sie trägt einen goldenen ___.",a:"Ring",o:["Ring","Rücken","Rest","Reifen"]},
+  {s:"Mein ___ tut weh.",a:"Rücken",o:["Rücken","Ring","Rest","Radio"]},
+  {s:"Ich brauche ___.",a:"Ruhe",o:["Ruhe","Rose","Reihe","Sache"]},
+  {s:"Der ___ ist platt.",a:"Reifen",o:["Reifen","Rest","Rind","Ring"]},
+  {s:"Wir stehen in der ___.",a:"Reihe",o:["Reihe","Ruhe","Rose","Sache"]},
+  {s:"Das ___ ist schwer.",a:"Rätsel",o:["Rätsel","Radio","Rind","Rathaus"]}
+ ],
+ tiles:[["Diese Person kenne ich nicht","الشخص ده مش عارفه"],["Mein Rücken tut weh","ضهري بيوجعني"],["Ich brauche Ruhe","محتاج هدوء"],["Der Reifen ist platt","الكاوتش فاضي"]],
+ dlg:null
+},
+{
+ id:"a2-32", lvl:"A2", t:"مفردات: أفعال وصفات للحياة", de:"Wortschatz: Verben und Adjektive",
+ intro:`<p>أفعال وصفات بتستخدمها في الكلام عن حياتك اليومية.</p>
+<div class="note"><span class="de">preiswert</span> = بسعر كويس، <span class="de">privat</span> = خاص، <span class="de">passieren</span> = يحصل.</div>`,
+ ex:{de:"Wie heißt du? Nenne deinen Namen.",ar:"اسمك إيه؟ قول اسمك."},
+ words:[W("nennen","يسمّي"),W("notieren","يسجّل / يكتب"),W("organisieren","ينظّم"),W("packen","يحزم"),W("passen","يناسب / يليق"),W("passieren","يحصل"),W("planen","يخطّط"),W("sammeln","يجمع"),W("renovieren","يجدّد"),W("reich","غني"),W("sauber","نضيف"),W("praktisch","عملي"),W("preiswert","رخيص نسبيًا (بسعر كويس)"),W("privat","خاص"),W("romantisch","رومانسي"),W("offen","مفتوح / صريح")],
+ qs:[],
+ phrases:[["Wie heißt du? Nenne deinen Namen.","اسمك إيه؟ قول اسمك."],["Ich notiere die Adresse.","بسجّل العنوان."],["Sie organisiert die Reise.","هي بتنظّم الرحلة."],["Wir packen die Koffer.","احنا بنحزم الشنط."],["Der Rock passt mir nicht.","الجيبة مش على مقاسي."],["Was ist passiert?","حصل إيه؟"],["Wir planen einen Ausflug.","بنخطّط لرحلة."],["Die Kinder sammeln Steine.","العيال بيجمعوا طوب."],["Wir renovieren die Küche.","بنجدّد المطبخ."],["Er ist sehr reich.","هو غني جدًا."],["Das Zimmer ist sauber.","الأوضة نضيفة."],["Das ist eine praktische Idee.","دي فكرة عملية."],["Das Auto ist preiswert.","العربية بسعر كويس."],["Das ist privat.","ده خاص."],["Der Abend war romantisch.","الليلة كانت رومانسية."],["Das Fenster ist offen.","الشباك مفتوح."]],
+ gaps:[
+  {s:"Ich ___ die Adresse.",a:"notiere",o:["notiere","notierst","notieren","notiert"]},
+  {s:"Sie ___ die Reise.",a:"organisiert",o:["organisiert","organisiere","organisieren","organisierte"]},
+  {s:"Wir ___ die Koffer.",a:"packen",o:["packen","packe","packt","gepackt"]},
+  {s:"Der Rock ___ mir nicht.",a:"passt",o:["passt","passe","passen","gepasst"]},
+  {s:"Was ist ___?",a:"passiert",o:["passiert","passieren","passiere","passierte"]},
+  {s:"Wir ___ einen Ausflug.",a:"planen",o:["planen","plane","plant","geplant"]},
+  {s:"Die Kinder ___ Steine.",a:"sammeln",o:["sammeln","sammle","sammelt","gesammelt"]},
+  {s:"Er ist sehr ___.",a:"reich",o:["reich","offen","sauber","privat"]},
+  {s:"Das Zimmer ist ___.",a:"sauber",o:["sauber","reich","romantisch","preiswert"]},
+  {s:"Das Auto ist ___.",a:"preiswert",o:["preiswert","sauber","offen","reich"]}
+ ],
+ tiles:[["Was ist passiert","حصل إيه"],["Das Zimmer ist sauber","الأوضة نضيفة"],["Das ist privat","ده خاص"],["Der Abend war romantisch","الليلة كانت رومانسية"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
