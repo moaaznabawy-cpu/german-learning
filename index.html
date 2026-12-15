@@ -1016,6 +1016,182 @@ const UNITS = [
   {o:"Gute Idee! Ich weiß nicht, ob ich Zeit habe, aber ich rufe dich an, wenn ich es weiß.",oa:"فكرة حلوة! مش عارف لو عندي وقت، بس هكلمك لما أعرف.",me:["Super! Ich hoffe, dass du mitkommst.","Super, ich hoffe dass du kommst mit gewesen.","Ich hoffe ob du kommst.","Wenn du kommst, hoffe ich dass."]}
  ]}
 },
+{
+ id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
+ intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
+ <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
+ <div class="note">النفي بيفرق المعنى: <span class="de">nicht müssen</span> يعني «مش لازم»، لكن <span class="de">nicht dürfen</span> يعني «ممنوع».</div>`,
+ ex:{de:"Ich muss heute länger arbeiten.",ar:"لازم أشتغل وقت أطول النهاردة."},
+ words:[W("die Pflicht","الواجب"),W("die Erlaubnis","الإذن"),W("das Verbot","المنع"),W("der Wunsch","الرغبة"),W("die Möglichkeit","الإمكانية"),W("die Regel","القاعدة"),W("der Antrag","الطلب الرسمي"),W("der Ausweis","البطاقة / الهوية"),W("das Dokument","المستند"),W("die Frist","المدة المحددة"),W("die Bedingung","الشرط"),W("die Genehmigung","الموافقة الرسمية"),W("der Plan","الخطة"),W("die Aufgabe","المهمة"),W("der Termin","الميعاد"),W("die Pause","الاستراحة")],
+ phrases:[["Du darfst hier nicht rauchen.","ممنوع تدخّن هنا."],["Wir müssen das Formular bis Freitag abgeben.","لازم نسلّم الاستمارة قبل الجمعة."],["Ich möchte einen Termin machen.","عايز أعمل ميعاد."]],
+ gaps:[
+  {s:"Ich ___ heute länger arbeiten.",a:"muss",o:["muss","musst","müssen","müsst"]},
+  {s:"Du ___ hier nicht rauchen.",a:"darfst",o:["darfst","darf","dürfen","dürft"]},
+  {s:"Er ___ die Rechnung bezahlen.",a:"muss",o:["muss","musst","müssen","musste"]},
+  {s:"Wir ___ morgen früh losfahren.",a:"wollen",o:["wollen","wollt","will","wollte"]},
+  {s:"___ ich hier parken?",a:"Darf",o:["Darf","Darfst","Dürfen","Dürft"]},
+  {s:"Sie ___ das Formular ausfüllen.",a:"sollen",o:["sollen","soll","sollt","sollte"]},
+  {s:"Ich ___ gut Deutsch sprechen.",a:"kann",o:["kann","kannst","können","könnt"]},
+  {s:"___ du mir bitte helfen?",a:"Kannst",o:["Kannst","Kann","Können","Könnt"]},
+  {s:"Die Kinder ___ nicht so lange fernsehen.",a:"dürfen",o:["dürfen","darf","dürft","darfst"]},
+  {s:"Wir ___ die Aufgabe bis Freitag machen.",a:"müssen",o:["müssen","muss","müsst","musst"]}
+ ],
+ dlg:null
+},
+{
+ id:"a2-8", lvl:"A2", t:"الجملة الجوّا جملة (weil / dass / wenn)", de:"Nebensätze",
+ intro:`<p>لما تربط جملتين بـ<span class="de">weil</span> (لأن)، <span class="de">dass</span> (إنّ) أو <span class="de">wenn</span> (لو / لما)، الفعل المصرّف بيروح آخر الجملة.</p>
+ <p>مثال: <span class="de">Ich bleibe zu Hause, weil ich krank bin.</span> لاحظ إن <span class="de">bin</span> راح في الآخر خالص.</p>
+ <div class="note">لو الجملة الجوّا جملة بدأت الكلام، بتبقى الجملة الرئيسية بعدها بالفعل: <span class="de">Weil ich krank bin, bleibe ich zu Hause.</span></div>`,
+ ex:{de:"Ich lerne Deutsch, weil ich in Deutschland arbeiten will.",ar:"بتعلّم ألماني لأني عايز أشتغل في ألمانيا."},
+ words:[W("die Meinung","الرأي"),W("die Entscheidung","القرار"),W("die Hoffnung","الأمل"),W("die Sorge","القلق"),W("das Wetter","الطقس"),W("der Vorteil","الميزة"),W("der Nachteil","العيب"),W("die Lösung","الحل"),W("das Problem","المشكلة"),W("die Idee","الفكرة"),W("die Zeit","الوقت"),W("der Moment","اللحظة"),W("der Grund","السبب"),W("die Möglichkeit","الإمكانية"),W("die Frage","السؤال"),W("die Antwort","الرد")],
+ phrases:[["Ich komme nicht, weil ich keine Zeit habe.","مش جاي لأن مفيش عندي وقت."],["Ich glaube, dass er Recht hat.","أعتقد إنه معاه حق."],["Wenn das Wetter gut ist, gehen wir raus.","لو الطقس حلو، هننزل."]],
+ gaps:[
+  {s:"Ich bleibe zu Hause, ___ ich krank bin.",a:"weil",o:["weil","dass","wenn","ob"]},
+  {s:"Ich glaube, ___ er Recht hat.",a:"dass",o:["dass","weil","wenn","denn"]},
+  {s:"Ich komme nicht, weil ich keine Zeit ___.",a:"habe",o:["habe","hab","hat","haben"]},
+  {s:"___ das Wetter gut ist, gehen wir raus.",a:"Wenn",o:["Wenn","Weil","Dass","Ob"]},
+  {s:"Sie sagt, ___ sie morgen kommt.",a:"dass",o:["dass","weil","wenn","aber"]},
+  {s:"Er lernt viel, weil er die Prüfung ___ will.",a:"bestehen",o:["bestehen","besteht","bestanden","bestehe"]},
+  {s:"Ich weiß nicht, ob er heute ___.",a:"kommt",o:["kommt","kommen","komme","kam"]},
+  {s:"Wir bleiben hier, weil es draußen ___ .",a:"regnet",o:["regnet","regnen","regnete","geregnet"]},
+  {s:"___ ich Zeit habe, rufe ich dich an.",a:"Wenn",o:["Wenn","Dass","Weil","Ob"]},
+  {s:"Ich hoffe, ___ du mitkommst.",a:"dass",o:["dass","weil","wenn","ob"]}
+ ],
+ dlg:null
+},
+{
+ id:"a2-9", lvl:"A2", t:"المقارنة: أكبر وأصغر", de:"Komparativ & Superlativ",
+ intro:`<p>للمقارنة بين حاجتين بنزوّد <span class="de">-er</span> على الصفة: <span class="de">schnell</span> ← <span class="de">schneller</span>، وبعدها <span class="de">als</span> يعني «من»: <span class="de">Der Zug ist schneller als der Bus.</span></p>
+ <p>ولو التساوي، بنستخدم <span class="de">so … wie</span>: <span class="de">Er ist so groß wie ich.</span></p>
+ <div class="note">أعلى درجة بتبقى <span class="de">am …-sten</span>: <span class="de">am schnellsten</span>. وشوية صفات شاذة لازم تحفظها: <span class="de">gut ← besser ← am besten</span>، <span class="de">viel ← mehr ← am meisten</span>، <span class="de">gern ← lieber ← am liebsten</span>.</div>`,
+ ex:{de:"Der Zug ist schneller als der Bus.",ar:"القطار أسرع من الباص."},
+ words:[W("schnell","سريع"),W("langsam","بطيء"),W("teuer","غالي"),W("billig","رخيص"),W("groß","كبير"),W("klein","صغير"),W("alt","قديم / كبير في السن"),W("jung","صغير في السن"),W("gut","كويس"),W("viel","كتير"),W("gern","بحب"),W("hoch","عالي"),W("weit","بعيد"),W("nah","قريب"),W("leicht","سهل / خفيف"),W("schwer","صعب / تقيل")],
+ phrases:[["Das Auto ist teurer als das Fahrrad.","العربية أغلى من العجلة."],["Ich fahre lieber mit dem Zug.","بحب أروح بالقطار أكتر."],["Er spricht so gut wie seine Schwester.","بيتكلم زي أخته بالظبط."]],
+ gaps:[
+  {s:"Der Zug ist ___ als der Bus.",a:"schneller",o:["schneller","schnell","am schnellsten","schnellste"]},
+  {s:"Das Auto ist ___ als das Fahrrad.",a:"teurer",o:["teurer","teuer","am teuersten","teuerer"]},
+  {s:"Ich fahre ___ mit dem Zug.",a:"lieber",o:["lieber","gern","am liebsten","mehr"]},
+  {s:"Er ist so groß ___ ich.",a:"wie",o:["wie","als","dass","wenn"]},
+  {s:"Das ist das ___ Hotel in der Stadt.",a:"beste",o:["beste","besser","gut","am besten"]},
+  {s:"Mein Bruder ist ___ als ich.",a:"älter",o:["älter","alt","am ältesten","ältere"]},
+  {s:"Der Bus fährt ___ als die U-Bahn.",a:"langsamer",o:["langsamer","langsam","am langsamsten","langsamste"]},
+  {s:"Sie spricht ___ Deutsch als ich.",a:"besser",o:["besser","gut","am besten","mehr gut"]},
+  {s:"Der Sommer ist hier ___ als im Norden.",a:"wärmer",o:["wärmer","warm","am wärmsten","wärmste"]},
+  {s:"Ich trinke ___ Kaffee als Tee.",a:"mehr",o:["mehr","viel","am meisten","meiste"]}
+ ],
+ dlg:null
+},
+{
+ id:"a2-10", lvl:"A2", t:"فوق وتحت وجوّه: in / an / auf", de:"Wechselpräpositionen",
+ intro:`<p>حروف زي <span class="de">in، an، auf، über، unter، vor، hinter، neben، zwischen</span> بتاخد حالة حسب المعنى: لو فيه حركة أو اتجاه («فين رايح؟») تاخد <span class="de">Akkusativ</span>، ولو مكان ثابت («فين؟») تاخد <span class="de">Dativ</span>.</p>
+ <p>يعني <span class="de">Ich gehe in die Küche</span> (حركة ← <span class="de">die</span>)، لكن <span class="de">Ich bin in der Küche</span> (مكان ← <span class="de">der</span>).</p>
+ <div class="note">الفعل هو اللي بيحدد: <span class="de">legen/stellen/hängen</span> حركة، و<span class="de">liegen/stehen/hängen</span> ثبات.</div>`,
+ ex:{de:"Das Buch liegt auf dem Tisch.",ar:"الكتاب على الترابيزة."},
+ words:[W("der Tisch","الترابيزة"),W("das Regal","الرف"),W("die Wand","الحيطة"),W("der Schrank","الدولاب"),W("der Kühlschrank","التلاجة"),W("das Sofa","الكنبة"),W("der Boden","الأرضية"),W("die Ecke","الركنية"),W("der Eingang","المدخل"),W("der Ausgang","المخرج"),W("das Fenster","الشباك"),W("die Treppe","السلم"),W("der Aufzug","الأسانسير"),W("die Straße","الشارع"),W("der Platz","الميدان / المكان"),W("der Garten","الجنينة")],
+ phrases:[["Ich stelle die Flasche in den Kühlschrank.","بحطّ القزازة في التلاجة."],["Die Flasche steht im Kühlschrank.","القزازة واقفة في التلاجة."],["Wir treffen uns vor dem Kino.","هنتقابل قدام السينما."]],
+ gaps:[
+  {s:"Ich gehe in ___ Küche.",a:"die",o:["die","der","dem","den"]},
+  {s:"Ich bin in ___ Küche.",a:"der",o:["der","die","dem","den"]},
+  {s:"Das Buch liegt auf ___ Tisch.",a:"dem",o:["dem","den","der","die"]},
+  {s:"Ich lege das Buch auf ___ Tisch.",a:"den",o:["den","dem","der","die"]},
+  {s:"Die Katze sitzt unter ___ Sofa.",a:"dem",o:["dem","den","der","die"]},
+  {s:"Er hängt das Bild an ___ Wand.",a:"die",o:["die","der","dem","den"]},
+  {s:"Das Bild hängt an ___ Wand.",a:"der",o:["der","die","dem","den"]},
+  {s:"Wir treffen uns vor ___ Kino.",a:"dem",o:["dem","den","der","das"]},
+  {s:"Sie geht in ___ Garten.",a:"den",o:["den","dem","der","die"]},
+  {s:"Die Kinder spielen in ___ Garten.",a:"dem",o:["dem","den","der","die"]}
+ ],
+ dlg:null
+},
+{
+ id:"a2-11", lvl:"A2", t:"كان وعنده: war و hatte", de:"Präteritum: war & hatte",
+ intro:`<p><span class="de">sein</span> و<span class="de">haben</span> في الماضي ليهم شكل خاص بيتقال لوحده من غير فعل مساعد: <span class="de">ich war، du warst، er war، wir waren، ihr wart، sie waren</span>، و<span class="de">ich hatte، du hattest، er hatte، wir hatten</span>.</p>
+ <p>الشكل ده بيستخدم كتير في الحكي والقصص، ومع <span class="de">es gab</span> (كان فيه).</p>
+ <div class="note">ظروف الزمن اللي بتدل على الماضي: <span class="de">gestern، vorgestern، früher، damals، letzte Woche</span>.</div>`,
+ ex:{de:"Gestern war ich zu Hause, weil ich keine Zeit hatte.",ar:"امبارح كنت في البيت لأن مكانش عندي وقت."},
+ words:[W("gestern","امبارح"),W("vorgestern","أول امبارح"),W("damals","ساعتها"),W("früher","زمان"),W("zuerst","في الأول"),W("danach","بعدها"),W("schließlich","في الآخر"),W("plötzlich","فجأة"),W("endlich","أخيرًا"),W("sofort","على طول"),W("inzwischen","في الوقت ده"),W("seitdem","من ساعتها"),W("bisher","لحد دلوقتي"),W("zuletzt","آخر مرة"),W("zunächst","في البداية"),W("währenddessen","في نفس الوقت")],
+ phrases:[["Gestern war ich krank.","امبارح كنت عيان."],["Früher hatten wir ein kleines Auto.","زمان كان عندنا عربية صغيرة."],["Es gab ein Problem mit der Rechnung.","كان فيه مشكلة في الفاتورة."]],
+ gaps:[
+  {s:"Gestern ___ ich zu Hause.",a:"war",o:["war","hatte","bin","habe"]},
+  {s:"Wir ___ früher ein kleines Auto.",a:"hatten",o:["hatten","waren","haben","hat"]},
+  {s:"Er ___ keine Zeit.",a:"hatte",o:["hatte","war","hat","ist"]},
+  {s:"___ du gestern im Büro?",a:"Warst",o:["Warst","Hattest","Bist","Hast"]},
+  {s:"Es ___ ein Problem mit der Rechnung.",a:"gab",o:["gab","war","hatte","gibt"]},
+  {s:"Sie ___ letzte Woche krank.",a:"war",o:["war","hatte","ist","hat"]},
+  {s:"Ich ___ damals in Kairo.",a:"war",o:["war","hatte","bin","habe"]},
+  {s:"___ ihr genug Zeit?",a:"Hattet",o:["Hattet","Wart","Habt","Seid"]},
+  {s:"Zuerst ___ ich Angst, dann nicht mehr.",a:"hatte",o:["hatte","war","habe","bin"]},
+  {s:"Wir ___ sehr müde nach der Reise.",a:"waren",o:["waren","hatten","sind","haben"]}
+ ],
+ dlg:null
+},
+{
+ id:"a2-12", lvl:"A2", t:"أفعال ترجع على صاحبها (sich)", de:"Reflexive Verben",
+ intro:`<p>أفعال زي <span class="de">sich freuen</span> و<span class="de">sich interessieren</span> بتحتاج ضمير يرجع على الفاعل: <span class="de">ich freue mich، du freust dich، er freut sich، wir freuen uns، ihr freut euch، sie freuen sich</span>.</p>
+ <p>بعضها بياخد <span class="de">Akkusativ</span> (زي <span class="de">sich waschen</span>) وبعضها <span class="de">Dativ</span> (زي <span class="de">sich die Zähne putzen</span>).</p>
+ <div class="note">فيه أفعال بتبقى انعكاسية في الألماني ومش كده في العربي: <span class="de">sich beeilen</span> يعني «يستعجل»، و<span class="de">sich erinnern</span> يعني «يفتكر».</div>`,
+ ex:{de:"Ich freue mich auf das Wochenende.",ar:"مبسوط للويك إند."},
+ words:[W("sich freuen","يفرح"),W("sich interessieren","يهتم"),W("sich erinnern","يفتكر"),W("sich beeilen","يستعجل"),W("sich ärgern","يتضايق"),W("sich fühlen","يحس"),W("sich setzen","يقعد"),W("sich treffen","يتقابل"),W("sich vorstellen","يعرّف بنفسه"),W("sich bedanken","يشكر"),W("sich beschweren","يشتكي"),W("sich entscheiden","يقرر"),W("sich informieren","يستفسر"),W("sich konzentrieren","يركّز"),W("sich erholen","يرتاح"),W("sich verabreden","يتفق على ميعاد")],
+ phrases:[["Ich freue mich auf das Wochenende.","مبسوط للويك إند."],["Wir treffen uns um acht Uhr.","هنتقابل الساعة تمانية."],["Er interessiert sich für Musik.","هو مهتم بالمزيكا."]],
+ gaps:[
+  {s:"Ich freue ___ auf das Wochenende.",a:"mich",o:["mich","mir","dich","sich"]},
+  {s:"Du musst ___ beeilen.",a:"dich",o:["dich","dir","mich","sich"]},
+  {s:"Er interessiert ___ für Musik.",a:"sich",o:["sich","ihm","mich","dich"]},
+  {s:"Wir treffen ___ um acht Uhr.",a:"uns",o:["uns","euch","sich","mich"]},
+  {s:"Ihr müsst ___ konzentrieren.",a:"euch",o:["euch","uns","sich","dich"]},
+  {s:"Sie freut ___ über das Geschenk.",a:"sich",o:["sich","ihr","mich","dir"]},
+  {s:"Ich erinnere ___ an den Termin.",a:"mich",o:["mich","mir","sich","dich"]},
+  {s:"Die Kinder freuen ___ auf den Urlaub.",a:"sich",o:["sich","euch","uns","ihnen"]},
+  {s:"Ich bedanke ___ für die Hilfe.",a:"mich",o:["mich","mir","sich","dich"]},
+  {s:"Er ärgert ___ über die Verspätung.",a:"sich",o:["sich","ihm","mich","dich"]}
+ ],
+ dlg:null
+},
+{
+ id:"a2-13", lvl:"A2", t:"الأمر: اطلب واقترح", de:"Imperativ",
+ intro:`<p>صيغة الأمر في الألماني بتتكوّن من الفعل نفسه: <span class="de">du</span> بتشيل <span class="de">-st</span> (<span class="de">du kommst</span> ← <span class="de">Komm!</span>)، و<span class="de">ihr</span> بتشيل <span class="de">-t</span> (<span class="de">ihr kommt</span> ← <span class="de">Kommt!</span>)، و<span class="de">Sie</span> بتقدّم الفعل: <span class="de">Kommen Sie!</span></p>
+ <p>الأفعال اللي جذرها بيتغير (a ← ä) بترجع لأصلها في الأمر: <span class="de">du fährst</span> ← <span class="de">Fahr!</span>، لكن <span class="de">nehmen</span> بيفضل <span class="de">Nimm!</span>.</p>
+ <div class="note">عشان تبقى مؤدب، زوّد <span class="de">bitte</span> أو استخدم صيغة <span class="de">Sie</span>: <span class="de">Bitte warten Sie einen Moment.</span></div>`,
+ ex:{de:"Bitte warten Sie einen Moment.",ar:"استنى لحظة لو سمحت."},
+ words:[W("warten","يستنى"),W("kommen","يجي"),W("gehen","يمشي"),W("nehmen","ياخد"),W("öffnen","يفتح"),W("schließen","يقفل"),W("anfangen","يبدأ"),W("aufhören","يبطّل"),W("helfen","يساعد"),W("zeigen","يوضّح / يورّي"),W("erklären","يشرح"),W("wiederholen","يكرّر"),W("langsam","بالراحة / بطيء"),W("vorsichtig","بحذر"),W("zusammen","مع بعض"),W("noch einmal","مرة تانية")],
+ phrases:[["Komm bitte her!","تعالى هنا لو سمحت!"],["Öffnen Sie bitte das Fenster.","افتح الشباك لو سمحت."],["Sprich bitte langsamer.","اتكلم بالراحة لو سمحت."]],
+ gaps:[
+  {s:"___ bitte her! (du)",a:"Komm",o:["Komm","Kommst","Kommt","Kommen"]},
+  {s:"___ Sie bitte das Fenster.",a:"Öffnen",o:["Öffnen","Öffnest","Öffnet","Öffne"]},
+  {s:"___ bitte langsamer! (du)",a:"Sprich",o:["Sprich","Sprichst","Sprecht","Sprechen"]},
+  {s:"___ mir bitte! (ihr)",a:"Helft",o:["Helft","Hilf","Helfen","Hilfst"]},
+  {s:"___ einen Moment! (Sie)",a:"Warten Sie",o:["Warten Sie","Wartest du","Wartet ihr","Warte"]},
+  {s:"___ das bitte noch einmal! (du)",a:"Erklär",o:["Erklär","Erklärst","Erklärt","Erklären"]},
+  {s:"___ vorsichtig! (ihr)",a:"Seid",o:["Seid","Bist","Sind","Sein"]},
+  {s:"___ bitte Platz! (Sie)",a:"Nehmen Sie",o:["Nehmen Sie","Nimmst du","Nehmt ihr","Nimm"]},
+  {s:"___ nicht so schnell! (du)",a:"Fahr",o:["Fahr","Fährst","Fahrt","Fahren"]},
+  {s:"___ bitte zusammen! (ihr)",a:"Arbeitet",o:["Arbeitet","Arbeitest","Arbeiten","Arbeite"]}
+ ],
+ dlg:null
+},
+{
+ id:"a2-14", lvl:"A2", t:"المستقبل: هعمل إيه", de:"Futur mit werden",
+ intro:`<p>المستقبل في الألماني بيتكوّن من <span class="de">werden</span> في المكان التاني + الفعل في صيغة المصدر في الآخر: <span class="de">Ich werde morgen arbeiten.</span></p>
+ <p>تصريف <span class="de">werden</span>: <span class="de">ich werde، du wirst، er/sie wird، wir werden، ihr werdet، sie werden</span>.</p>
+ <div class="note">في الكلام اليومي، الحاضر + ظرف زمن بيكفي: <span class="de">Ich fahre morgen nach Berlin.</span> صحيحة زي <span class="de">Ich werde morgen nach Berlin fahren.</span></div>`,
+ ex:{de:"Ich werde nächste Woche nach Berlin fahren.",ar:"هروح برلين الأسبوع الجاي."},
+ words:[W("morgen","بكرة"),W("übermorgen","بعد بكرة"),W("nächste Woche","الأسبوع الجاي"),W("nächsten Monat","الشهر الجاي"),W("nächstes Jahr","السنة الجاية"),W("bald","قريب"),W("später","بعدين"),W("dann","ساعتها"),W("vielleicht","يمكن"),W("sicher","أكيد"),W("wahrscheinlich","على الأرجح"),W("hoffentlich","أتمنى (بأمل)"),W("die Zukunft","المستقبل"),W("der Plan","الخطة"),W("das Ziel","الهدف"),W("die Absicht","النية")],
+ phrases:[["Ich werde nächste Woche nach Berlin fahren.","هروح برلين الأسبوع الجاي."],["Wir werden das Projekt bald beenden.","هنخلّص المشروع قريب."],["Wirst du morgen kommen?","هتيجي بكرة؟"]],
+ gaps:[
+  {s:"Ich ___ morgen arbeiten.",a:"werde",o:["werde","wirst","wird","werden"]},
+  {s:"Du ___ das schaffen.",a:"wirst",o:["wirst","werde","wird","werdet"]},
+  {s:"Er ___ nächste Woche kommen.",a:"wird",o:["wird","werde","wirst","werden"]},
+  {s:"Wir ___ das Projekt bald beenden.",a:"werden",o:["werden","werde","werdet","wird"]},
+  {s:"___ ihr morgen kommen?",a:"Werdet",o:["Werdet","Werden","Wirst","Wird"]},
+  {s:"Sie ___ die Prüfung sicher bestehen.",a:"werden",o:["werden","wird","werde","werdet"]},
+  {s:"Ich werde nächste Woche nach Berlin ___.",a:"fahren",o:["fahren","fahre","fährst","gefahren"]},
+  {s:"Es ___ morgen regnen.",a:"wird",o:["wird","werde","werden","wirst"]},
+  {s:"Ich ___ dich später anrufen.",a:"werde",o:["werde","wird","wirst","werden"]},
+  {s:"___ du das Formular ausfüllen?",a:"Wirst",o:["Wirst","Werde","Wird","Werdet"]}
+ ],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
