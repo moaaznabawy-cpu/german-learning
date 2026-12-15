@@ -1603,6 +1603,52 @@ const UNITS = [
  tiles:[["Was ist passiert","حصل إيه"],["Das Zimmer ist sauber","الأوضة نضيفة"],["Das ist privat","ده خاص"],["Der Abend war romantisch","الليلة كانت رومانسية"]],
  dlg:null
 },
+{
+ id:"a2-33", lvl:"A2", t:"مفردات: سفر وأماكن", de:"Wortschatz: Reisen und Orte",
+ intro:`<p>كلمات السفر والأماكن اللي بتحتاجها وانت مسافر أو بتدور على حاجة.</p>
+<div class="note"><span class="de">die Unterkunft</span> = مكان الإقامة، <span class="de">der Umzug</span> = الانتقال، <span class="de">die Werkstatt</span> = الورشة.</div>`,
+ ex:{de:"Wir machen eine Tour durch die Stadt.",ar:"بنعمل جولة في المدينة."},
+ words:[W("Tour","الرحلة","die","Touren"),W("Tourist","السائح","der","Touristen"),W("Unterkunft","مكان الإقامة","die","Unterkünfte"),W("Umzug","الانتقال","der","Umzüge"),W("Unfall","الحادثة","der","Unfälle"),W("Universität","الجامعة","die","Universitäten"),W("Vertrag","العقد","der","Verträge"),W("Wagen","العربية","der","Wagen"),W("Werkstatt","الورشة","die","Werkstätten"),W("Wettbewerb","المسابقة","der","Wettbewerbe"),W("Zelt","الخيمة","das","Zelte"),W("Zeugnis","الشهادة","das","Zeugnisse"),W("Zoo","حديقة الحيوان","der","Zoos"),W("Zettel","الورقة الصغيرة","der","Zettel"),W("Zeitschrift","المجلة","die","Zeitschriften"),W("Zirkus","السيرك","der","Zirkusse")],
+ qs:[],
+ phrases:[["Wir machen eine Tour durch die Stadt.","بنعمل جولة في المدينة."],["Viele Touristen kommen hierher.","سياح كتير بييجوا هنا."],["Die Unterkunft ist billig.","مكان الإقامة رخيص."],["Der Umzug war anstrengend.","الانتقال كان متعب."],["Es gab einen Unfall.","حصلت حادثة."],["Sie studiert an der Universität.","هي بتدرس في الجامعة."],["Ich habe den Vertrag unterschrieben.","وقّعت العقد."],["Der Wagen ist neu.","العربية جديدة."],["Das Auto ist in der Werkstatt.","العربية في الورشة."],["Er hat den Wettbewerb gewonnen.","هو كسب المسابقة."],["Wir schlafen im Zelt.","هنبات في الخيمة."],["Das Zeugnis ist wichtig.","الشهادة مهمة."],["Wir gehen in den Zoo.","احنا رايحين حديقة الحيوان."],["Schreib es auf einen Zettel.","اكتبها في ورقة."],["Ich lese eine Zeitschrift.","بقرأ مجلة."],["Die Kinder lieben den Zirkus.","العيال بيحبوا السيرك."]],
+ gaps:[
+  {s:"Wir machen eine ___ durch die Stadt.",a:"Tour",o:["Tour","Werkstatt","Zelt","Zettel"]},
+  {s:"Viele ___ kommen hierher.",a:"Touristen",o:["Touristen","Verträge","Zeugnisse","Zelte"]},
+  {s:"Die ___ ist billig.",a:"Unterkunft",o:["Unterkunft","Universität","Zeitschrift","Werkstatt"]},
+  {s:"Der ___ war anstrengend.",a:"Umzug",o:["Umzug","Unfall","Vertrag","Wagen"]},
+  {s:"Es gab einen ___.",a:"Unfall",o:["Unfall","Umzug","Zoo","Zirkus"]},
+  {s:"Sie studiert an der ___.",a:"Universität",o:["Universität","Werkstatt","Zeitschrift","Unterkunft"]},
+  {s:"Ich habe den ___ unterschrieben.",a:"Vertrag",o:["Vertrag","Zettel","Wagen","Zoo"]},
+  {s:"Das Auto ist in der ___.",a:"Werkstatt",o:["Werkstatt","Universität","Unterkunft","Zeitschrift"]},
+  {s:"Er hat den ___ gewonnen.",a:"Wettbewerb",o:["Wettbewerb","Vertrag","Unfall","Zoo"]},
+  {s:"Wir schlafen im ___.",a:"Zelt",o:["Zelt","Zoo","Wagen","Zettel"]}
+ ],
+ tiles:[["Wir machen eine Tour durch die Stadt","بنعمل جولة في المدينة"],["Die Unterkunft ist billig","مكان الإقامة رخيص"],["Der Wagen ist neu","العربية جديدة"],["Wir gehen in den Zoo","احنا رايحين حديقة الحيوان"]],
+ dlg:null
+},
+{
+ id:"a2-34", lvl:"A2", t:"مفردات: أفعال متقدمة", de:"Wortschatz: Verben mit ver- und unter-",
+ intro:`<p>أفعال كتير بتبدأ بـ<span class="de">ver-</span> أو <span class="de">unter-</span> وبتغيّر المعنى خالص. الفعل هنا في المصدر، والجملة بتوريك تصريفه.</p>
+<div class="note"><span class="de">vergessen</span> ينسى، <span class="de">verlieren</span> يخسر، <span class="de">verbieten</span> يمنع.</div>`,
+ ex:{de:"Hier ist es verboten zu rauchen.",ar:"التدخين هنا ممنوع."},
+ words:[W("verbieten","يمنع"),W("vereinbaren","يتفق على (ميعاد/سعر)"),W("vergessen","ينسى"),W("vergleichen","يقارن"),W("verletzen","يجرح"),W("verlieben","يقع في الحب"),W("verlieren","يخسر"),W("verpassen","يفوّت"),W("verreisen","يسافر"),W("verschieben","يأجّل"),W("versuchen","يحاول"),W("untersuchen","يفحص"),W("unternehmen","يعمل حاجة / يخرج"),W("übersetzen","يترجم"),W("umsteigen","يغيّر (قطر/أتوبيس)"),W("teilnehmen","يشارك (في كورس/نشاط)")],
+ qs:[],
+ phrases:[["Hier ist es verboten zu rauchen.","التدخين هنا ممنوع."],["Wir vereinbaren einen Termin.","هنتفق على ميعاد."],["Ich habe den Schlüssel vergessen.","نسيت المفتاح."],["Vergleiche die zwei Angebote.","قارن العرضين."],["Er hat sich am Fuß verletzt.","هو اتجرح في رجله."],["Sie hat sich verliebt.","هي وقعت في الحب."],["Ich habe meinen Pass verloren.","ضيّعت جواز السفر."],["Wir haben den Zug verpasst.","فوّتنا القطر."],["Er ist verreist.","هو سافر."],["Wir verschieben das Treffen.","هنتأجل المقابلة."],["Ich versuche es noch einmal.","هحاول تاني."],["Der Arzt untersucht den Patienten.","الدكتور بيفحص المريض."],["Was unternehmen wir am Wochenende?","نعمل إيه في الويك إند؟"],["Kannst du das übersetzen?","تقدر تترجم ده؟"],["Du musst in Kairo umsteigen.","لازم تغيّر في القاهرة."],["Ich nehme am Kurs teil.","أنا بمشارك في الكورس."]],
+ gaps:[
+  {s:"Hier ist es ___ zu rauchen.",a:"verboten",o:["verboten","vergessen","verloren","verpasst"]},
+  {s:"Wir ___ einen Termin.",a:"vereinbaren",o:["vereinbaren","vergessen","verlieren","verpassen"]},
+  {s:"Ich habe den Schlüssel ___.",a:"vergessen",o:["vergessen","verloren","verpasst","verschoben"]},
+  {s:"___ die zwei Angebote.",a:"Vergleiche",o:["Vergleiche","Verliere","Vergesse","Verschiebe"]},
+  {s:"Er hat sich am Fuß ___.",a:"verletzt",o:["verletzt","verliebt","verreist","verpasst"]},
+  {s:"Ich habe meinen Pass ___.",a:"verloren",o:["verloren","vergessen","verschoben","verreist"]},
+  {s:"Wir haben den Zug ___.",a:"verpasst",o:["verpasst","verloren","vergessen","verboten"]},
+  {s:"Wir ___ das Treffen.",a:"verschieben",o:["verschieben","verlieren","vergessen","verbieten"]},
+  {s:"Der Arzt ___ den Patienten.",a:"untersucht",o:["untersucht","übersetzt","vereinbart","versucht"]},
+  {s:"Ich nehme am Kurs ___.",a:"teil",o:["teil","teile","teilt","geteilt"]}
+ ],
+ tiles:[["Ich habe den Schlüssel vergessen","نسيت المفتاح"],["Ich habe meinen Pass verloren","ضيّعت جواز السفر"],["Wir haben den Zug verpasst","فوّتنا القطر"],["Der Arzt untersucht den Patienten","الدكتور بيفحص المريض"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
