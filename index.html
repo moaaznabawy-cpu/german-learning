@@ -1787,6 +1787,29 @@ const UNITS = [
  tiles:[["Ich schenke ihr Blumen","بهديها ورد"],["Ich bin unterwegs","أنا في الطريق"],["Mein Kopf tut weh","دماغي بتوجعني"],["Das Bett ist weich","السرير طري"]],
  dlg:null
 },
+{
+ id:"a2-41", lvl:"A2", t:"مفردات: كلمات باقية من القائمة", de:"Wortschatz: weitere Wörter",
+ intro:`<p>كلمات متفرقة من قائمة A2 بتستعملها كل يوم.</p>
+<div class="note"><span class="de">kostenlos</span> = ببلاش، <span class="de">wenigstens</span> = على الأقل، <span class="de">vorbei</span> = خلص/عدّى.</div>`,
+ ex:{de:"Unser Team ist stark.",ar:"فريقنا قوي."},
+ words:[W("Team","الفريق","das","Teams"),W("Traum","الحلم","der","Träume"),W("träumen","يحلم"),W("wünschen","يتمنى"),W("zuhören","يسمع لحد باهتمام"),W("zumachen","يقفل (حاجة مفتوحة)"),W("austauschen","يتبادل"),W("umziehen","ينقل سكنه"),W("Unterschied","الفرق","der","Unterschiede"),W("verschieden","مختلف"),W("wahr","صح / حقيقي"),W("wenigstens","على الأقل (لو مش أكتر)"),W("vorbei","خلص / عدّى"),W("online","أونلاين"),W("kostenlos","ببلاش"),W("kümmern","يهتم / يتولّى"),W("lassen","يسيب / يخلّي"),W("liefern","يوصّل"),W("rund","مستدير / حوالي"),W("Jugend","الشباب","die"),W("Band","الفرقة الموسيقية","die","Bands"),W("außer","ما عدا / غير"),W("pro","لكل"),W("mittel","متوسط")],
+ qs:[],
+ phrases:[["Unser Team ist stark.","فريقنا قوي."],["Ich habe einen Traum.","عندي حلم."],["Ich träume jede Nacht.","بحلم كل ليلة."],["Ich wünsche dir viel Glück.","أتمنى لك حظ سعيد."],["Hör bitte zu!","اسمع من فضلك!"],["Mach bitte die Tür zu.","اقفل الباب من فضلك."],["Wir tauschen die Nummern aus.","بنتبادل الأرقام."],["Wir ziehen im Sommer um.","هنتقل في الصيف."],["Der Unterschied ist klein.","الفرق صغير."],["Die zwei sind sehr verschieden.","الاتنين مختلفين جدًا."],["Das ist wahr.","ده صح."],["Wenigstens hast du es versucht.","على الأقل حاولت."],["Der Film ist vorbei.","الفيلم خلص."],["Ich bin den ganzen Tag online.","أنا أونلاين طول اليوم."],["Der Eintritt ist kostenlos.","الدخول ببلاش."],["Ich kümmere mich um die Kinder.","أنا بتولّى العيال."],["Lass das bitte.","سيب ده من فضلك."],["Sie liefern morgen.","هما بيوصّلوا بكرة."],["Der Tisch ist rund.","الترابيزة مستديرة."],["Die Jugend braucht Freiraum.","الشباب محتاجين مساحة."],["Die Band spielt heute.","الفرقة بتعزف النهاردة."],["Alle außer mir kommen.","الكل هييجي ما عدايا."],["Zwei Euro pro Person.","اتنين يورو للفرد."],["Er ist mittelgroß.","طوله متوسط."]],
+ gaps:[
+  {s:"Unser ___ ist stark.",a:"Team",o:["Team","Traum","Band","Unterschied"]},
+  {s:"Ich habe einen ___.",a:"Traum",o:["Traum","Team","Unterschied","Jugend"]},
+  {s:"Ich ___ jede Nacht.",a:"träume",o:["träume","träumst","träumen","geträumt"]},
+  {s:"Ich ___ dir viel Glück.",a:"wünsche",o:["wünsche","wünschst","wünschen","gewünscht"]},
+  {s:"___ bitte zu!",a:"Hör",o:["Hör","Höre","Hören","Hört"]},
+  {s:"Mach bitte die Tür ___.",a:"zu",o:["zu","auf","an","aus"]},
+  {s:"Der ___ ist klein.",a:"Unterschied",o:["Unterschied","Traum","Team","Band"]},
+  {s:"Die zwei sind sehr ___.",a:"verschieden",o:["verschieden","wahr","rund","online"]},
+  {s:"Das ist ___.",a:"wahr",o:["wahr","rund","mittel","online"]},
+  {s:"Der Eintritt ist ___.",a:"kostenlos",o:["kostenlos","online","rund","mittel"]}
+ ],
+ tiles:[["Unser Team ist stark","فريقنا قوي"],["Der Unterschied ist klein","الفرق صغير"],["Der Eintritt ist kostenlos","الدخول ببلاش"],["Der Film ist vorbei","الفيلم خلص"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
