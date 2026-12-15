@@ -1810,6 +1810,29 @@ const UNITS = [
  tiles:[["Unser Team ist stark","فريقنا قوي"],["Der Unterschied ist klein","الفرق صغير"],["Der Eintritt ist kostenlos","الدخول ببلاش"],["Der Film ist vorbei","الفيلم خلص"]],
  dlg:null
 },
+{
+ id:"a2-42", lvl:"A2", t:"مفردات: تعبيرات جاهزة", de:"Wortschatz: feste Wendungen",
+ intro:`<p>تعبيرات جاهزة بتتقال زي ما هي — مش كلمة واحدة. اتعلّمها بالجملة، وبعدها هتلاقيها في الكلام كل يوم.</p>
+<div class="note"><span class="de">Das Licht ist an</span> = النور شغّال، <span class="de">Ich bin fertig</span> = خلصت، <span class="de">Er hat recht</span> = عنده حق.</div>`,
+ ex:{de:"Das Licht ist an.",ar:"النور شغّال."},
+ words:[W("an sein","شغّال / مفتوح (نور/جهاز)"),W("aus sein","مطفي / مقفول"),W("auf sein","مفتوح (باب/محل)"),W("zu sein","مقفول"),W("weg sein","مش موجود / خلص"),W("fertig sein","يكون خلص (بعد شغل)"),W("fit sein","في لياقة / جاهز"),W("gültig sein","ساري / صالح"),W("erkältet sein","يكون عنده برد"),W("erlaubt sein","يكون مسموح"),W("verabredet sein","متفقين على ميعاد"),W("unterwegs sein","يكون في الطريق"),W("recht haben","عنده حق"),W("spazieren gehen","يخرج يتمشى"),W("zum Beispiel","مثلًا"),W("wie viel","قد إيه"),W("ein paar","شوية / كام واحد"),W("auf jeden Fall","على أي حال / أكيد")],
+ qs:[],
+ phrases:[["Das Licht ist an.","النور شغّال."],["Der Fernseher ist aus.","التلفزيون مطفي."],["Der Laden ist auf.","المحل مفتوح."],["Die Bank ist zu.","البنك مقفول."],["Mein Geld ist weg.","فلوسي خلصت."],["Ich bin fertig.","أنا خلصت."],["Er ist sehr fit.","هو في لياقة عالية."],["Der Ausweis ist gültig.","البطاقة سارية."],["Ich bin erkältet.","عندي برد."],["Rauchen ist hier nicht erlaubt.","التدخين هنا مش مسموح."],["Wir sind verabredet.","احنا متفقين على ميعاد."],["Ich bin unterwegs.","أنا في الطريق."],["Du hast recht.","معاك حق."],["Wir gehen spazieren.","بنتمشي."],["Zum Beispiel Kaffee oder Tee.","مثلًا قهوة أو شاي."],["Wie viel kostet das?","ده بكام؟"],["Ich brauche ein paar Tage.","محتاج كام يوم."],["Auf jeden Fall komme ich.","أكيد هاجي."]],
+ gaps:[
+  {s:"Das Licht ist ___.",a:"an",o:["an","aus","zu","weg"]},
+  {s:"Der Fernseher ist ___.",a:"aus",o:["aus","an","auf","weg"]},
+  {s:"Der Laden ist ___.",a:"auf",o:["auf","zu","an","aus"]},
+  {s:"Die Bank ist ___.",a:"zu",o:["zu","auf","an","aus"]},
+  {s:"Mein Geld ist ___.",a:"weg",o:["weg","an","aus","zu"]},
+  {s:"Ich bin ___, ich kann gehen.",a:"fertig",o:["fertig","fit","gültig","unterwegs"]},
+  {s:"Der Ausweis ist ___.",a:"gültig",o:["gültig","fertig","fit","weg"]},
+  {s:"Rauchen ist hier nicht ___.",a:"erlaubt",o:["erlaubt","gültig","fertig","fit"]},
+  {s:"Du hast ___.",a:"recht",o:["recht","gut","wahr","egal"]},
+  {s:"___ viel kostet das?",a:"Wie",o:["Wie","Was","Wo","Wer"]}
+ ],
+ tiles:[["Das Licht ist an","النور شغّال"],["Ich bin fertig","أنا خلصت"],["Du hast recht","معاك حق"],["Wie viel kostet das","ده بكام"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
