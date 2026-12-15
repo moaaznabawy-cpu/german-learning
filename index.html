@@ -21,6 +21,7 @@ main{padding:14px}
 .card{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:0 0 12px}
 .card h2,.card h3{margin:0 0 6px;font-size:18px}
 .mut{color:var(--mut);font-size:14px}
+td .mut.de{display:block;font-weight:400;margin-top:2px;font-size:13px}
 .btn{display:block;width:100%;border:0;border-radius:14px;padding:14px;font-size:18px;font-weight:700;background:var(--g);color:#fff;margin:8px 0;text-align:center}
 .btn.alt{background:#fff;color:var(--g);border:2px solid var(--g)}
 .btn.gold{background:var(--gold);color:#2a1503}
@@ -121,6 +122,7 @@ const UNITS = [
   {q:"الحرف <span class='de'>ß</span> (شكله زي B) في <span class='de'>Straße</span> بيتنطق؟",o:["سس (س حادة)","ب","ز","ش"],a:0},
   {q:"<span class='de'>Sprache</span> بتبدأ بصوت؟",o:["شب","سب","زب","تسب"],a:0}
  ],
+ tiles:[],
  dlg:null
 },
 {
@@ -139,6 +141,7 @@ const UNITS = [
   {q:"إزاي نقول 30؟",o:["dreißig","dreizig","dreizehn","dreihundert"],a:0},
   {q:"<span class='de'>zwölf</span> يعني؟",o:["12","2","20","22"],a:0}
  ],
+ tiles:[],
  dlg:null
 },
 {
@@ -414,7 +417,7 @@ const UNITS = [
  <tr><td><span class="de">sie/Sie</span></td><td><span class="de">können</span></td><td><span class="de">müssen</span></td><td><span class="de">wollen</span></td><td><span class="de">dürfen</span></td><td><span class="de">möchten</span></td></tr></table>
  <div class="note">لاحظ: مع <span class="de">ich</span> وer/<span class="de">sie</span>/es الفعل المساعد <b>من غير نهاية</b> (<span class="de">ich kann, er kann</span>). وفي جمل مفيدة للمحادثة: <span class="de">Ich verstehe nicht</span> و<span class="de">Können Sie das bitte wiederholen?</span> و<span class="de">Sprechen Sie bitte langsam.</span></div>`,
  ex:{de:"Ich kann ein bisschen Deutsch sprechen.",ar:"أنا أقدر أتكلم شوية ألماني."},
- words:[W("können","يقدر (can)"),W("müssen","لازم (must)"),W("wollen","يريد (عايز بقوة)"),W("dürfen","مسموح له"),W("sprechen","يتكلم"),W("gehen","يمشي / يروح"),W("schlafen","ينام"),W("bleiben","يبقى في مكانه"),W("warten","يستنى"),W("verstehen","يفهم"),W("wiederholen","يعيد / يكرر"),W("langsam","ببطء"),W("Deutsch","ألماني (اللغة)"),W("Englisch","إنجليزي (اللغة)"),W("ein bisschen","شوية"),W("noch einmal","مرة تانية")],
+ words:[W("können","يقدر (can)"),W("müssen","لازم (must)"),W("wollen","يريد (عايز بقوة)"),W("dürfen","مسموح له"),W("sprechen","يتكلم"),W("gehen","يمشي / يروح"),W("schlafen","ينام"),W("bleiben","يبقى في مكانه"),W("warten","يستنى"),W("verstehen","يفهم"),W("wiederholen","يعيد / يكرر"),W("langsam","بطيء / ببطء"),W("Deutsch","ألماني (اللغة)"),W("Englisch","إنجليزي (اللغة)"),W("ein bisschen","شوية"),W("noch einmal","مرة تانية")],
  phrases:[["Ich kann ein bisschen Deutsch sprechen.","أنا أقدر أتكلم شوية ألماني."],["Sprechen Sie Englisch?","حضرتك بتتكلم إنجليزي؟"],["Ich verstehe nicht.","أنا مش فاهم."],["Können Sie das bitte wiederholen?","ممكن تعيد ده من فضلك؟"],["Noch einmal, bitte.","مرة تانية من فضلك."],["Sprechen Sie bitte langsam.","اتكلم ببطء من فضلك."],["Ich muss jetzt gehen.","لازم أمشي دلوقتي."]],
  gaps:[
   {s:"Ich ___ Deutsch sprechen. (können)",a:"kann",o:["kann","kannst","können","könnt"]},
@@ -477,7 +480,7 @@ const UNITS = [
  id:"a1-12", lvl:"A1", t:"السكن والبيت", de:"Wohnen",
  intro:`<p>في الألماني كل اسم له أداة: <span class="de">der</span> أو <span class="de">die</span> أو <span class="de">das</span>. في الوحدة دي هنتعلم أدوات الحاجات اللي في البيت. القاعدة الذهبية: احفظ الاسم <b>بأداته</b> من أول مرة.</p><div class="note">لما تسأل عن حاجة في البيت: <span class="de">Wo ist der Schlüssel?</span> (فين المفتاح؟) — و<span class="de">Wo</span> معناها «فين». ولما توصف بيتك: <span class="de">Die Wohnung hat zwei Zimmer und einen Balkon.</span></div>`,
  ex:{de:"Die Wohnung hat einen Balkon und einen Garten.",ar:"الشقة فيها بلكونة وجنينة."},
- words:[W("Apartment","شقة","das"),W("Bad","حمّام","das"),W("Bett","سرير","das"),W("Sofa","كنبة","das"),W("Balkon","بلكونة","der"),W("Garten","جنينة","der"),W("Herd","بوتاجاز","der"),W("Kühlschrank","تلاجة","der"),W("Schrank","دولاب","der"),W("Schlüssel","مفتاح","der"),W("Aufzug","أسانسير","der"),W("Raum","مساحة (مكان)","der"),W("Licht","نور","das"),W("Glas","كوباية","das"),W("Stock","دور (طابق)","der"),W("Baum","شجرة","der"),W("Blume","وردة","die"),W("Vermieter","صاحب الشقة (المالك)","der"),W("Anzeige","إعلان","die"),W("Platz","مكان","der")],
+ words:[W("Apartment","شقة","das"),W("Bad","حمّام","das"),W("Bett","سرير","das"),W("Sofa","كنبة","das"),W("Balkon","بلكونة","der"),W("Garten","جنينة","der"),W("Herd","بوتاجاز","der"),W("Kühlschrank","تلاجة","der"),W("Schrank","دولاب","der"),W("Schlüssel","مفتاح","der"),W("Aufzug","أسانسير","der"),W("Raum","مساحة (مكان)","der"),W("Licht","نور","das"),W("Glas","كوباية","das"),W("Stock","دور (طابق)","der"),W("Baum","شجرة","der"),W("Blume","وردة","die"),W("Vermieter","صاحب الشقة (المالك)","der"),W("Anzeige","إعلان","die"),W("Platz","مكان / ميدان","der")],
  phrases:[["Die Wohnung hat zwei Zimmer.","الشقة فيها أوضتين."],["Der Aufzug ist heute kaputt.","الأسانسير عطلان النهاردة."],["Wo ist der Schlüssel?","فين المفتاح؟"],["Der Kühlschrank ist in der Küche.","التلاجة في المطبخ."],["Wir suchen eine Wohnung.","احنا بندور على شقة."]],
  gaps:[{s:"Wo ist ___ Schlüssel? (der)",a:"der",o:["der","die","das","den"]},{s:"___ Bad ist klein. (das)",a:"Das",o:["Das","Der","Die","Dem"]},{s:"Die Blume steht im ___. (der Garten)",a:"Garten",o:["Garten","Gartens","Gärten","Garte"]},{s:"Ich wohne im dritten ___. (der Stock)",a:"Stock",o:["Stock","Stocks","Stöcke","Stocker"]},{s:"___ Baum ist alt. (der)",a:"Der",o:["Der","Die","Das","Den"]},{s:"Das Licht ist ___. (نور)",a:"an",o:["an","auf","in","zu"]},{s:"Der Schrank ___ im Schlafzimmer. (stehen)",a:"steht",o:["steht","stehen","stehe","stehst"]},{s:"Ich brauche ___ Stuhl. (der)",a:"einen",o:["einen","ein","eine","einem"]}],
  tiles:[["Die Wohnung hat zwei Zimmer","الشقة فيها أوضتين"],["Der Aufzug ist kaputt","الأسانسير عطلان"],["Wo ist der Schlüssel","فين المفتاح"],["Wir suchen eine Wohnung","احنا بندور على شقة"],["Der Garten ist sehr schön","الجنينة حلوة جدًا"]],
@@ -507,7 +510,7 @@ const UNITS = [
  id:"a1-15", lvl:"A1", t:"الشغل والدراسة", de:"Arbeit und Studium",
  intro:`<p>في الشغل والدراسة أهم فعلين: <span class="de">arbeiten</span> (بيشتغل) و<span class="de">studieren</span> (بيدرس في الجامعة). و<span class="de">lernen</span> معناها «يتعلم» في أي مكان.</p><div class="note">لما تسأل حد عن شغله: <span class="de">Was machst du?</span> أو <span class="de">Was bist du von Beruf?</span> — والرد: <span class="de">Ich bin Lehrer.</span> / <span class="de">Ich arbeite bei einer Firma.</span></div>`,
  ex:{de:"Ich studiere Informatik und mache ein Praktikum.",ar:"أنا بدرس حاسبات وبعمل تدريب عملي."},
- words:[W("Beruf","المهنة","der"),W("Job","الشغل (الوظيفة)","der"),W("arbeitslos","عاطل (من غير شغل)"),W("Firma","الشركة","die"),W("Stelle","الوظيفة (المكان)","die"),W("verdienen","يكسب (فلوس)"),W("Praktikum","التدريب العملي","das"),W("Studium","الدراسة الجامعية","das"),W("Student","طالب جامعي","der"),W("Schüler","تلميذ","der"),W("Klasse","الفصل (المجموعة)","die"),W("Kindergarten","الحضانة","der"),W("Unterricht","الحصة (الدرس)","der"),W("Aufgabe","التكليف","die"),W("Hausaufgabe","الواجب","die"),W("Pause","الفسحة","die"),W("Bleistift","قلم رصاص","der"),W("Kugelschreiber","قلم جاف","der"),W("Papier","ورق","das"),W("Drucker","الطابعة","der"),W("drucken","يطبع"),W("Lösung","الحل","die"),W("Ergebnis","النتيجة","das"),W("Text","النص","der"),W("Thema","الموضوع","das")],
+ words:[W("Beruf","المهنة","der"),W("Job","الشغل (الوظيفة)","der"),W("arbeitslos","عاطل (من غير شغل)"),W("Firma","الشركة","die"),W("Stelle","الوظيفة (المكان)","die"),W("verdienen","يكسب (فلوس)"),W("Praktikum","التدريب العملي","das"),W("Studium","الدراسة الجامعية","das"),W("Student","طالب جامعي","der"),W("Schüler","تلميذ","der"),W("Klasse","الفصل (المجموعة)","die"),W("Kindergarten","الحضانة","der"),W("Unterricht","الحصة (الدرس)","der"),W("Aufgabe","مهمة / تكليف","die"),W("Hausaufgabe","الواجب","die"),W("Pause","فسحة / استراحة","die"),W("Bleistift","قلم رصاص","der"),W("Kugelschreiber","قلم جاف","der"),W("Papier","ورق","das"),W("Drucker","الطابعة","der"),W("drucken","يطبع"),W("Lösung","الحل","die"),W("Ergebnis","النتيجة","das"),W("Text","النص","der"),W("Thema","الموضوع","das")],
  phrases:[["Was bist du von Beruf?","بتشتغل إيه؟"],["Ich mache ein Praktikum bei einer Firma.","أنا بعمل تدريب في شركة."],["Die Hausaufgabe ist heute schwer.","الواجب النهاردة صعب."],["Wann ist die Pause?","الفسحة امتى؟"],["Ich habe die Lösung gefunden.","أنا لقيت الحل."]],
  gaps:[{s:"Ich ___ bei einer Firma. (arbeiten)",a:"arbeite",o:["arbeite","arbeitest","arbeitet","arbeiten"]},{s:"Er ___ Informatik. (studieren)",a:"studiert",o:["studiert","studiere","studieren","studierst"]},{s:"Wo ist ___ Bleistift? (der)",a:"der",o:["der","die","das","den"]},{s:"Ich brauche ___ Papier. (das)",a:"ein",o:["ein","eine","einen","einem"]},{s:"___ Hausaufgabe ist fertig. (die)",a:"Die",o:["Die","Der","Das","Den"]},{s:"Wir haben heute keinen ___. (der Unterricht)",a:"Unterricht",o:["Unterricht","Unterrichts","Unterrichte","Unterrichten"]},{s:"Ich ___ den Text. (drucken)",a:"drucke",o:["drucke","druckst","druckt","drucken"]},{s:"Das ___ ist richtig. (das Ergebnis)",a:"Ergebnis",o:["Ergebnis","Ergebnisses","Ergebnisse","Ergebnise"]}],
  tiles:[["Was bist du von Beruf","بتشتغل إيه"],["Ich mache ein Praktikum","أنا بعمل تدريب"],["Die Hausaufgabe ist schwer","الواجب صعب"],["Wann ist die Pause","الفسحة امتى"],["Ich studiere Informatik","أنا بدرس حاسبات"]],
@@ -537,7 +540,7 @@ const UNITS = [
  id:"a1-18", lvl:"A1", t:"الأماكن والخدمات", de:"Orte und Dienstleistungen",
  intro:`<p>في الأماكن والخدمات أهم جملتين: <span class="de">Wo ist die Post, bitte?</span> و<span class="de">Ich möchte ein Formular.</span> وفي البنك: <span class="de">Ich möchte Geld überweisen.</span></p><div class="note">لاحظ الفرق: <span class="de">einsteigen</span> (تركب) و<span class="de">aussteigen</span> (تنزل). والاتنين أفعال منفصلة السابقة: <span class="de">Ich steige am Bahnhof ein.</span></div>`,
  ex:{de:"Ich gehe zur Post und dann zur Bank.",ar:"بروح البريد وبعدين البنك."},
- words:[W("Bank","البنك","die"),W("Post","البريد","die"),W("Postleitzahl","الرمز البريدي","die"),W("Briefmarke","الطابع","die"),W("Brief","الجواب","der"),W("Absender","المرسِل","der"),W("Empfänger","المستلِم","der"),W("Formular","الاستمارة","das"),W("ausfüllen","يملأ (استمارة)"),W("Unterschrift","التوقيع","die"),W("unterschreiben","يوقّع"),W("Anmeldung","التسجيل","die"),W("Information","المعلومات (المكتب)","die"),W("Polizei","الشرطة","die"),W("Kasse","الكاشير","die"),W("Kiosk","الكشك","der"),W("Automat","الماكينة (الأوتوماتيك)","der"),W("überweisen","يحوّل (فلوس)"),W("Konto","الحساب البنكي","das"),W("Haltestelle","محطة الوقوف","die"),W("Straßenbahn","الترام","die"),W("S-Bahn","قطر المدينة","die"),W("einsteigen","يركب"),W("Treppe","السلم","die"),W("Eingang","المدخل","der"),W("Ausgang","المخرج","der"),W("Ecke","الناصية (الركن)","die"),W("Halle","الصالة","die"),W("Adresse","العنوان","die"),W("Nummer","الرقم","die"),W("Vorwahl","كود المنطقة","die"),W("telefonieren","يتكلم في التليفون"),W("Telefon","التليفون","das"),W("Geschäft","المحل (الدكان)","das"),W("Ort","المكان (البلدة)","der")],
+ words:[W("Bank","البنك","die"),W("Post","البريد","die"),W("Postleitzahl","الرمز البريدي","die"),W("Briefmarke","الطابع","die"),W("Brief","الجواب","der"),W("Absender","المرسِل","der"),W("Empfänger","المستلِم","der"),W("Formular","الاستمارة","das"),W("ausfüllen","يملأ (استمارة)"),W("Unterschrift","التوقيع","die"),W("unterschreiben","يوقّع"),W("Anmeldung","التسجيل","die"),W("Information","المعلومات (المكتب)","die"),W("Polizei","الشرطة","die"),W("Kasse","الكاشير","die"),W("Kiosk","الكشك","der"),W("Automat","الماكينة (الأوتوماتيك)","der"),W("überweisen","يحوّل (فلوس)"),W("Konto","الحساب البنكي","das"),W("Haltestelle","محطة الوقوف","die"),W("Straßenbahn","الترام","die"),W("S-Bahn","قطر المدينة","die"),W("einsteigen","يركب"),W("Treppe","السلم","die"),W("Eingang","المدخل","der"),W("Ausgang","المخرج","der"),W("Ecke","ركن","die"),W("Halle","الصالة","die"),W("Adresse","العنوان","die"),W("Nummer","الرقم","die"),W("Vorwahl","كود المنطقة","die"),W("telefonieren","يتكلم في التليفون"),W("Telefon","التليفون","das"),W("Geschäft","المحل (الدكان)","das"),W("Ort","المكان (البلدة)","der")],
  phrases:[["Wo ist die Post, bitte?","فين البريد من فضلك؟"],["Ich möchte Geld überweisen.","عايز أحوّل فلوس."],["Bitte das Formular ausfüllen.","املا الاستمارة من فضلك."],["Ich steige an der Haltestelle ein.","بركب عند محطة الوقوف."],["Der Eingang ist um die Ecke.","المدخل ورا الناصية."]],
  gaps:[{s:"___ Bank ist geschlossen. (die)",a:"Die",o:["Die","Der","Das","Den"]},{s:"Ich gehe zur ___. (die Post)",a:"Post",o:["Post","Poste","Posten","Posts"]},{s:"___ Formular, bitte. (das)",a:"Das",o:["Das","Der","Die","Den"]},{s:"Ich steige am Bahnhof ___. (einsteigen)",a:"ein",o:["ein","aus","ab","an"]},{s:"Wo ist ___ Ausgang? (der)",a:"der",o:["der","die","das","den"]},{s:"Bitte hier ___. (unterschreiben)",a:"unterschreiben",o:["unterschreiben","unterschreibst","unterschreibt","unterschreibe"]},{s:"Ich brauche eine ___. (die Briefmarke)",a:"Briefmarke",o:["Briefmarke","Briefmarken","Briefmarkes","Briefmark"]},{s:"Die ___ ist gleich um die Ecke. (die Haltestelle)",a:"Haltestelle",o:["Haltestelle","Haltestellen","Haltestelles","Haltestell"]}],
  tiles:[["Wo ist die Post","فين البريد"],["Ich möchte Geld überweisen","عايز أحوّل فلوس"],["Bitte das Formular ausfüllen","املا الاستمارة من فضلك"],["Der Eingang ist um die Ecke","المدخل ورا الناصية"],["Ich steige an der Haltestelle ein","بركب عند محطة الوقوف"]],
@@ -577,7 +580,7 @@ const UNITS = [
  id:"a1-22", lvl:"A1", t:"أفعال كتير الاستخدام", de:"Wichtige Verben",
  intro:`<p>الأفعال المنفصلة (زي <span class="de">ab|holen</span> و<span class="de">mit|bringen</span>) السابقة بتفصل وتروح آخر الجملة: <span class="de">Ich hole dich um acht ab.</span></p><div class="note">فرّق بين <span class="de">bringen</span> (تجيب حاجة لحد) و<span class="de">mitbringen</span> (تجيب معاك) و<span class="de">abholen</span> (تروح تستلم حد).</div>`,
  ex:{de:"Ich hole dich ab und bringe den Kuchen mit.",ar:"هجيبك وأجيب الكيكة معايا."},
- words:[W("abgeben","يسلّم (يقدّم)"),W("abholen","يجيب (يستلم حد)"),W("anbieten","يقدّم عرضًا"),W("anklicken","يدوس (بالماوس)"),W("ankreuzen","يعلّم (في الاستمارة)"),W("anmachen","يشغّل (يفتح)"),W("aufhören","يبطّل (يوقف)"),W("ausmachen","يقفل (يطفّي)"),W("aussehen","يبان (شكله)"),W("bedeuten","يعني"),W("bekommen","ياخد (يستلم)"),W("benutzen","يستخدم"),W("bringen","يجيب (يحضر)"),W("buchstabieren","يتهجّى"),W("drücken","يضغط"),W("empfehlen","ينصح (يوصي)"),W("erlauben","يسمح"),W("feiern","يحتفل"),W("geben","يدي"),W("gewinnen","يكسب (يفوز)"),W("gratulieren","يهنّي"),W("grillen","يشوي"),W("halten","يمسك (يقف)"),W("kennenlernen","يتعرّف على"),W("kriegen","ياخد (عامية)"),W("lachen","يضحك"),W("laufen","يجري (يمشي)"),W("lieben","يحب"),W("mitbringen","يجيب معاه"),W("mitmachen","يشارك"),W("mitnehmen","ياخد معاه"),W("mögen","يحب (يعجبه)"),W("reparieren","يصلّح"),W("riechen","يشمّ"),W("schicken","يبعت"),W("schmecken","طعمه حلو"),W("sitzen","يقعد"),W("tanzen","يرقص"),W("umziehen","ينقل سكنه"),W("verkaufen","يبيع"),W("vermieten","يأجّر"),W("werden","يبقى (يصير)"),W("übernachten","يبيت")],
+ words:[W("abgeben","يسلّم (يقدّم)"),W("abholen","يجيب (يستلم حد)"),W("anbieten","يقدّم عرضًا"),W("anklicken","يدوس (بالماوس)"),W("ankreuzen","يعلّم (في الاستمارة)"),W("anmachen","يشغّل (يفتح)"),W("aufhören","يبطّل"),W("ausmachen","يقفل (يطفّي)"),W("aussehen","يبان (شكله)"),W("bedeuten","يعني"),W("bekommen","ياخد (يستلم)"),W("benutzen","يستخدم"),W("bringen","يجيب (يحضر)"),W("buchstabieren","يتهجّى"),W("drücken","يضغط"),W("empfehlen","ينصح (يوصي)"),W("erlauben","يسمح"),W("feiern","يحتفل"),W("geben","يدي"),W("gewinnen","يكسب (يفوز)"),W("gratulieren","يهنّي"),W("grillen","يشوي"),W("halten","يمسك (يقف)"),W("kennenlernen","يتعرّف على"),W("kriegen","ياخد (عامية)"),W("lachen","يضحك"),W("laufen","يجري (يمشي)"),W("lieben","يحب"),W("mitbringen","يجيب معاه"),W("mitmachen","يشارك"),W("mitnehmen","ياخد معاه"),W("mögen","يحب (يعجبه)"),W("reparieren","يصلّح"),W("riechen","يشمّ"),W("schicken","يبعت"),W("schmecken","طعمه حلو"),W("sitzen","يقعد"),W("tanzen","يرقص"),W("umziehen","ينقل سكنه"),W("verkaufen","يبيع"),W("vermieten","يأجّر"),W("werden","يبقى (يصير)"),W("übernachten","يبيت")],
  phrases:[["Ich hole dich um acht ab.","هجيبك الساعة تمانية."],["Kannst du das bitte wiederholen?","ممكن تعيد ده من فضلك؟"],["Das bedeutet «Hallo».","ده معناه «أهلاً»."],["Ich möchte ein Zimmer buchen.","عايز أحجز أوضة."],["Er kann das Wort buchstabieren.","هو يعرف يتهجّى الكلمة."]],
  gaps:[{s:"Ich ___ dich um acht ab. (abholen)",a:"hole",o:["hole","holst","holt","holen"]},{s:"Er ___ das Wort. (buchstabieren)",a:"buchstabiert",o:["buchstabiert","buchstabiere","buchstabieren","buchstabierst"]},{s:"Wir ___ den Kuchen mit. (mitbringen)",a:"bringen",o:["bringen","bringt","bringe","bringst"]},{s:"___ du mir bitte helfen? (können)",a:"Kannst",o:["Kannst","Kann","Können","Könnt"]},{s:"Sie ___ gern Musik. (mögen)",a:"mag",o:["mag","magst","mögen","mögt"]},{s:"Ich ___ das Handy an. (anmachen)",a:"mache",o:["mache","machst","macht","machen"]},{s:"Wir ___ am Wochenende. (feiern)",a:"feiern",o:["feiern","feiert","feiere","feierst"]},{s:"Er ___ sehr gut Deutsch. (verstehen)",a:"versteht",o:["versteht","verstehen","verstehe","verstehst"]}],
  tiles:[["Ich hole dich um acht ab","هجيبك الساعة تمانية"],["Das bedeutet Hallo","ده معناه أهلاً"],["Ich möchte ein Zimmer buchen","عايز أحجز أوضة"],["Er kann das Wort buchstabieren","هو يعرف يتهجّى الكلمة"],["Wir feiern am Wochenende","احنا بنحتفل في الويكند"]],
@@ -587,7 +590,7 @@ const UNITS = [
  id:"a1-23", lvl:"A1", t:"المكان والاتجاه والوقت", de:"Ort, Richtung und Zeit",
  intro:`<p>في المكان والاتجاه: <span class="de">links</span> (شمال) و<span class="de">rechts</span> (يمين) و<span class="de">geradeaus</span> (على طول) — و<span class="de">oben</span> (فوق) و<span class="de">unten</span> (تحت).</p><div class="note">فرّق بين <span class="de">bald</span> (بعد شوية) و<span class="de">sofort</span> (على طول دلوقتي) و<span class="de">gleich</span> (حالًا، نفس اللحظة).</div>`,
  ex:{de:"Gehen Sie geradeaus, dann links, dann sind Sie da.",ar:"امشي على طول، وبعد كده شمال، وتكون وصلت."},
- words:[W("also","يعني (إذن)"),W("bald","قريب (بعد شوية)"),W("da","هنا (موجود)"),W("daneben","جنبه"),W("dann","بعد كده"),W("draußen","بره"),W("durch","من خلال"),W("gegen","ضد (حوالي)"),W("gerade","لسه (بالظبط)"),W("geradeaus","على طول (دُغري)"),W("gleich","حالًا (نفس الوقت)"),W("hinten","ورا"),W("links","شمال"),W("mehr","أكتر"),W("nichts","ولا حاجة"),W("nie","عمره ما"),W("oben","فوق"),W("oft","كتير (غالبًا)"),W("rechts","يمين"),W("schon","خلاص (فعلًا)"),W("so","كده"),W("sofort","على طول"),W("unten","تحت"),W("unter","تحت (بين)"),W("weiter","يكمّل (بعيد)"),W("wenig","قليل"),W("zu","زيادة (أوي)"),W("zwischen","بين"),W("über","فوق (عن)"),W("zurzeit","حاليًا")],
+ words:[W("also","يعني (إذن)"),W("bald","قريب (بعد شوية)"),W("da","هنا (موجود)"),W("daneben","جنبه"),W("dann","بعد كده"),W("draußen","برّه"),W("durch","من خلال"),W("gegen","ضد (حوالي)"),W("gerade","لسه (بالظبط)"),W("geradeaus","على طول (دُغري)"),W("gleich","حالًا (نفس الوقت)"),W("hinten","ورا"),W("links","شمال"),W("mehr","أكتر"),W("nichts","ولا حاجة"),W("nie","عمره ما"),W("oben","فوق"),W("oft","كتير (غالبًا)"),W("rechts","يمين"),W("schon","خلاص (فعلًا)"),W("so","كده"),W("sofort","على طول"),W("unten","تحت"),W("unter","تحت (بين)"),W("weiter","يكمّل (بعيد)"),W("wenig","قليل"),W("zu","زيادة (أوي)"),W("zwischen","بين"),W("über","فوق (عن)"),W("zurzeit","حاليًا")],
  phrases:[["Wo ist die Post? – Geradeaus, dann links.","فين البريد؟ – على طول، وبعدين شمال."],["Ich komme sofort.","أنا جاي على طول."],["Ich bin bald da.","أنا هبقى موجود قريب."],["Der Schlüssel liegt daneben.","المفتاح جنبه."],["Zwischen uns ist nichts.","مفيش بينا حاجة."]],
  gaps:[{s:"Gehen Sie ___. (على طول)",a:"geradeaus",o:["geradeaus","gerade","gleich","bald"]},{s:"Die Bank ist ___ der Post. (جنب)",a:"neben",o:["neben","nebst","nebe","nebenan"]},{s:"Ich komme ___. (على طول)",a:"sofort",o:["sofort","bald","oft","schon"]},{s:"___ ist die Toilette? (فين)",a:"Wo",o:["Wo","Wohin","Woher","Was"]},{s:"Der Aufzug ist ___. (فوق)",a:"oben",o:["oben","unten","hinten","draußen"]},{s:"Ich habe ___ Zeit. (قليل)",a:"wenig",o:["wenig","wenige","weniger","wenigen"]},{s:"Er arbeitet ___. (حاليًا)",a:"zurzeit",o:["zurzeit","zur Zeit","zeit","zeiten"]},{s:"Das ist ___ teuer, ich kann es nicht kaufen. (زيادة عن اللزوم)",a:"zu",o:["zu","so","mehr","sehr"]}],
  tiles:[["Gehen Sie geradeaus dann links","امشي على طول وبعدين شمال"],["Ich komme sofort","أنا جاي على طول"],["Ich bin bald da","أنا هبقى موجود قريب"],["Der Schlüssel liegt daneben","المفتاح جنبه"],["Zwischen uns ist nichts","مفيش بينا حاجة"]],
@@ -597,7 +600,7 @@ const UNITS = [
  id:"a1-24", lvl:"A1", t:"صفات وكلمات متفرقة", de:"Adjektive und Wörter",
  intro:`<p>الصفة في الألماني بتوصف الاسم وبتاخد نهاية حسب الأداة: <span class="de">ein schnelles Auto</span> و<span class="de">der schnelle Zug</span>. وفي الخبر بتفضل زي ما هي: <span class="de">Das Auto ist schnell.</span></p><div class="note">علامات مهمة على الأبواب واللوحات: <span class="de">geöffnet</span> (مفتوح) — <span class="de">geschlossen</span> (قافل) — <span class="de">verboten</span> (ممنوع) — <span class="de">Achtung!</span> (خد بالك).</div>`,
  ex:{de:"Achtung! Der Laden ist heute geschlossen.",ar:"خد بالك! المحل قافل النهاردة."},
- words:[W("Achtung","خد بالك","die"),W("ausländisch","أجنبي"),W("automatisch","أوتوماتيك"),W("beide","الاتنين"),W("bekannt","معروف"),W("besetzt","مشغول (محجوز)"),W("breit","عريض"),W("böse","زعلان (وحش)"),W("eilig","مستعجل"),W("einfach","بسيط (سهل)"),W("falsch","غلط"),W("frei","فاضي (حر)"),W("fremd","غريب"),W("geöffnet","مفتوح"),W("gültig","ساري (صالح)"),W("hell","فاتح (منوّر)"),W("hoch","عالي"),W("international","دولي"),W("klar","واضح"),W("kurz","قصير"),W("kulturell","ثقافي"),W("lang","طويل"),W("laut","عالي (صوته)"),W("leider","للأسف"),W("leise","هادي"),W("normal","عادي"),W("pünktlich","في الميعاد"),W("ruhig","هادي (مطمّن)"),W("schlecht","وحش"),W("schnell","سريع"),W("selbstständig","مستقل (لوحده)"),W("verboten","ممنوع"),W("wunderbar","جميل (رائع)"),W("zufrieden","راضي"),W("Satz","الجملة","der"),W("Welt","العالم","die"),W("Vorsicht","الحذر","die"),W("Ordnung","الترتيب (النظام)","die"),W("Maschine","الماكينة","die"),W("Lkw","الشاحنة","der"),W("Blick","النظرة","der"),W("Problem","المشكلة","das"),W("Internet","الإنترنت","das"),W("Restaurant","المطعم","das"),W("Fax","الفاكس","das"),W("Umwelt","البيئة","die"),W("beantworten","يجاوب (على سؤال)"),W("beginnen","يشرع (يبدأ)"),W("Schild","اللوحة (اللافتة)","das"),W("Wiederhören","«إلى السماع» في التليفون","das"),W("Bogen","القوس","der"),W("Hausmann","رب البيت","der"),W("Aussage","الإفادة (التصريح)","die"),W("Halbpension","نصف إقامة (فطار وعشا)","die"),W("Zigarette","السيجارة","die"),W("euer","بتاعكم (ضمير ملكية)")],
+ words:[W("Achtung","خد بالك","die"),W("ausländisch","أجنبي"),W("automatisch","أوتوماتيك"),W("beide","الاتنين"),W("bekannt","معروف"),W("besetzt","مشغول (محجوز)"),W("breit","عريض"),W("böse","زعلان (وحش)"),W("eilig","مستعجل"),W("einfach","بسيط (سهل)"),W("falsch","غلط"),W("frei","فاضي (حر)"),W("fremd","غريب"),W("geöffnet","مفتوح"),W("gültig","ساري (صالح)"),W("hell","فاتح (منوّر)"),W("hoch","عالي"),W("international","دولي"),W("klar","واضح / صافي"),W("kurz","قصير"),W("kulturell","ثقافي"),W("lang","طويل"),W("laut","عالي (صوته)"),W("leider","للأسف"),W("leise","هادي"),W("normal","عادي"),W("pünktlich","في الميعاد"),W("ruhig","هادي (مطمّن)"),W("schlecht","وحش"),W("schnell","سريع"),W("selbstständig","مستقل (لوحده)"),W("verboten","ممنوع"),W("wunderbar","جميل (رائع)"),W("zufrieden","راضي"),W("Satz","الجملة","der"),W("Welt","العالم","die"),W("Vorsicht","الحذر","die"),W("Ordnung","الترتيب (النظام)","die"),W("Maschine","الماكينة","die"),W("Lkw","الشاحنة","der"),W("Blick","النظرة","der"),W("Problem","المشكلة","das"),W("Internet","الإنترنت","das"),W("Restaurant","المطعم","das"),W("Fax","الفاكس","das"),W("Umwelt","البيئة","die"),W("beantworten","يجاوب (على سؤال)"),W("beginnen","يشرع (يبدأ)"),W("Schild","اللوحة (اللافتة)","das"),W("Wiederhören","«إلى السماع» في التليفون","das"),W("Bogen","القوس","der"),W("Hausmann","رب البيت","der"),W("Aussage","الإفادة (التصريح)","die"),W("Halbpension","نصف إقامة (فطار وعشا)","die"),W("Zigarette","السيجارة","die"),W("euer","بتاعكم (ضمير ملكية)")],
  phrases:[["Achtung, der Zug fährt gleich ab!","خد بالك، القطر هيقوم حالًا!"],["Das Restaurant ist heute geöffnet.","المطعم مفتوح النهاردة."],["Rauchen ist hier verboten.","التدخين ممنوع هنا."],["Mein Platz ist besetzt.","مكاني محجوز (مشغول)."],["Alles klar, bis bald!","تمام، أشوفك قريب!"]],
  gaps:[{s:"Das Auto ist ___. (سريع)",a:"schnell",o:["schnell","schnelle","schneller","schnellen"]},{s:"___ ist das Museum geschlossen. (للأسف)",a:"Leider",o:["Leider","Bald","Schon","Oft"]},{s:"Der Laden ist ___. (مفتوح)",a:"geöffnet",o:["geöffnet","geöffne","öffnet","geöffnete"]},{s:"___ Sie bitte! (خد بالك)",a:"Achten",o:["Achten","Acht","Achtung","Achtet"]},{s:"Ich bin mit dem Ergebnis ___. (راضي)",a:"zufrieden",o:["zufrieden","zufriedene","zufriedener","zufriedenen"]},{s:"Das ist eine gute ___. (الجملة)",a:"Satz",o:["Satz","Satze","Sätze","Satzen"]},{s:"Die ___ ist groß. (العالم)",a:"Welt",o:["Welt","Welten","Welts","Welte"]},{s:"Das ___ ist heute voll. (المطعم)",a:"Restaurant",o:["Restaurant","Restaurants","Restauration","Restaurante"]}],
  tiles:[["Achtung der Zug fährt gleich ab","خد بالك القطر هيقوم حالًا"],["Das Restaurant ist geöffnet","المطعم مفتوح"],["Rauchen ist hier verboten","التدخين ممنوع هنا"],["Mein Platz ist besetzt","مكاني محجوز"],["Alles klar bis bald","تمام أشوفك قريب"]],
@@ -648,7 +651,7 @@ const UNITS = [
  <p>القاعدة للأفعال المنتظمة: <span class="de">ge</span> + جذع الفعل + <span class="de">t</span>. لاحظ <span class="de">arbeiten → gearbeitet</span> (زيادة e قبل t).</p>
  <div class="note">أفعال فيها بادئة مش بتنفصل زي <span class="de">besuchen</span> و <span class="de">verstehen</span> بتاخدش <span class="de">ge</span>: <span class="de">Ich habe ihn besucht.</span> وأفعال آخرها <span class="de">-ieren</span> برضه من غير <span class="de">ge</span>: <span class="de">Ich habe studiert.</span></div>`,
  ex:{de:"Ich habe gestern Deutsch gelernt.",ar:"اتعلمت ألماني امبارح."},
- words:[W("Wochenende","نهاية الأسبوع","das","Wochenenden"),W("E-Mail","إيميل","die","E-Mails"),W("besuchen","يزور"),W("studieren","يدرس في الجامعة"),W("kochen","يطبخ"),W("hören","يسمع"),W("Fußball","كورة قدم","der"),W("Musik","موسيقى","die"),W("Frage","سؤال","die","Fragen"),W("antworten","يرد / يجاوب"),W("öffnen","يفتح"),W("schließen","يقفل / يقفّل")],
+ words:[W("Wochenende","نهاية الأسبوع","das","Wochenenden"),W("E-Mail","إيميل","die","E-Mails"),W("besuchen","يزور"),W("studieren","يدرس في الجامعة"),W("kochen","يطبخ"),W("hören","يسمع"),W("Fußball","كورة قدم","der"),W("Musik","موسيقى","die"),W("Frage","سؤال","die","Fragen"),W("antworten","يرد / يجاوب"),W("öffnen","يفتح"),W("schließen","يقفل")],
  phrases:[["Was hast du am Wochenende gemacht?","عملت إيه في نهاية الأسبوع؟"],["Ich habe meine Familie besucht.","زرت عيلتي."],["Hast du die Musik gehört?","سمعت الموسيقى؟"],["Wir haben Fußball gespielt.","لعبنا كورة."],["Ich habe eine Frage.","عندي سؤال."]],
  gaps:[
   {s:"Ich habe Fußball ___.",a:"gespielt",o:["gespielt","spielen","spielt","geh spielt"]},
@@ -684,7 +687,7 @@ const UNITS = [
  <p>قاعدة سريعة: حركة لمكان أو تغيير حالة → <span class="de">sein</span>. الباقي تقريبًا → <span class="de">haben</span>.</p>
  <div class="note">الفعل <span class="de">sein</span> نفسه ليه شكل ماضي أبسط وبيتستخدم كتير: <span class="de">ich war</span> (كنت)، <span class="de">du warst</span>، <span class="de">er war</span>، <span class="de">wir waren</span>. الاتنين صح: <span class="de">Ich war müde.</span> = <span class="de">Ich bin müde gewesen.</span></div>`,
  ex:{de:"Wir sind gestern nach Alexandria gefahren.",ar:"سافرنا إسكندرية امبارح."},
- words:[W("fahren","يسافر / يركب"),W("fliegen","يسافر بالطيارة"),W("bleiben","يبقى في مكانه"),W("gewesen","كان (تصريف تالت)"),W("war","كان (ماضي بسيط)"),W("Urlaub","أجازة","der","Urlaube"),W("Reise","رحلة","die","Reisen"),W("Flughafen","مطار","der","Flughäfen"),W("Meer","بحر","das","Meere"),W("Alexandria","إسكندرية"),W("spät gekommen","جه متأخر (عبارة)"),W("zuerst","الأول")],
+ words:[W("fahren","يسافر / يركب"),W("fliegen","يسافر بالطيارة"),W("bleiben","يبقى في مكانه"),W("gewesen","كان (تصريف تالت)"),W("war","كان (ماضي بسيط)"),W("Urlaub","أجازة","der","Urlaube"),W("Reise","رحلة","die","Reisen"),W("Flughafen","مطار","der","Flughäfen"),W("Meer","بحر","das","Meere"),W("Alexandria","إسكندرية"),W("spät gekommen","جه متأخر (عبارة)"),W("zuerst","في الأول")],
  phrases:[["Ich bin nach Hause gegangen.","روحت البيت."],["Wir sind ans Meer gefahren.","سافرنا على البحر."],["Er ist spät gekommen.","جه متأخر."],["Ich war gestern im Kino.","كنت في السينما امبارح."],["Bist du mit dem Zug gefahren?","ركبت القطر؟"]],
  gaps:[
   {s:"Ich ___ nach Hause gegangen.",a:"bin",o:["bin","habe","ist","war"]},
@@ -824,7 +827,7 @@ const UNITS = [
  <p>القاعدة: بعد <span class="de">weil</span> و <span class="de">dass</span> الفعل المصري بيروح آخر الجملة. ولو فيه فعل مساعد بيبقى قبله: <span class="de">… arbeiten will</span>.</p>
  <div class="note">بلاش الغلطة الشهيرة: <span class="de">weil ich will arbeiten</span> ❌. الفعل في الآخر: <span class="de">weil ich arbeiten will</span> ✔️. ولما الجملة التابعة تيجي الأول، الفعل التاني بيلزق فيها: <span class="de">Weil ich müde bin, bleibe ich zu Hause.</span></div>`,
  ex:{de:"Ich bleibe zu Hause, weil ich krank bin.",ar:"قاعد في البيت عشان أنا عيان."},
- words:[W("weil","عشان / لأن"),W("dass","إن (حرف وصل)"),W("Wetter","الجو (الطقس)","das"),W("regnen","يمطر"),W("Prüfung","امتحان","die","Prüfungen"),W("bestehen","ينجح في امتحان"),W("froh","فرحان"),W("traurig","زعلان"),W("Grund","سبب","der","Gründe"),W("hoffen","يأمل / يتمنى"),W("denken","يفكر / يعتقد"),W("glauben","يظن / يفتكر")],
+ words:[W("weil","عشان / لأن"),W("dass","إن (حرف وصل)"),W("Wetter","جو / طقس","das"),W("regnen","يمطر"),W("Prüfung","امتحان","die","Prüfungen"),W("bestehen","ينجح في امتحان"),W("froh","فرحان"),W("traurig","زعلان"),W("Grund","سبب","der","Gründe"),W("hoffen","يأمل / يتمنى"),W("denken","يفكر / يعتقد"),W("glauben","يظن / يفتكر")],
  phrases:[["Ich lerne Deutsch, weil ich in Deutschland arbeiten will.","بتعلم ألماني عشان عايز اشتغل في ألمانيا."],["Ich denke, dass das Wetter heute schön ist.","أعتقد إن الجو النهاردة حلو."],["Er ist froh, dass er die Prüfung bestanden hat.","هو فرحان إنه نجح في الامتحان."],["Ich hoffe, dass es morgen nicht regnet.","أتمنى إنه مايمطرش بكرة."],["Weil ich krank bin, bleibe ich zu Hause.","عشان أنا عيان، قاعد في البيت."]],
  gaps:[
   {s:"Ich lerne Deutsch, weil ich in Deutschland arbeiten ___.",a:"will",o:["will","wolle","wollen","möchte"]},
@@ -856,7 +859,7 @@ const UNITS = [
  <p>زي <span class="de">weil</span> بالظبط: الفعل بيروح الآخر في الجملة التابعة.</p>
  <div class="note">للأفعال المنفصلة في الجملة التابعة الفعل بيرجع واحد: <span class="de">Wenn ich aufstehe, trinke ich Kaffee.</span></div>`,
  ex:{de:"Ich weiß nicht, ob er heute kommt.",ar:"مش عارف هيجي النهاردة ولا لا."},
- words:[W("wenn","لما / لو (مستقبل أو متكرر)"),W("als","لما (ماضي مرة واحدة)"),W("ob","هل / لو (سؤال تابع)"),W("wissen","يعرف (معلومة)"),W("Kindheit","طفولة","die"),W("früher","زمان / في الماضي"),W("später","بعدين / فيما بعد"),W("treffen","يقابل / يتقابل مع"),W("vielleicht","يمكن / ممكن"),W("während","أثناء / بينما"),W("bevor","قبل ما"),W("nachdem","بعد ما")],
+ words:[W("wenn","لما / لو (مستقبل أو متكرر)"),W("als","لما (ماضي مرة واحدة)"),W("ob","هل / لو (سؤال تابع)"),W("wissen","يعرف (معلومة)"),W("Kindheit","طفولة","die"),W("früher","زمان"),W("später","بعدين"),W("treffen","يقابل / يتقابل مع"),W("vielleicht","يمكن / ممكن"),W("während","أثناء / بينما"),W("bevor","قبل ما"),W("nachdem","بعد ما")],
  phrases:[["Wenn ich Zeit habe, komme ich.","لما يبقى عندي وقت هيجي."],["Als ich ein Kind war, wohnten wir in Kairo.","لما كنت طفل كنا ساكنين في القاهرة."],["Ich weiß nicht, ob er kommt.","مش عارف هيجي ولا لا."],["Wenn es regnet, bleibe ich zu Hause.","لما بتمطر بقعد في البيت."],["Frag ihn, ob er mitkommt.","اسأله هيجي معانا ولا لا."]],
  gaps:[
   {s:"___ ich ein Kind war, wohnten wir in Kairo.",a:"Als",o:["Als","Wenn","Ob","Weil"]},
@@ -927,7 +930,7 @@ const UNITS = [
  <p>يعني نفس جدول الـ <span class="de">Nominativ/Akkusativ</span> اللي عرفته. والفعل في جملة الوصل بيروح الآخر.</p>
  <div class="note">مع حروف الجر بتيجي قبل أداة الوصل: <span class="de">Der Freund, mit dem ich wohne</span> (الصاحب اللي ساكن معاه).</div>`,
  ex:{de:"Das Buch, das ich lese, ist sehr gut.",ar:"الكتاب اللي بقراه حلو جدًا."},
- words:[W("nett","لطيف / ظريف"),W("dort","هناك"),W("stehen","يقف"),W("liegen","موجود / مرمي (مكان)"),W("gefallen","يعجب"),W("kennen","يعرف (شخص/حاجة)"),W("zeigen","يري / يوري"),W("erklären","يشرح"),W("Nachbar","جار","der","Nachbarn"),W("Gegend","منطقة / حي","die","Gegenden"),W("Geschenk","هدية","das","Geschenke"),W("Geschichte","قصة / حكاية","die","Geschichten")],
+ words:[W("nett","لطيف / ظريف"),W("dort","هناك"),W("stehen","يقف"),W("liegen","موجود / مرمي (مكان)"),W("gefallen","يعجب"),W("kennen","يعرف (شخص/حاجة)"),W("zeigen","يورّي / يوضّح"),W("erklären","يشرح"),W("Nachbar","جار","der","Nachbarn"),W("Gegend","منطقة / حي","die","Gegenden"),W("Geschenk","هدية","das","Geschenke"),W("Geschichte","قصة / حكاية","die","Geschichten")],
  phrases:[["Der Mann, der dort steht, ist mein Lehrer.","الراجل اللي واقف هناك معلمي."],["Das Buch, das ich lese, ist gut.","الكتاب اللي بقراه حلو."],["Der Film, den ich gesehen habe, war toll.","الفيلم اللي شفته كان جامد."],["Das ist das Haus, das ich kaufen will.","ده البيت اللي عايز أشتريه."],["Der Freund, mit dem ich wohne, kommt aus Kairo.","الصاحب اللي ساكن معاه من القاهرة."]],
  gaps:[
   {s:"Der Mann, ___ dort steht, ist mein Lehrer.",a:"der",o:["der","den","dem","die"]},
@@ -1022,8 +1025,9 @@ const UNITS = [
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
  <div class="note">النفي بيفرق المعنى: <span class="de">nicht müssen</span> يعني «مش لازم»، لكن <span class="de">nicht dürfen</span> يعني «ممنوع».</div>`,
  ex:{de:"Ich muss heute länger arbeiten.",ar:"لازم أشتغل وقت أطول النهاردة."},
- words:[W("die Pflicht","الواجب"),W("die Erlaubnis","الإذن"),W("das Verbot","المنع"),W("der Wunsch","الرغبة"),W("die Möglichkeit","الإمكانية"),W("die Regel","القاعدة"),W("der Antrag","الطلب الرسمي"),W("der Ausweis","البطاقة / الهوية"),W("das Dokument","المستند"),W("die Frist","المدة المحددة"),W("die Bedingung","الشرط"),W("die Genehmigung","الموافقة الرسمية"),W("der Plan","الخطة"),W("die Aufgabe","المهمة"),W("der Termin","الميعاد"),W("die Pause","الاستراحة")],
+ words:[W("die Pflicht","الالتزام"),W("die Erlaubnis","الإذن"),W("das Verbot","المنع"),W("der Wunsch","الرغبة"),W("die Möglichkeit","الإمكانية"),W("die Regel","القاعدة"),W("der Antrag","الطلب الرسمي"),W("der Ausweis","بطاقة هوية"),W("das Dokument","المستند"),W("die Frist","المدة المحددة"),W("die Bedingung","الشرط"),W("die Genehmigung","الموافقة الرسمية"),W("der Plan","الخطة"),W("die Aufgabe","مهمة / تكليف"),W("der Termin","ميعاد"),W("die Pause","فسحة / استراحة")],
  phrases:[["Du darfst hier nicht rauchen.","ممنوع تدخّن هنا."],["Wir müssen das Formular bis Freitag abgeben.","لازم نسلّم الاستمارة قبل الجمعة."],["Ich möchte einen Termin machen.","عايز أعمل ميعاد."]],
+ qs:[],
  gaps:[
   {s:"Ich ___ heute länger arbeiten.",a:"muss",o:["muss","musst","müssen","müsst"]},
   {s:"Du ___ hier nicht rauchen.",a:"darfst",o:["darfst","darf","dürfen","dürft"]},
@@ -1036,6 +1040,7 @@ const UNITS = [
   {s:"Die Kinder ___ nicht so lange fernsehen.",a:"dürfen",o:["dürfen","darf","dürft","darfst"]},
   {s:"Wir ___ die Aufgabe bis Freitag machen.",a:"müssen",o:["müssen","muss","müsst","musst"]}
  ],
+ tiles:[],
  dlg:null
 },
 {
@@ -1044,8 +1049,9 @@ const UNITS = [
  <p>مثال: <span class="de">Ich bleibe zu Hause, weil ich krank bin.</span> لاحظ إن <span class="de">bin</span> راح في الآخر خالص.</p>
  <div class="note">لو الجملة الجوّا جملة بدأت الكلام، بتبقى الجملة الرئيسية بعدها بالفعل: <span class="de">Weil ich krank bin, bleibe ich zu Hause.</span></div>`,
  ex:{de:"Ich lerne Deutsch, weil ich in Deutschland arbeiten will.",ar:"بتعلّم ألماني لأني عايز أشتغل في ألمانيا."},
- words:[W("die Meinung","الرأي"),W("die Entscheidung","القرار"),W("die Hoffnung","الأمل"),W("die Sorge","القلق"),W("das Wetter","الطقس"),W("der Vorteil","الميزة"),W("der Nachteil","العيب"),W("die Lösung","الحل"),W("das Problem","المشكلة"),W("die Idee","الفكرة"),W("die Zeit","الوقت"),W("der Moment","اللحظة"),W("der Grund","السبب"),W("die Möglichkeit","الإمكانية"),W("die Frage","السؤال"),W("die Antwort","الرد")],
+ words:[W("die Meinung","الرأي"),W("die Entscheidung","القرار"),W("die Hoffnung","الأمل"),W("die Sorge","القلق"),W("das Wetter","جو / طقس"),W("der Vorteil","الميزة"),W("der Nachteil","العيب"),W("die Lösung","الحل"),W("das Problem","المشكلة"),W("die Idee","الفكرة"),W("die Zeit","وقت"),W("der Moment","اللحظة"),W("der Grund","سبب"),W("die Möglichkeit","الإمكانية"),W("die Frage","سؤال"),W("die Antwort","الرد")],
  phrases:[["Ich komme nicht, weil ich keine Zeit habe.","مش جاي لأن مفيش عندي وقت."],["Ich glaube, dass er Recht hat.","أعتقد إنه معاه حق."],["Wenn das Wetter gut ist, gehen wir raus.","لو الطقس حلو، هننزل."]],
+ qs:[],
  gaps:[
   {s:"Ich bleibe zu Hause, ___ ich krank bin.",a:"weil",o:["weil","dass","wenn","ob"]},
   {s:"Ich glaube, ___ er Recht hat.",a:"dass",o:["dass","weil","wenn","denn"]},
@@ -1058,6 +1064,7 @@ const UNITS = [
   {s:"___ ich Zeit habe, rufe ich dich an.",a:"Wenn",o:["Wenn","Dass","Weil","Ob"]},
   {s:"Ich hoffe, ___ du mitkommst.",a:"dass",o:["dass","weil","wenn","ob"]}
  ],
+ tiles:[],
  dlg:null
 },
 {
@@ -1066,8 +1073,9 @@ const UNITS = [
  <p>ولو التساوي، بنستخدم <span class="de">so … wie</span>: <span class="de">Er ist so groß wie ich.</span></p>
  <div class="note">أعلى درجة بتبقى <span class="de">am …-sten</span>: <span class="de">am schnellsten</span>. وشوية صفات شاذة لازم تحفظها: <span class="de">gut ← besser ← am besten</span>، <span class="de">viel ← mehr ← am meisten</span>، <span class="de">gern ← lieber ← am liebsten</span>.</div>`,
  ex:{de:"Der Zug ist schneller als der Bus.",ar:"القطار أسرع من الباص."},
- words:[W("schnell","سريع"),W("langsam","بطيء"),W("teuer","غالي"),W("billig","رخيص"),W("groß","كبير"),W("klein","صغير"),W("alt","قديم / كبير في السن"),W("jung","صغير في السن"),W("gut","كويس"),W("viel","كتير"),W("gern","بحب"),W("hoch","عالي"),W("weit","بعيد"),W("nah","قريب"),W("leicht","سهل / خفيف"),W("schwer","صعب / تقيل")],
+ words:[W("schnell","سريع"),W("langsam","بطيء / ببطء"),W("teuer","غالي"),W("billig","رخيص"),W("groß","كبير"),W("klein","صغير"),W("alt","قديم / كبير في السن"),W("jung","صغير في السن"),W("gut","كويس"),W("viel","كتير"),W("gern","بحب"),W("hoch","عالي"),W("weit","بعيد"),W("nah","قريب (مكان)"),W("leicht","سهل / خفيف"),W("schwer","صعب / تقيل")],
  phrases:[["Das Auto ist teurer als das Fahrrad.","العربية أغلى من العجلة."],["Ich fahre lieber mit dem Zug.","بحب أروح بالقطار أكتر."],["Er spricht so gut wie seine Schwester.","بيتكلم زي أخته بالظبط."]],
+ qs:[],
  gaps:[
   {s:"Der Zug ist ___ als der Bus.",a:"schneller",o:["schneller","schnell","am schnellsten","schnellste"]},
   {s:"Das Auto ist ___ als das Fahrrad.",a:"teurer",o:["teurer","teuer","am teuersten","teuerer"]},
@@ -1080,6 +1088,7 @@ const UNITS = [
   {s:"Der Sommer ist hier ___ als im Norden.",a:"wärmer",o:["wärmer","warm","am wärmsten","wärmste"]},
   {s:"Ich trinke ___ Kaffee als Tee.",a:"mehr",o:["mehr","viel","am meisten","meiste"]}
  ],
+ tiles:[],
  dlg:null
 },
 {
@@ -1088,8 +1097,9 @@ const UNITS = [
  <p>يعني <span class="de">Ich gehe in die Küche</span> (حركة ← <span class="de">die</span>)، لكن <span class="de">Ich bin in der Küche</span> (مكان ← <span class="de">der</span>).</p>
  <div class="note">الفعل هو اللي بيحدد: <span class="de">legen/stellen/hängen</span> حركة، و<span class="de">liegen/stehen/hängen</span> ثبات.</div>`,
  ex:{de:"Das Buch liegt auf dem Tisch.",ar:"الكتاب على الترابيزة."},
- words:[W("der Tisch","الترابيزة"),W("das Regal","الرف"),W("die Wand","الحيطة"),W("der Schrank","الدولاب"),W("der Kühlschrank","التلاجة"),W("das Sofa","الكنبة"),W("der Boden","الأرضية"),W("die Ecke","الركنية"),W("der Eingang","المدخل"),W("der Ausgang","المخرج"),W("das Fenster","الشباك"),W("die Treppe","السلم"),W("der Aufzug","الأسانسير"),W("die Straße","الشارع"),W("der Platz","الميدان / المكان"),W("der Garten","الجنينة")],
+ words:[W("der Tisch","طاولة"),W("das Regal","الرف"),W("die Wand","الحيطة"),W("der Schrank","دولاب"),W("der Kühlschrank","تلاجة"),W("das Sofa","كنبة"),W("der Boden","الأرضية"),W("die Ecke","ركن"),W("der Eingang","المدخل"),W("der Ausgang","المخرج"),W("das Fenster","شباك"),W("die Treppe","السلم"),W("der Aufzug","أسانسير"),W("die Straße","شارع"),W("der Platz","مكان / ميدان"),W("der Garten","جنينة")],
  phrases:[["Ich stelle die Flasche in den Kühlschrank.","بحطّ القزازة في التلاجة."],["Die Flasche steht im Kühlschrank.","القزازة واقفة في التلاجة."],["Wir treffen uns vor dem Kino.","هنتقابل قدام السينما."]],
+ qs:[],
  gaps:[
   {s:"Ich gehe in ___ Küche.",a:"die",o:["die","der","dem","den"]},
   {s:"Ich bin in ___ Küche.",a:"der",o:["der","die","dem","den"]},
@@ -1102,6 +1112,7 @@ const UNITS = [
   {s:"Sie geht in ___ Garten.",a:"den",o:["den","dem","der","die"]},
   {s:"Die Kinder spielen in ___ Garten.",a:"dem",o:["dem","den","der","die"]}
  ],
+ tiles:[],
  dlg:null
 },
 {
@@ -1112,6 +1123,7 @@ const UNITS = [
  ex:{de:"Gestern war ich zu Hause, weil ich keine Zeit hatte.",ar:"امبارح كنت في البيت لأن مكانش عندي وقت."},
  words:[W("gestern","امبارح"),W("vorgestern","أول امبارح"),W("damals","ساعتها"),W("früher","زمان"),W("zuerst","في الأول"),W("danach","بعدها"),W("schließlich","في الآخر"),W("plötzlich","فجأة"),W("endlich","أخيرًا"),W("sofort","على طول"),W("inzwischen","في الوقت ده"),W("seitdem","من ساعتها"),W("bisher","لحد دلوقتي"),W("zuletzt","آخر مرة"),W("zunächst","في البداية"),W("währenddessen","في نفس الوقت")],
  phrases:[["Gestern war ich krank.","امبارح كنت عيان."],["Früher hatten wir ein kleines Auto.","زمان كان عندنا عربية صغيرة."],["Es gab ein Problem mit der Rechnung.","كان فيه مشكلة في الفاتورة."]],
+ qs:[],
  gaps:[
   {s:"Gestern ___ ich zu Hause.",a:"war",o:["war","hatte","bin","habe"]},
   {s:"Wir ___ früher ein kleines Auto.",a:"hatten",o:["hatten","waren","haben","hat"]},
@@ -1124,6 +1136,7 @@ const UNITS = [
   {s:"Zuerst ___ ich Angst, dann nicht mehr.",a:"hatte",o:["hatte","war","habe","bin"]},
   {s:"Wir ___ sehr müde nach der Reise.",a:"waren",o:["waren","hatten","sind","haben"]}
  ],
+ tiles:[],
  dlg:null
 },
 {
@@ -1132,8 +1145,9 @@ const UNITS = [
  <p>بعضها بياخد <span class="de">Akkusativ</span> (زي <span class="de">sich waschen</span>) وبعضها <span class="de">Dativ</span> (زي <span class="de">sich die Zähne putzen</span>).</p>
  <div class="note">فيه أفعال بتبقى انعكاسية في الألماني ومش كده في العربي: <span class="de">sich beeilen</span> يعني «يستعجل»، و<span class="de">sich erinnern</span> يعني «يفتكر».</div>`,
  ex:{de:"Ich freue mich auf das Wochenende.",ar:"مبسوط للويك إند."},
- words:[W("sich freuen","يفرح"),W("sich interessieren","يهتم"),W("sich erinnern","يفتكر"),W("sich beeilen","يستعجل"),W("sich ärgern","يتضايق"),W("sich fühlen","يحس"),W("sich setzen","يقعد"),W("sich treffen","يتقابل"),W("sich vorstellen","يعرّف بنفسه"),W("sich bedanken","يشكر"),W("sich beschweren","يشتكي"),W("sich entscheiden","يقرر"),W("sich informieren","يستفسر"),W("sich konzentrieren","يركّز"),W("sich erholen","يرتاح"),W("sich verabreden","يتفق على ميعاد")],
+ words:[W("sich freuen","يفرح"),W("sich interessieren","يهتم"),W("sich erinnern","يفتكر"),W("sich beeilen","يستعجل"),W("sich ärgern","يتضايق"),W("sich fühlen","يحس"),W("sich setzen","يقعد (ياخد مكانه)"),W("sich treffen","يتقابل"),W("sich vorstellen","يعرّف بنفسه"),W("sich bedanken","يشكر"),W("sich beschweren","يشتكي"),W("sich entscheiden","يقرر"),W("sich informieren","يستفسر"),W("sich konzentrieren","يركّز"),W("sich erholen","يرتاح"),W("sich verabreden","يتفق على ميعاد")],
  phrases:[["Ich freue mich auf das Wochenende.","مبسوط للويك إند."],["Wir treffen uns um acht Uhr.","هنتقابل الساعة تمانية."],["Er interessiert sich für Musik.","هو مهتم بالمزيكا."]],
+ qs:[],
  gaps:[
   {s:"Ich freue ___ auf das Wochenende.",a:"mich",o:["mich","mir","dich","sich"]},
   {s:"Du musst ___ beeilen.",a:"dich",o:["dich","dir","mich","sich"]},
@@ -1146,6 +1160,7 @@ const UNITS = [
   {s:"Ich bedanke ___ für die Hilfe.",a:"mich",o:["mich","mir","sich","dich"]},
   {s:"Er ärgert ___ über die Verspätung.",a:"sich",o:["sich","ihm","mich","dich"]}
  ],
+ tiles:[],
  dlg:null
 },
 {
@@ -1154,8 +1169,9 @@ const UNITS = [
  <p>الأفعال اللي جذرها بيتغير (a ← ä) بترجع لأصلها في الأمر: <span class="de">du fährst</span> ← <span class="de">Fahr!</span>، لكن <span class="de">nehmen</span> بيفضل <span class="de">Nimm!</span>.</p>
  <div class="note">عشان تبقى مؤدب، زوّد <span class="de">bitte</span> أو استخدم صيغة <span class="de">Sie</span>: <span class="de">Bitte warten Sie einen Moment.</span></div>`,
  ex:{de:"Bitte warten Sie einen Moment.",ar:"استنى لحظة لو سمحت."},
- words:[W("warten","يستنى"),W("kommen","يجي"),W("gehen","يمشي"),W("nehmen","ياخد"),W("öffnen","يفتح"),W("schließen","يقفل"),W("anfangen","يبدأ"),W("aufhören","يبطّل"),W("helfen","يساعد"),W("zeigen","يوضّح / يورّي"),W("erklären","يشرح"),W("wiederholen","يكرّر"),W("langsam","بالراحة / بطيء"),W("vorsichtig","بحذر"),W("zusammen","مع بعض"),W("noch einmal","مرة تانية")],
+ words:[W("warten","يستنى"),W("kommen","يجي / يأتي"),W("gehen","يمشي / يروح"),W("nehmen","ياخد"),W("öffnen","يفتح"),W("schließen","يقفل"),W("anfangen","يبدأ"),W("aufhören","يبطّل"),W("helfen","يساعد"),W("zeigen","يورّي / يوضّح"),W("erklären","يشرح"),W("wiederholen","يعيد / يكرر"),W("langsam","بطيء / ببطء"),W("vorsichtig","بحذر"),W("zusammen","مع بعض"),W("noch einmal","مرة تانية")],
  phrases:[["Komm bitte her!","تعالى هنا لو سمحت!"],["Öffnen Sie bitte das Fenster.","افتح الشباك لو سمحت."],["Sprich bitte langsamer.","اتكلم بالراحة لو سمحت."]],
+ qs:[],
  gaps:[
   {s:"___ bitte her! (du)",a:"Komm",o:["Komm","Kommst","Kommt","Kommen"]},
   {s:"___ Sie bitte das Fenster.",a:"Öffnen",o:["Öffnen","Öffnest","Öffnet","Öffne"]},
@@ -1168,6 +1184,7 @@ const UNITS = [
   {s:"___ nicht so schnell! (du)",a:"Fahr",o:["Fahr","Fährst","Fahrt","Fahren"]},
   {s:"___ bitte zusammen! (ihr)",a:"Arbeitet",o:["Arbeitet","Arbeitest","Arbeiten","Arbeite"]}
  ],
+ tiles:[],
  dlg:null
 },
 {
@@ -1176,8 +1193,9 @@ const UNITS = [
  <p>تصريف <span class="de">werden</span>: <span class="de">ich werde، du wirst، er/sie wird، wir werden، ihr werdet، sie werden</span>.</p>
  <div class="note">في الكلام اليومي، الحاضر + ظرف زمن بيكفي: <span class="de">Ich fahre morgen nach Berlin.</span> صحيحة زي <span class="de">Ich werde morgen nach Berlin fahren.</span></div>`,
  ex:{de:"Ich werde nächste Woche nach Berlin fahren.",ar:"هروح برلين الأسبوع الجاي."},
- words:[W("morgen","بكرة"),W("übermorgen","بعد بكرة"),W("nächste Woche","الأسبوع الجاي"),W("nächsten Monat","الشهر الجاي"),W("nächstes Jahr","السنة الجاية"),W("bald","قريب"),W("später","بعدين"),W("dann","ساعتها"),W("vielleicht","يمكن"),W("sicher","أكيد"),W("wahrscheinlich","على الأرجح"),W("hoffentlich","أتمنى (بأمل)"),W("die Zukunft","المستقبل"),W("der Plan","الخطة"),W("das Ziel","الهدف"),W("die Absicht","النية")],
+ words:[W("morgen","بكرة"),W("übermorgen","بعد بكرة"),W("nächste Woche","الأسبوع الجاي"),W("nächsten Monat","الشهر الجاي"),W("nächstes Jahr","السنة الجاية"),W("bald","قريب (بعد شوية)"),W("später","بعدين"),W("dann","بعد كده"),W("vielleicht","يمكن / ممكن"),W("sicher","أكيد"),W("wahrscheinlich","على الأرجح"),W("hoffentlich","أتمنى (بأمل)"),W("die Zukunft","المستقبل"),W("der Plan","الخطة"),W("das Ziel","الهدف"),W("die Absicht","النية")],
  phrases:[["Ich werde nächste Woche nach Berlin fahren.","هروح برلين الأسبوع الجاي."],["Wir werden das Projekt bald beenden.","هنخلّص المشروع قريب."],["Wirst du morgen kommen?","هتيجي بكرة؟"]],
+ qs:[],
  gaps:[
   {s:"Ich ___ morgen arbeiten.",a:"werde",o:["werde","wirst","wird","werden"]},
   {s:"Du ___ das schaffen.",a:"wirst",o:["wirst","werde","wird","werdet"]},
@@ -1190,6 +1208,76 @@ const UNITS = [
   {s:"Ich ___ dich später anrufen.",a:"werde",o:["werde","wird","wirst","werden"]},
   {s:"___ du das Formular ausfüllen?",a:"Wirst",o:["Wirst","Werde","Wird","Werdet"]}
  ],
+ tiles:[],
+ dlg:null
+},
+{
+ id:"a2-15", lvl:"A2", t:"مفردات: حاجات في البيت", de:"Wortschatz: Dinge zu Hause",
+ intro:`<p>كلمات للحاجات اللي حواليك في البيت، كل واحدة بجملة تستخدمها في الكلام العادي.</p>
+<div class="note">أداة التعريف جزء من الكلمة: <span class="de">der Apparat</span>، <span class="de">die Gabel</span>، <span class="de">das Gerät</span>. احفظها معاها، والجمع مكتوب تحت الكلمة.</div>`,
+ ex:{de:"Der Apparat ist kaputt.",ar:"الجهاز باظ."},
+ words:[W("Apparat","الجهاز","der","Apparate"),W("Gerät","الأداة / الجهاز","das","Geräte"),W("Fotoapparat","كاميرا التصوير","der","Fotoapparate"),W("Ding","الحاجة","das","Dinge"),W("Handtuch","الفوطة","das","Handtücher"),W("Gabel","الشوكة","die","Gabeln"),W("Geschirr","المواعين","das","Geschirre"),W("Geldbörse","المحفظة","die","Geldbörsen"),W("Brille","النظارة","die","Brillen"),W("Bluse","البلوزة","die","Blusen"),W("Bohne","الفاصوليا","die","Bohnen"),W("Blatt","الورقة","das","Blätter"),W("Creme","الكريم","die","Cremes"),W("E-Book","الكتاب الإلكتروني","das","E-Books"),W("Datei","الملف","die","Dateien"),W("Gitarre","الجيتار","die","Gitarren")],
+ phrases:[["Der Apparat ist kaputt.","الجهاز باظ."],["Ich finde meine Brille nicht.","مش لاقي نظارتي."],["Das Handtuch liegt im Bad.","الفوطة في الحمام."],["Die Datei ist zu groß.","الملف كبير أوي."],["Nimm bitte eine Gabel.","خد شوكة من فضلك."]],
+ qs:[],
+ gaps:[
+  {s:"Das ___ liegt im Bad.",a:"Handtuch",o:["Handtuch","Gabel","Bluse","Datei"]},
+  {s:"Ich finde meine ___ nicht.",a:"Brille",o:["Brille","Creme","Bohne","Gitarre"]},
+  {s:"Nimm bitte eine ___.",a:"Gabel",o:["Gabel","Blatt","Ding","Gerät"]},
+  {s:"Die ___ ist zu groß für die Mail.",a:"Datei",o:["Datei","Bluse","Gabel","Creme"]},
+  {s:"Das ___ ist kaputt.",a:"Gerät",o:["Gerät","Ding","Blatt","E-Book"]},
+  {s:"Sie trägt heute eine weiße ___.",a:"Bluse",o:["Bluse","Bohne","Gabel","Datei"]},
+  {s:"Er spielt jeden Abend ___.",a:"Gitarre",o:["Gitarre","Creme","Bluse","Blatt"]},
+  {s:"Ich schreibe die Adresse auf ein ___.",a:"Blatt",o:["Blatt","Ding","Gerät","E-Book"]},
+  {s:"Ich lese das Buch lieber als ___.",a:"E-Book",o:["E-Book","Datei","Creme","Gabel"]},
+  {s:"Sie sucht ihre ___ in der Tasche.",a:"Geldbörse",o:["Geldbörse","Brille","Bluse","Bohne"]}
+  ],
+ tiles:[["Ich finde meine Brille nicht","مش لاقي نظارتي"],["Der Apparat ist kaputt","الجهاز باظ"],["Das Handtuch liegt im Bad","الفوطة في الحمام"],["Die Datei ist zu groß","الملف كبير أوي"]],
+ dlg:null
+},
+{
+ id:"a2-16", lvl:"A2", t:"مفردات: في المدينة والطريق", de:"Wortschatz: Stadt und Weg",
+ intro:`<p>كلمات تحتاجها وانت برّه: الأماكن، والاتجاهات، والحاجات اللي بتلاقيها في الطريق.</p>
+<div class="note"><span class="de">drinnen</span> جوّه، <span class="de">draußen</span> برّه، <span class="de">drüben</span> على الناحية التانية، و<span class="de">gegenüber</span> قصاد.</div>`,
+ ex:{de:"Die Bibliothek ist heute zu.",ar:"المكتبة مقفولة النهاردة."},
+ words:[W("Ausstellung","المعرض","die","Ausstellungen"),W("Baustelle","موقع البناء","die","Baustellen"),W("Berg","الجبل","der","Berge"),W("Bibliothek","المكتبة","die","Bibliotheken"),W("Brücke","الكوبري","die","Brücken"),W("Cafeteria","الكافيتيريا","die","Cafeterias"),W("Erdgeschoss","الدور الأرضي","das","Erdgeschosse"),W("Fahrplan","جدول المواعيد","der","Fahrpläne"),W("Flohmarkt","سوق المستعمل","der","Flohmärkte"),W("Fluss","النهر","der","Flüsse"),W("Garage","الجراج","die","Garagen"),W("Hauptstadt","العاصمة","die","Hauptstädte"),W("Zentrum","الوسط","das","Zentren"),W("drinnen","جوّه"),W("draußen","برّه"),W("gegenüber","قصاد")],
+ phrases:[["Die Bibliothek ist heute zu.","المكتبة مقفولة النهاردة."],["Wir treffen uns gegenüber vom Bahnhof.","هنتقابل قصاد المحطة."],["Er wartet draußen.","هو مستني برّه."],["Der Fahrplan hängt am Eingang.","جدول المواعيد معلّق عند المدخل."],["Der Fluss ist sehr breit.","النهر عريض جدًا."]],
+ qs:[],
+ gaps:[
+  {s:"Wir gehen über die ___.",a:"Brücke",o:["Brücke","Garage","Cafeteria","Baustelle"]},
+  {s:"Ich leihe das Buch in der ___ aus.",a:"Bibliothek",o:["Bibliothek","Ausstellung","Garage","Baustelle"]},
+  {s:"Im Winter fahren wir auf den ___.",a:"Berg",o:["Berg","Fluss","Fahrplan","Flohmarkt"]},
+  {s:"Die ___ ist heute gesperrt.",a:"Baustelle",o:["Baustelle","Bibliothek","Brücke","Garage"]},
+  {s:"Der ___ fließt durch die Stadt.",a:"Fluss",o:["Fluss","Berg","Fahrplan","Flohmarkt"]},
+  {s:"Kairo ist die ___ von Ägypten.",a:"Hauptstadt",o:["Hauptstadt","Ausstellung","Cafeteria","Garage"]},
+  {s:"Das Auto steht in der ___.",a:"Garage",o:["Garage","Cafeteria","Bibliothek","Brücke"]},
+  {s:"Unsere Wohnung ist im ___.",a:"Erdgeschoss",o:["Erdgeschoss","Zentrum","Fahrplan","Flohmarkt"]},
+  {s:"Am Sonntag gehen wir auf den ___.",a:"Flohmarkt",o:["Flohmarkt","Fluss","Berg","Garage"]},
+  {s:"Der ___ hängt am Bahnhof.",a:"Fahrplan",o:["Fahrplan","Flohmarkt","Erdgeschoss","Zentrum"]}
+  ],
+ tiles:[["Die Bibliothek ist heute zu","المكتبة مقفولة النهاردة"],["Wir treffen uns gegenüber vom Bahnhof","هنتقابل قصاد المحطة"],["Er wartet draußen","هو مستني برّه"],["Der Fluss ist sehr breit","النهر عريض جدًا"]],
+ dlg:null
+},
+{
+ id:"a2-17", lvl:"A2", t:"مفردات: صفات للوصف", de:"Wortschatz: Adjektive",
+ intro:`<p>صفات بتستخدمها كل يوم لوصف حاجة أو حد. الصفة قبل الاسم بتاخد نهاية (<span class="de">ein dunkles Zimmer</span>)، لكن لوحدها بتفضل زي ما هي.</p>
+<div class="note"><span class="de">dick</span> تخين، <span class="de">dünn</span> رفيع، <span class="de">eng</span> ضيّق، <span class="de">dunkel</span> ضلمة / غامق.</div>`,
+ ex:{de:"Das Zimmer ist klein und dunkel.",ar:"الأوضة صغيرة وضلمة."},
+ words:[W("aufregend","مثير"),W("beliebt","محبوب"),W("bequem","مريح"),W("berühmt","مشهور"),W("besonders","بشكل خاص"),W("bunt","ملوّن"),W("dick","تخين"),W("dünn","رفيع"),W("dunkel","ضلمة / غامق"),W("deutlich","واضح"),W("dumm","غبي"),W("eng","ضيّق"),W("egal","ما بيفرقش"),W("faul","كسول"),W("fett","دُهني"),W("gefährlich","خطير")],
+ phrases:[["Das Zimmer ist klein und dunkel.","الأوضة صغيرة وضلمة."],["Der Film war wirklich aufregend.","الفيلم كان مثير بجد."],["Das Essen ist mir egal.","الأكل ما بيفرقش معايا."],["Die Straße ist sehr eng.","الشارع ضيّق جدًا."],["Er ist ein berühmter Sänger.","هو مغني مشهور."]],
+ qs:[],
+ gaps:[
+  {s:"Das Sofa ist sehr ___.",a:"bequem",o:["bequem","eng","faul","dünn"]},
+  {s:"Die Gasse ist zu ___.",a:"eng",o:["eng","bunt","dick","egal"]},
+  {s:"Er ist ein ___ Schauspieler.",a:"berühmt",o:["berühmt","faul","dick","bequem"]},
+  {s:"Haie sind für Menschen ___.",a:"gefährlich",o:["gefährlich","bequem","bunt","egal"]},
+  {s:"Der Markt ist sehr ___.",a:"bunt",o:["bunt","eng","dünn","deutlich"]},
+  {s:"Er arbeitet nicht gern, er ist ___.",a:"faul",o:["faul","fett","dick","dunkel"]},
+  {s:"Sprechen Sie bitte ___.",a:"deutlich",o:["deutlich","dunkel","dick","bunt"]},
+  {s:"Das Eis auf dem See ist noch ___.",a:"dünn",o:["dünn","dick","eng","fett"]},
+  {s:"Das ist mir völlig ___.",a:"egal",o:["egal","deutlich","bunt","bequem"]},
+  {s:"Der Film war wirklich ___.",a:"aufregend",o:["aufregend","bequem","faul","eng"]}
+  ],
+ tiles:[["Das Zimmer ist klein und dunkel","الأوضة صغيرة وضلمة"],["Der Film war wirklich aufregend","الفيلم كان مثير بجد"],["Das Essen ist mir egal","الأكل ما بيفرقش معايا"],["Die Straße ist sehr eng","الشارع ضيّق جدًا"]],
  dlg:null
 },
 ];
