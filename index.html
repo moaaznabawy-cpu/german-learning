@@ -1649,6 +1649,52 @@ const UNITS = [
  tiles:[["Ich habe den Schlüssel vergessen","نسيت المفتاح"],["Ich habe meinen Pass verloren","ضيّعت جواز السفر"],["Wir haben den Zug verpasst","فوّتنا القطر"],["Der Arzt untersucht den Patienten","الدكتور بيفحص المريض"]],
  dlg:null
 },
+{
+ id:"a2-35", lvl:"A2", t:"مفردات: مشاعر ومواقف", de:"Wortschatz: Gefühle und Situationen",
+ intro:`<p>كلمات بتوصف موقف أو شعور، وكلمات بتربط الكلام زي «حتى» و«وإلا».</p>
+<div class="note"><span class="de">sogar</span> = حتى، <span class="de">sonst</span> = وإلا / غير كده، <span class="de">Spaß</span> = متعة.</div>`,
+ ex:{de:"Schade, dass du nicht kommen kannst.",ar:"يا خسارة إنك مش تقدر تيجي."},
+ words:[W("schade","يا خسارة"),W("schädlich","ضار"),W("schimpfen","يخاصم / يزعّق"),W("Schmerz","الألم","der","Schmerzen"),W("schwanger","حامل"),W("Schwein","الخنزير","das","Schweine"),W("sterben","يموت"),W("streiten","يتخانق"),W("Stress","الضغط","der"),W("stören","يزعّج"),W("sogar","حتى"),W("sonst","وإلا / غير كده"),W("Spaß","المتعة","der"),W("sparen","يوفّر"),W("speichern","يحفظ (في الجهاز)"),W("Sendung","البرنامج / الحلقة","die","Sendungen")],
+ qs:[],
+ phrases:[["Schade, dass du nicht kommen kannst.","يا خسارة إنك مش تقدر تيجي."],["Zucker ist schädlich für die Zähne.","السكر ضار بالأسنان."],["Der Chef schimpft mit ihm.","المدير بيزعّق عليه."],["Ich habe Schmerzen im Rücken.","عندي ألم في ضهري."],["Meine Schwester ist schwanger.","أختي حامل."],["Das Schwein ist auf dem Bauernhof.","الخنزير في المزرعة."],["Die Pflanze stirbt ohne Wasser.","النبتة بتموت من غير ماية."],["Die Kinder streiten oft.","العيال بيتخانقوا كتير."],["Ich habe viel Stress bei der Arbeit.","عندي ضغط كتير في الشغل."],["Störe ich dich?","أنا بزعّجك؟"],["Er ist sogar am Sonntag da.","هو حتى يوم الحد موجود."],["Beeil dich, sonst kommen wir zu spät.","استعجل، وإلا هنتأخر."],["Das macht Spaß.","ده ممتع."],["Ich spare für ein Auto.","بوّفر لعربية."],["Speichere die Datei bitte.","احفظ الملف من فضلك."],["Die Sendung beginnt um acht.","البرنامج بيبدأ الساعة تمانية."]],
+ gaps:[
+  {s:"___, dass du nicht kommen kannst.",a:"Schade",o:["Schade","Schmerz","Spaß","Stress"]},
+  {s:"Zucker ist ___ für die Zähne.",a:"schädlich",o:["schädlich","schwanger","sogar","sonst"]},
+  {s:"Der Chef ___ mit ihm.",a:"schimpft",o:["schimpft","schimpfe","schimpfen","geschimpft"]},
+  {s:"Ich habe ___ im Rücken.",a:"Schmerzen",o:["Schmerzen","Stress","Spaß","Sendungen"]},
+  {s:"Meine Schwester ist ___.",a:"schwanger",o:["schwanger","schädlich","sogar","sonst"]},
+  {s:"Die Kinder ___ oft.",a:"streiten",o:["streiten","streite","streitet","gestritten"]},
+  {s:"Ich habe viel ___ bei der Arbeit.",a:"Stress",o:["Stress","Spaß","Schmerz","Sendung"]},
+  {s:"___ ich dich?",a:"Störe",o:["Störe","Stören","Stört","Gestört"]},
+  {s:"Er ist ___ am Sonntag da.",a:"sogar",o:["sogar","sonst","schade","schädlich"]},
+  {s:"Beeil dich, ___ kommen wir zu spät.",a:"sonst",o:["sonst","sogar","schade","schwanger"]}
+ ],
+ tiles:[["Das macht Spaß","ده ممتع"],["Ich habe viel Stress bei der Arbeit","عندي ضغط كتير في الشغل"],["Störe ich dich","أنا بزعّجك"],["Ich spare für ein Auto","بوّفر لعربية"]],
+ dlg:null
+},
+{
+ id:"a2-36", lvl:"A2", t:"مفردات: أماكن ونشاط", de:"Wortschatz: Orte und Aktivitäten",
+ intro:`<p>أماكن ونشاطات بتعملها في وقت فراغك.</p>
+<div class="note"><span class="de">der Stadtplan</span> = خريطة المدينة، <span class="de">die Tafel</span> = السبورة، <span class="de">der Stockwerk</span> = الدور في المبنى (الأشهر <span class="de">die Etage</span>).</div>`,
+ ex:{de:"Das Schiff fährt nach Alexandria.",ar:"المركب رايح إسكندرية."},
+ words:[W("Schiff","المركب","das","Schiffe"),W("Schirm","الشمسية","der","Schirme"),W("Schloss","القصر / القفل","das","Schlösser"),W("schneiden","يقطع"),W("Service","الخدمة","der"),W("singen","يغني"),W("Situation","الموقف","die","Situationen"),W("Ski","السكي","der","Ski"),W("spazieren","يتمشى"),W("Sportplatz","ملعب الرياضة","der","Sportplätze"),W("Stadtplan","خريطة المدينة","der","Stadtpläne"),W("Star","النجم","der","Stars"),W("stattfinden","يحصل / يُقام"),W("Stockwerk","الدور","das","Stockwerke"),W("surfen","يتصفح / يمارس السيرف"),W("Tafel","السبورة","die","Tafeln")],
+ qs:[],
+ phrases:[["Das Schiff fährt nach Alexandria.","المركب رايح إسكندرية."],["Nimm einen Schirm mit, es regnet.","خد شمسية، الدنيا بتمطر."],["Das Schloss ist sehr alt.","القصر قديم جدًا."],["Schneide das Brot bitte.","اقطع العيش من فضلك."],["Der Service im Hotel ist gut.","الخدمة في الفندق كويسة."],["Sie singt sehr schön.","هي بتغني جميل جدًا."],["Die Situation ist schwierig.","الموقف صعب."],["Im Winter fahren wir Ski.","في الشتا بنتزلج على السكي."],["Wir spazieren am Fluss.","بنتمشى على النهر."],["Der Sportplatz ist neu.","الملعب جديد."],["Ich brauche einen Stadtplan.","محتاج خريطة المدينة."],["Er ist ein Star.","هو نجم."],["Das Konzert findet morgen statt.","الحفلة بتقام بكرة."],["Wir wohnen im dritten Stockwerk.","احنا ساكنين في الدور التالت."],["Ich surfe im Internet.","بتصفح على النت."],["Der Lehrer schreibt an die Tafel.","المدرس بيكتب على السبورة."]],
+ gaps:[
+  {s:"Das ___ fährt nach Alexandria.",a:"Schiff",o:["Schiff","Schirm","Schloss","Ski"]},
+  {s:"Nimm einen ___ mit, es regnet.",a:"Schirm",o:["Schirm","Schiff","Star","Service"]},
+  {s:"Das ___ ist sehr alt.",a:"Schloss",o:["Schloss","Ski","Tafel","Stockwerk"]},
+  {s:"___ das Brot bitte.",a:"Schneide",o:["Schneide","Singe","Surfe","Spare"]},
+  {s:"Der ___ im Hotel ist gut.",a:"Service",o:["Service","Star","Stadtplan","Sportplatz"]},
+  {s:"Sie ___ sehr schön.",a:"singt",o:["singt","singe","singen","gesungen"]},
+  {s:"Die ___ ist schwierig.",a:"Situation",o:["Situation","Sendung","Tafel","Service"]},
+  {s:"Im Winter fahren wir ___.",a:"Ski",o:["Ski","Schiff","Schirm","Star"]},
+  {s:"Der ___ ist neu.",a:"Sportplatz",o:["Sportplatz","Stadtplan","Star","Service"]},
+  {s:"Das Konzert ___ morgen statt.",a:"findet",o:["findet","finde","finden","gefunden"]}
+ ],
+ tiles:[["Das Schiff fährt nach Alexandria","المركب رايح إسكندرية"],["Sie singt sehr schön","هي بتغني جميل جدًا"],["Die Situation ist schwierig","الموقف صعب"],["Ich brauche einen Stadtplan","محتاج خريطة المدينة"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
