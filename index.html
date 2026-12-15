@@ -1511,6 +1511,52 @@ const UNITS = [
  tiles:[["Er ist sehr intelligent","هو ذكي جدًا"],["Das Buch ist interessant","الكتاب مثير للاهتمام"],["Ich jogge jeden Morgen","بجري كل صباح"],["Das ist genau richtig","ده بالظبط صح"]],
  dlg:null
 },
+{
+ id:"a2-28", lvl:"A2", t:"مفردات: صفات وحالات", de:"Wortschatz: Eigenschaften",
+ intro:`<p>صفات بتوصف حاجة أو حد، وكلمات بتقول رأيك.</p>
+<div class="note"><span class="de">furchtbar</span> = بشع، <span class="de">hässlich</span> = وحش الشكل، <span class="de">langweilig</span> = ممل.</div>`,
+ ex:{de:"Das Wetter ist furchtbar.",ar:"الجو فظيع."},
+ words:[W("furchtbar","بشع / فظيع"),W("hässlich","وحش الشكل"),W("hart","جامد / صعب"),W("klug","ذكي (فطن)"),W("komisch","غريب / عجيب"),W("kühl","بارد / ساقع"),W("langweilig","ممل"),W("modern","حديث"),W("natürlich","طبيعي / طبعًا"),W("gültig","ساري (صالح)"),W("fertig","خلص / جاهز"),W("fit","لائق / جاهز"),W("blöd","باين عليه الغباء"),W("blond","أشقر"),W("einig","متّفقين"),W("Gegenteil","العكس","das","Gegenteile")],
+ qs:[],
+ phrases:[["Das Wetter ist furchtbar.","الجو فظيع."],["Das Haus ist hässlich.","البيت وحش الشكل."],["Das Brot ist hart.","العيش جامد."],["Sie ist ein kluges Mädchen.","هي بنت ذكية."],["Das ist komisch.","ده غريب."],["Heute ist es kühl.","النهاردة الجو ساقع."],["Der Film ist langweilig.","الفيلم ممل."],["Das Haus ist sehr modern.","البيت حديث جدًا."],["Natürlich komme ich mit.","طبعًا هاجي معاك."],["Der Ausweis ist nicht mehr gültig.","البطاقة مش سارية تاني."],["Ich bin gleich fertig.","هخلص حالًا."],["Er ist sehr fit.","هو في لياقة عالية."],["Das war eine blöde Idee.","كانت فكرة بايخة."],["Sie hat blonde Haare.","شعرها أشقر."],["Wir sind uns einig.","احنا متفقين."],["Das ist das Gegenteil.","ده العكس."]],
+ gaps:[
+  {s:"Das Wetter ist ___.",a:"furchtbar",o:["furchtbar","klug","modern","blond"]},
+  {s:"Das Haus ist ___.",a:"hässlich",o:["hässlich","klug","fit","gültig"]},
+  {s:"Das Brot ist ___.",a:"hart",o:["hart","kühl","modern","fertig"]},
+  {s:"Sie ist ein ___ Mädchen.",a:"kluges",o:["kluges","hartes","kühles","modernes"]},
+  {s:"Der Film ist ___.",a:"langweilig",o:["langweilig","modern","klug","hart"]},
+  {s:"Heute ist es ___.",a:"kühl",o:["kühl","fertig","gültig","einig"]},
+  {s:"Der Ausweis ist nicht mehr ___.",a:"gültig",o:["gültig","kühl","hart","blond"]},
+  {s:"Ich bin gleich ___.",a:"fertig",o:["fertig","gültig","klug","hart"]},
+  {s:"Sie hat ___ Haare.",a:"blonde",o:["blonde","hässliche","harte","kühle"]},
+  {s:"Das ist das ___.",a:"Gegenteil",o:["Gegenteil","Gegend","Gesicht","Geschirr"]}
+ ],
+ tiles:[["Das Wetter ist furchtbar","الجو فظيع"],["Der Film ist langweilig","الفيلم ممل"],["Er ist sehr fit","هو في لياقة عالية"],["Wir sind uns einig","احنا متفقين"]],
+ dlg:null
+},
+{
+ id:"a2-29", lvl:"A2", t:"مفردات: الكمبيوتر والنت", de:"Wortschatz: Computer und Internet",
+ intro:`<p>كلمات الكمبيوتر والنت: الملفات، الرسائل، والتحميل.</p>
+<div class="note"><span class="de">die Mailbox</span> = صندوق الرسائل، <span class="de">chatten</span> = يتشات، <span class="de">kontrollieren</span> = يراجع/يتأكد.</div>`,
+ ex:{de:"Mein Laptop ist neu.",ar:"اللابتوب بتاعي جديد."},
+ words:[W("Laptop","اللابتوب","der","Laptops"),W("Mailbox","صندوق الرسائل","die","Mailboxen"),W("Nachricht","الرسالة","die","Nachrichten"),W("Kontakt","التواصل / الاتصال","der","Kontakte"),W("Kredit","القرض / الرصيد","der","Kredite"),W("Kosmetik","مستحضرات التجميل","die"),W("Mode","الموضة","die"),W("Mobil","الموبايل","das","Mobils"),W("Motor","الموتور","der","Motoren"),W("Motorroller","السكوتر","der","Motorroller"),W("Krimi","رواية الجريمة","der","Krimis"),W("Kultur","الثقافة","die","Kulturen"),W("Kunst","الفن","die","Künste"),W("Menge","الكمية","die","Mengen"),W("Mineral","المعدن","das","Mineralien"),W("Kreuzung","التقاطع","die","Kreuzungen")],
+ qs:[],
+ phrases:[["Mein Laptop ist neu.","اللابتوب بتاعي جديد."],["Ich habe eine Nachricht bekommen.","وصلتني رسالة."],["Meine Mailbox ist voll.","صندوق رسايلي مليان."],["Ich habe keinen Kontakt zu ihm.","مفيش بيني وبينه تواصل."],["Ich brauche einen Kredit.","محتاج قرض."],["Sie kauft Kosmetik.","هي بتشتري مستحضرات تجميل."],["Mode interessiert mich nicht.","الموضة ما بتهمنيش."],["Ich rufe mit dem Mobil an.","بتصل من الموبايل."],["Der Motor ist kaputt.","الموتور باظ."],["Er fährt einen Motorroller.","هو بيسوق سكوتر."],["Ich lese gern Krimis.","بحب أقرا روايات جريمة."],["Die Kultur ist sehr alt.","الثقافة دي قديمة جدًا."],["Kunst ist meine Leidenschaft.","الفن شغفي."],["Die Menge ist zu klein.","الكمية صغيرة أوي."],["Mineralwasser ist gesund.","الماية المعدنية صحية."],["An der Kreuzung links abbiegen.","خد شمال عند التقاطع."]],
+ gaps:[
+  {s:"Mein ___ ist neu.",a:"Laptop",o:["Laptop","Motor","Krimi","Kredit"]},
+  {s:"Ich habe eine ___ bekommen.",a:"Nachricht",o:["Nachricht","Mode","Kunst","Menge"]},
+  {s:"Meine ___ ist voll.",a:"Mailbox",o:["Mailbox","Kreuzung","Kultur","Menge"]},
+  {s:"Ich habe keinen ___ zu ihm.",a:"Kontakt",o:["Kontakt","Kredit","Motor","Krimi"]},
+  {s:"Ich brauche einen ___.",a:"Kredit",o:["Kredit","Kontakt","Motor","Laptop"]},
+  {s:"Sie kauft ___.",a:"Kosmetik",o:["Kosmetik","Kultur","Kunst","Mode"]},
+  {s:"___ interessiert mich nicht.",a:"Mode",o:["Mode","Menge","Kreuzung","Kosmetik"]},
+  {s:"Der ___ ist kaputt.",a:"Motor",o:["Motor","Krimi","Kredit","Kontakt"]},
+  {s:"Die ___ ist sehr alt.",a:"Kultur",o:["Kultur","Mailbox","Menge","Kreuzung"]},
+  {s:"An der ___ links abbiegen.",a:"Kreuzung",o:["Kreuzung","Kunst","Mode","Kosmetik"]}
+ ],
+ tiles:[["Mein Laptop ist neu","اللابتوب بتاعي جديد"],["Meine Mailbox ist voll","صندوق رسايلي مليان"],["Der Motor ist kaputt","الموتور باظ"],["Ich lese gern Krimis","بحب أقرا روايات جريمة"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
