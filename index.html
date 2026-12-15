@@ -1833,6 +1833,27 @@ const UNITS = [
  tiles:[["Das Licht ist an","النور شغّال"],["Ich bin fertig","أنا خلصت"],["Du hast recht","معاك حق"],["Wie viel kostet das","ده بكام"]],
  dlg:null
 },
+{
+ id:"a2-43", lvl:"A2", t:"مفردات: كلمات أخيرة من القائمة", de:"Wortschatz: letzte Wörter",
+ intro:`<p>آخر كلمات من قائمة A2: كلمات صغيرة بتتكرر في الكلام اليومي.</p>
+<div class="note"><span class="de">vorne</span> = قُدّام، <span class="de">anziehen</span> = يلبس، <span class="de">ausziehen</span> = يقلع.</div>`,
+ ex:{de:"Wir kaufen die Äpfel einzeln.",ar:"بنشتري التفاح واحدة واحدة."},
+ words:[W("einzeln","واحد واحد / منفرد"),W("manch","بعض (من)"),W("Rundgang","الجولة","der","Rundgänge"),W("Veranstaltung","الفعالية","die","Veranstaltungen"),W("vorne","قُدّام"),W("anziehen","يلبس"),W("ausziehen","يقلع"),W("Lieblings-","المفضّل (بادئة)")],
+ qs:[],
+ phrases:[["Wir kaufen die Äpfel einzeln.","بنشتري التفاح واحدة واحدة."],["Manch einer kommt zu spät.","بعض الناس بييجوا متأخر."],["Der Rundgang dauert eine Stunde.","الجولة بتاخد ساعة."],["Die Veranstaltung beginnt um sieben.","الفعالية بتبدأ الساعة سبعة."],["Wir sitzen vorne.","احنا قاعدين قُدّام."],["Ich ziehe die Jacke an.","بلبس الجاكيت."],["Ich ziehe die Schuhe aus.","بقلع الجزم."],["Mein Lieblingsfach ist Englisch.","مادتي المفضلة الإنجليزي."]],
+ gaps:[
+  {s:"Wir kaufen die Äpfel ___.",a:"einzeln",o:["einzeln","vorne","manch","bunt"]},
+  {s:"Der ___ dauert eine Stunde.",a:"Rundgang",o:["Rundgang","Veranstaltung","Lieblingsfach","Rücken"]},
+  {s:"Die ___ beginnt um sieben.",a:"Veranstaltung",o:["Veranstaltung","Rundgang","Prüfung","Sendung"]},
+  {s:"Wir sitzen ___.",a:"vorne",o:["vorne","einzeln","manch","zu"]},
+  {s:"Ich ziehe die Jacke ___.",a:"an",o:["an","aus","auf","zu"]},
+  {s:"Ich ziehe die Schuhe ___.",a:"aus",o:["aus","an","auf","zu"]},
+  {s:"___ einer kommt zu spät.",a:"Manch",o:["Manch","Vorne","Einzeln","Bunt"]},
+  {s:"Mein ___ ist Englisch.",a:"Lieblingsfach",o:["Lieblingsfach","Rundgang","Rücken","Rundfunk"]}
+ ],
+ tiles:[["Wir sitzen vorne","احنا قاعدين قُدّام"],["Ich ziehe die Jacke an","بلبس الجاكيت"],["Ich ziehe die Schuhe aus","بقلع الجزم"],["Die Veranstaltung beginnt um sieben","الفعالية بتبدأ الساعة سبعة"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
