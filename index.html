@@ -1465,6 +1465,52 @@ const UNITS = [
  tiles:[["Endlich Feierabend","أخيرًا خلصت الشغل"],["Das Fest war sehr schön","الحفل كان جميل جدًا"],["Ich habe Durst","أنا عطشان"],["Hier ist Rauchen nicht erlaubt","التدخين هنا مش مسموح"]],
  dlg:null
 },
+{
+ id:"a2-26", lvl:"A2", t:"مفردات: ملابس وحاجات شخصية", de:"Wortschatz: Kleidung",
+ intro:`<p>كلمات الملابس والحاجات اللي بتاخدها معاك.</p>
+<div class="note"><span class="de">die Hose</span> بنطلون، <span class="de">die Jeans</span> جينز، <span class="de">die Mütze</span> طاقية، <span class="de">der Stiefel</span> جزمة طويلة (الجمع <span class="de">die Stiefel</span>).</div>`,
+ ex:{de:"Meine Hose ist zu lang.",ar:"البنطلون بتاعي طويل أوي."},
+ words:[W("Hose","البنطلون","die","Hosen"),W("Jeans","الجينز","die","Jeans"),W("Mütze","الطاقية","die","Mützen"),W("Stiefel","الجزمة الطويلة","der","Stiefel"),W("T-Shirt","التي شيرت","das","T-Shirts"),W("Wäsche","الغسيل","die"),W("Seife","الصابونة","die","Seifen"),W("Heft","الكشكول","das","Hefte"),W("Kalender","التقويم","der","Kalender"),W("Kamera","الكاميرا","die","Kameras"),W("Instrument","الآلة الموسيقية","das","Instrumente"),W("Klavier","البيانو","das","Klaviere"),W("Gesicht","الوش","das","Gesichter"),W("Husten","الكحة","der"),W("Grippe","الأنفلونزا","die"),W("Fieber","سخونية","das")],
+ qs:[],
+ phrases:[["Meine Hose ist zu lang.","البنطلون بتاعي طويل أوي."],["Die Jeans passt gut.","الجينز مقاسه حلو."],["Im Winter trage ich eine Mütze.","في الشتا بلبس طاقية."],["Die Stiefel sind neu.","الجزمة الطويلة جديدة."],["Das T-Shirt ist blau.","التي شيرت أزرق."],["Die Wäsche ist noch nass.","الغسيل لسه مبلول."],["Wasch dir die Hände mit Seife.","اغسل إيديك بالصابونة."],["Schreib das ins Heft.","اكتب ده في الكشكول."],["Der Kalender hängt in der Küche.","التقويم معلّق في المطبخ."],["Die Kamera ist teuer.","الكاميرا غالية."],["Er spielt drei Instrumente.","هو بيعزف على تلات آلات."],["Sie lernt Klavier.","هي بتتعلم بيانو."],["Er hat ein freundliches Gesicht.","وشه بشوش."],["Ich habe Husten und Fieber.","عندي كحة وسخونية."],["Er hat eine Grippe.","هو عنده أنفلونزا."],["Das Fieber ist weg.","السخونية خفت."]],
+ gaps:[
+  {s:"Meine ___ ist zu lang.",a:"Hose",o:["Hose","Mütze","Seife","Wäsche"]},
+  {s:"Die ___ passt gut.",a:"Jeans",o:["Jeans","Kamera","Grippe","Heft"]},
+  {s:"Im Winter trage ich eine ___.",a:"Mütze",o:["Mütze","Seife","Hose","Wäsche"]},
+  {s:"Die ___ sind neu.",a:"Stiefel",o:["Stiefel","Jeans","Hefte","Kalender"]},
+  {s:"Wasch dir die Hände mit ___.",a:"Seife",o:["Seife","Wäsche","Hose","Mütze"]},
+  {s:"Schreib das ins ___.",a:"Heft",o:["Heft","Klavier","Gesicht","Fieber"]},
+  {s:"Der ___ hängt in der Küche.",a:"Kalender",o:["Kalender","Husten","Stiefel","Instrument"]},
+  {s:"Die ___ ist teuer.",a:"Kamera",o:["Kamera","Grippe","Wäsche","Seife"]},
+  {s:"Ich schreibe eine ___.",a:"Notiz",o:["Notiz","Kirche","Homepage","Jeans"]},
+  {s:"Ich habe ___ und Fieber.",a:"Husten",o:["Husten","Grippe","Seife","Wäsche"]}
+ ],
+ tiles:[["Meine Hose ist zu lang","البنطلون بتاعي طويل أوي"],["Die Jeans passt gut","الجينز مقاسه حلو"],["Die Kamera ist teuer","الكاميرا غالية"],["Sie lernt Klavier","هي بتتعلم بيانو"]],
+ dlg:null
+},
+{
+ id:"a2-27", lvl:"A2", t:"مفردات: المدرسة والمعرفة", de:"Wortschatz: Lernen",
+ intro:`<p>كلمات التعلم والمعرفة: الحاجات اللي بتتعلمها وبتستخدمها في الدرس.</p>
+<div class="note"><span class="de">das Interesse an</span> = الاهتمام بحاجة، <span class="de">intelligent</span> = ذكي، <span class="de">fleißig</span> = مجتهد.</div>`,
+ ex:{de:"Er ist sehr intelligent.",ar:"هو ذكي جدًا."},
+ words:[W("Intelligenz","الذكاء","die"),W("intelligent","ذكي"),W("Interesse","الاهتمام","das","Interessen"),W("interessant","مثير للاهتمام"),W("Interview","المقابلة","das","Interviews"),W("Notiz","ملاحظة","die","Notizen"),W("Kirche","الكنيسة","die","Kirchen"),W("Kaufhaus","المتجر الكبير","das","Kaufhäuser"),W("Jugendherberge","بيت الشباب","die","Jugendherbergen"),W("Homepage","الصفحة الرئيسية","die","Homepages"),W("herunterladen","ينزّل (من النت)"),W("herstellen","يصنع"),W("husten","يكح"),W("joggen","يجري"),W("jemand","حد / شخص"),W("genau","بالظبط")],
+ qs:[],
+ phrases:[["Er ist sehr intelligent.","هو ذكي جدًا."],["Ich habe Interesse an Geschichte.","عندي اهتمام بالتاريخ."],["Das Buch ist interessant.","الكتاب مثير للاهتمام."],["Das Interview war kurz.","المقابلة كانت قصيرة."],["Die Kirche ist alt.","الكنيسة قديمة."],["Wir gehen ins Kaufhaus.","احنا رايحين المتجر الكبير."],["Wir schlafen in einer Jugendherberge.","هنبات في بيت الشباب."],["Die Homepage ist neu.","الصفحة الرئيسية جديدة."],["Ich lade das Foto herunter.","بنزّل الصورة."],["Die Firma stellt Schuhe her.","الشركة بتصنع جزم."],["Das Kind hustet die ganze Nacht.","الطفل بيكح طول الليل."],["Ich jogge jeden Morgen.","بجري كل صباح."],["Jemand hat angerufen.","حد اتصل."],["Das ist genau richtig.","ده بالظبط صح."],["Ich schreibe eine Notiz.","بكتب ملاحظة."],["Der Unterricht beginnt um acht.","الدرس بيبدأ الساعة تمانية."]],
+ gaps:[
+  {s:"Er ist sehr ___.",a:"intelligent",o:["intelligent","interessant","genau","jemand"]},
+  {s:"Ich habe ___ an Geschichte.",a:"Interesse",o:["Interesse","Interview","Kirche","Homepage"]},
+  {s:"Das Buch ist ___.",a:"interessant",o:["interessant","intelligent","genau","hergestellt"]},
+  {s:"Das ___ war kurz.",a:"Interview",o:["Interview","Interesse","Kaufhaus","Klavier"]},
+  {s:"Die ___ ist alt.",a:"Kirche",o:["Kirche","Homepage","Jeans","Seife"]},
+  {s:"Wir gehen ins ___.",a:"Kaufhaus",o:["Kaufhaus","Kirche","Interview","Interesse"]},
+  {s:"Ich ___ das Foto herunter.",a:"lade",o:["lade","lädst","laden","geladen"]},
+  {s:"Die Firma ___ Schuhe her.",a:"stellt",o:["stellt","stelle","stellen","hergestellt"]},
+  {s:"___ hat angerufen.",a:"Jemand",o:["Jemand","Genau","Interessant","Intelligent"]},
+  {s:"Das ist ___ richtig.",a:"genau",o:["genau","jemand","interessant","intelligent"]}
+ ],
+ tiles:[["Er ist sehr intelligent","هو ذكي جدًا"],["Das Buch ist interessant","الكتاب مثير للاهتمام"],["Ich jogge jeden Morgen","بجري كل صباح"],["Das ist genau richtig","ده بالظبط صح"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
