@@ -1695,6 +1695,52 @@ const UNITS = [
  tiles:[["Das Schiff fährt nach Alexandria","المركب رايح إسكندرية"],["Sie singt sehr schön","هي بتغني جميل جدًا"],["Die Situation ist schwierig","الموقف صعب"],["Ich brauche einen Stadtplan","محتاج خريطة المدينة"]],
  dlg:null
 },
+{
+ id:"a2-37", lvl:"A2", t:"مفردات: ناس وكلام", de:"Wortschatz: Menschen und Reden",
+ intro:`<p>كلمات عن الناس والكلام: اللي بتقوله، واللي بيتقال عليك.</p>
+<div class="note"><span class="de">die Lüge</span> الكدبة، <span class="de">lügen</span> يكذب، <span class="de">leidtun</span> = يزعل/يتأسف (Es tut mir leid).</div>`,
+ ex:{de:"Die Leute warten vor dem Kino.",ar:"الناس مستنية قدام السينما."},
+ words:[W("Leute","الناس","die"),W("Lüge","الكدبة","die","Lügen"),W("lügen","يكذب"),W("leidtun","يزعل / يتأسف"),W("meistens","في الأغلب"),W("mindestens","على الأقل"),W("merken","يلاحظ"),W("manchmal","أحيانًا"),W("niemand","محدش"),W("nirgends","في أي مكان (مع النفي)"),W("nützlich","مفيد"),W("notwendig","ضروري"),W("Ohr","الودن","das","Ohren"),W("Paar","الزوج / الاتنين","das","Paare"),W("Qualität","الجودة","die","Qualitäten"),W("Tipp","النصيحة","der","Tipps")],
+ qs:[],
+ phrases:[["Die Leute warten vor dem Kino.","الناس مستنية قدام السينما."],["Das ist eine Lüge.","دي كدبة."],["Er lügt immer.","هو بيكذب دايمًا."],["Es tut mir leid.","أنا آسف."],["Meistens komme ich zu Fuß.","في الأغلب باجي ماشي."],["Mindestens zehn Leute kommen.","على الأقل عشرة أشخاص هييجوا."],["Ich habe es nicht gemerkt.","أنا ملحقتش ألاحظ."],["Manchmal koche ich selbst.","أحيانًا بطبخ بنفسي."],["Niemand ist zu Hause.","محدش في البيت."],["Ich finde es nirgends.","مش لاقيه في أي مكان."],["Das ist ein nützlicher Tipp.","دي نصيحة مفيدة."],["Das ist nicht notwendig.","ده مش ضروري."],["Mein Ohr tut weh.","ودني بتوجعني."],["Ein Paar Schuhe kostet 500.","جوز جزم بـ٥٠٠."],["Die Qualität ist gut.","الجودة كويسة."],["Danke für den Tipp.","شكرًا على النصيحة."]],
+ gaps:[
+  {s:"Die ___ warten vor dem Kino.",a:"Leute",o:["Leute","Ohren","Tipps","Qualitäten"]},
+  {s:"Das ist eine ___.",a:"Lüge",o:["Lüge","Tipp","Qualität","Paar"]},
+  {s:"Er ___ immer.",a:"lügt",o:["lügt","lüge","lügen","gelogen"]},
+  {s:"Es tut mir ___.",a:"leid",o:["leid","lüge","Tipp","Ohr"]},
+  {s:"___ zehn Leute kommen.",a:"Mindestens",o:["Mindestens","Meistens","Manchmal","Nirgends"]},
+  {s:"Ich habe es nicht ___.",a:"gemerkt",o:["gemerkt","merke","merken","merkt"]},
+  {s:"___ ist zu Hause.",a:"Niemand",o:["Niemand","Manchmal","Mindestens","Meistens"]},
+  {s:"Das ist ein ___ Tipp.",a:"nützlicher",o:["nützlicher","notwendiger","leidender","lügender"]},
+  {s:"Mein ___ tut weh.",a:"Ohr",o:["Ohr","Paar","Tipp","Leute"]},
+  {s:"Die ___ ist gut.",a:"Qualität",o:["Qualität","Lüge","Leute","Paar"]}
+ ],
+ tiles:[["Die Leute warten vor dem Kino","الناس مستنية قدام السينما"],["Es tut mir leid","أنا آسف"],["Niemand ist zu Hause","محدش في البيت"],["Die Qualität ist gut","الجودة كويسة"]],
+ dlg:null
+},
+{
+ id:"a2-38", lvl:"A2", t:"مفردات: بيت وأسرة", de:"Wortschatz: Zuhause",
+ intro:`<p>كلمات البيت والأسرة والحاجات اللي بتشتريها.</p>
+<div class="note"><span class="de">das Wohnzimmer</span> = الصالة، <span class="de">die Reinigung</span> = التنظيف/المغسلة، <span class="de">der Rentner</span> = المتقاعد.</div>`,
+ ex:{de:"Das Wohnzimmer ist groß.",ar:"الصالة كبيرة."},
+ words:[W("Wohnzimmer","صالة البيت (الأنتريه)","das","Wohnzimmer"),W("Reinigung","التنظيف / المغسلة","die","Reinigungen"),W("Rentner","المتقاعد","der","Rentner"),W("Mittagessen","الغدا","das","Mittagessen"),W("Nähe","القرب","die"),W("Orange","البرتقالة","die","Orangen"),W("Pizza","البيتزا","die","Pizzas"),W("Pommes frites","البطاطس المحمرة","die"),W("Produkt","المنتج","das","Produkte"),W("Programm","البرنامج","das","Programme"),W("Plakat","الملصق","das","Plakate"),W("Parfüm","العطر","das","Parfüms"),W("Passwort","كلمة السر","das","Passwörter"),W("Papiere","الأوراق","die"),W("Taschengeld","مصروف الجيب","das"),W("Webseite","الموقع الإلكتروني","die","Webseiten")],
+ qs:[],
+ phrases:[["Das Wohnzimmer ist groß.","الصالة كبيرة."],["Die Reinigung ist teuer.","المغسلة غالية."],["Mein Nachbar ist Rentner.","جاري متقاعد."],["Das Mittagessen ist um zwei.","الغدا الساعة اتنين."],["Wir wohnen in der Nähe vom Bahnhof.","احنا ساكنين قريب من المحطة."],["Ich esse eine Orange.","بآكل برتقالة."],["Wir bestellen eine Pizza.","هنطلب بيتزا."],["Die Kinder mögen Pommes frites.","العيال بيحبوا البطاطس المحمرة."],["Das Produkt ist neu.","المنتج جديد."],["Das Programm ist interessant.","البرنامج مثير للاهتمام."],["Das Plakat hängt an der Wand.","الملصق معلّق على الحيطة."],["Das Parfüm riecht gut.","العطر ريحته حلوة."],["Ich habe mein Passwort vergessen.","نسيت كلمة السر."],["Meine Papiere sind im Ordner.","أوراقي في الملف."],["Er spart sein Taschengeld.","هو بيوفّر مصروفه."],["Die Webseite ist langsam.","الموقع بطيء."]],
+ gaps:[
+  {s:"Das ___ ist groß.",a:"Wohnzimmer",o:["Wohnzimmer","Passwort","Plakat","Produkt"]},
+  {s:"Die ___ ist teuer.",a:"Reinigung",o:["Reinigung","Orange","Pizza","Nähe"]},
+  {s:"Mein Nachbar ist ___.",a:"Rentner",o:["Rentner","Programm","Produkt","Tipp"]},
+  {s:"Das ___ ist um zwei.",a:"Mittagessen",o:["Mittagessen","Programm","Plakat","Passwort"]},
+  {s:"Wir wohnen in der ___ vom Bahnhof.",a:"Nähe",o:["Nähe","Orange","Pizza","Reinigung"]},
+  {s:"Ich esse eine ___.",a:"Orange",o:["Orange","Pizza","Reinigung","Nähe"]},
+  {s:"Wir bestellen eine ___.",a:"Pizza",o:["Pizza","Orange","Webseite","Reinigung"]},
+  {s:"Das ___ ist neu.",a:"Produkt",o:["Produkt","Plakat","Passwort","Parfüm"]},
+  {s:"Das ___ ist interessant.",a:"Programm",o:["Programm","Plakat","Parfüm","Produkt"]},
+  {s:"Ich habe mein ___ vergessen.",a:"Passwort",o:["Passwort","Produkt","Plakat","Programm"]}
+ ],
+ tiles:[["Das Wohnzimmer ist groß","الصالة كبيرة"],["Mein Nachbar ist Rentner","جاري متقاعد"],["Das Produkt ist neu","المنتج جديد"],["Die Webseite ist langsam","الموقع بطيء"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
