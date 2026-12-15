@@ -1741,6 +1741,52 @@ const UNITS = [
  tiles:[["Das Wohnzimmer ist groß","الصالة كبيرة"],["Mein Nachbar ist Rentner","جاري متقاعد"],["Das Produkt ist neu","المنتج جديد"],["Die Webseite ist langsam","الموقع بطيء"]],
  dlg:null
 },
+{
+ id:"a2-39", lvl:"A2", t:"مفردات: رياضة وفنون", de:"Wortschatz: Sport und Freizeit",
+ intro:`<p>كلمات الرياضة والفنون ووقت الفراغ.</p>
+<div class="note"><span class="de">trainieren</span> يتدرّب، <span class="de">das Training</span> التمرين، <span class="de">üben</span> يتمرّن على حاجة (مزيكا/لغة).</div>`,
+ ex:{de:"Er spielt Tennis.",ar:"هو بيلعب تنس."},
+ words:[W("Tennis","التنس","das"),W("Theater","المسرح","das","Theater"),W("Training","التمرين","das","Trainings"),W("trainieren","يتدرّب"),W("Volleyball","الكرة الطايرة","der"),W("Witz","النكتة","der","Witze"),W("Workshop","الورشة التدريبية","der","Workshops"),W("zeichnen","يرسم"),W("Zahn","الضرس","der","Zähne"),W("üben","يتمرّن على"),W("überall","في كل مكان"),W("typisch","نموذجي / معتاد"),W("trocken","ناشف"),W("tschüs","سلام (وداع)"),W("Titel","عنوان (كتاب/فيلم)","der","Titel"),W("total","تمامًا / كليًا")],
+ qs:[],
+ phrases:[["Er spielt Tennis.","هو بيلعب تنس."],["Wir gehen ins Theater.","احنا رايحين المسرح."],["Das Training beginnt um sechs.","التمرين بيبدأ الساعة ستة."],["Sie trainiert jeden Tag.","هي بتتدرّب كل يوم."],["Volleyball ist mein Lieblingssport.","الكرة الطايرة رياضتي المفضلة."],["Er erzählt einen Witz.","هو بيحكي نكتة."],["Ich mache einen Workshop mit.","بشارك في ورشة."],["Sie zeichnet ein Haus.","هي بترسم بيت."],["Mein Zahn tut weh.","ضرسي بيوجعني."],["Ich übe jeden Tag Deutsch.","بتمرّن على الألماني كل يوم."],["Ich habe überall gesucht.","دورت في كل مكان."],["Das ist typisch für ihn.","ده معتاد منه."],["Die Wäsche ist trocken.","الغسيل ناشف."],["Tschüs, bis morgen!","سلام، لبكرة!"],["Der Titel ist gut.","العنوان حلو."],["Das ist total falsch.","ده غلط تمامًا."]],
+ gaps:[
+  {s:"Er spielt ___.",a:"Tennis",o:["Tennis","Theater","Witz","Zahn"]},
+  {s:"Wir gehen ins ___.",a:"Theater",o:["Theater","Training","Titel","Tennis"]},
+  {s:"Das ___ beginnt um sechs.",a:"Training",o:["Training","Theater","Witz","Zahn"]},
+  {s:"Sie ___ jeden Tag.",a:"trainiert",o:["trainiert","trainiere","trainieren","trainiertet"]},
+  {s:"___ ist mein Lieblingssport.",a:"Volleyball",o:["Volleyball","Theater","Titel","Witz"]},
+  {s:"Er erzählt einen ___.",a:"Witz",o:["Witz","Zahn","Titel","Workshop"]},
+  {s:"Sie ___ ein Haus.",a:"zeichnet",o:["zeichnet","zeichne","zeichnen","gezeichnet"]},
+  {s:"Mein ___ tut weh.",a:"Zahn",o:["Zahn","Witz","Titel","Tennis"]},
+  {s:"Die Wäsche ist ___.",a:"trocken",o:["trocken","typisch","total","überall"]},
+  {s:"Das ist ___ falsch.",a:"total",o:["total","trocken","typisch","überall"]}
+ ],
+ tiles:[["Er spielt Tennis","هو بيلعب تنس"],["Sie trainiert jeden Tag","هي بتتدرّب كل يوم"],["Mein Zahn tut weh","ضرسي بيوجعني"],["Ich habe überall gesucht","دورت في كل مكان"]],
+ dlg:null
+},
+{
+ id:"a2-40", lvl:"A2", t:"مفردات: أفعال البيت واليوم", de:"Wortschatz: Verben im Alltag",
+ intro:`<p>أفعال بتعملها كل يوم في البيت ومع الناس.</p>
+<div class="note"><span class="de">wehtun</span> = يوجع: <span class="de">Mein Kopf tut weh</span>. و<span class="de">sich unterhalten</span> = يتكلم/يتسامر.</div>`,
+ ex:{de:"Ich schenke ihr Blumen.",ar:"بهديها ورد."},
+ words:[W("schenken","يهدي"),W("Schere","المقص","die","Scheren"),W("schriftlich","مكتوب"),W("selbst","بنفسه"),W("spazieren","يتمشى"),W("unterhalten","يتكلم / يتسامر"),W("unterwegs","في الطريق"),W("vorbereiten","يحضّر"),W("vorher","قبل كده"),W("vorwärts","لقدّام"),W("wählen","يختار / ينتخب"),W("wechseln","يغيّر"),W("wecken","يصحّي"),W("wehtun","يوجع (حاجة معيّنة)"),W("weich","طري"),W("weinen","يعيّط")],
+ qs:[],
+ phrases:[["Ich schenke ihr Blumen.","بهديها ورد."],["Wo ist die Schere?","فين المقص؟"],["Die Antwort muss schriftlich sein.","الإجابة لازم تكون مكتوبة."],["Ich mache das selbst.","هعمل ده بنفسي."],["Wir spazieren im Park.","بنتمشى في الحديقة."],["Wir unterhalten uns über die Schule.","بنتكلم عن المدرسة."],["Ich bin unterwegs.","أنا في الطريق."],["Ich bereite das Essen vor.","بحضّر الأكل."],["Vorher war alles anders.","قبل كده كان كله مختلف."],["Geh zwei Schritte vorwärts.","اتقدم خطوتين لقدّام."],["Du kannst selbst wählen.","تقدر تختار بنفسك."],["Ich wechsle die Arbeit.","هغيّر الشغل."],["Bitte weck mich um sechs.","صحّيني الساعة ستة من فضلك."],["Mein Kopf tut weh.","دماغي بتوجعني."],["Das Bett ist weich.","السرير طري."],["Das Baby weint.","البيبي بيعيّط."]],
+ gaps:[
+  {s:"Ich ___ ihr Blumen.",a:"schenke",o:["schenke","schenkst","schenken","geschenkt"]},
+  {s:"Wo ist die ___?",a:"Schere",o:["Schere","Wechsel","Wahl","Witze"]},
+  {s:"Die Antwort muss ___ sein.",a:"schriftlich",o:["schriftlich","weich","vorher","total"]},
+  {s:"Ich mache das ___.",a:"selbst",o:["selbst","vorher","vorwärts","überall"]},
+  {s:"Wir ___ uns über die Schule.",a:"unterhalten",o:["unterhalten","unterhalte","unterhältst","unterhaltenet"]},
+  {s:"Ich bin ___.",a:"unterwegs",o:["unterwegs","vorwärts","selbst","weich"]},
+  {s:"Ich ___ das Essen vor.",a:"bereite",o:["bereite","bereitest","bereiten","vorbereitet"]},
+  {s:"Geh zwei Schritte ___.",a:"vorwärts",o:["vorwärts","vorher","selbst","weich"]},
+  {s:"Du kannst selbst ___.",a:"wählen",o:["wählen","wähle","wählt","gewählt"]},
+  {s:"Mein Kopf ___ weh.",a:"tut",o:["tut","tue","tun","getan"]}
+ ],
+ tiles:[["Ich schenke ihr Blumen","بهديها ورد"],["Ich bin unterwegs","أنا في الطريق"],["Mein Kopf tut weh","دماغي بتوجعني"],["Das Bett ist weich","السرير طري"]],
+ dlg:null
+},
 ];
 
 // placement quiz: [unitId, question html, options, correct index 0]
