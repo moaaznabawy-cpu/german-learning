@@ -1179,6 +1179,46 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-10", lvl:"B1", t:"طلبات مؤدبة ومقترحات", de:"Höfliche Bitten: könnte, würde, hätte",
+ intro:`<p>في ألماني الطلب المؤدب مش بالأمر، ولا بـ<span class="de">ich will</span>. بنستخدم صيغة ناقصة (Konjunktiv II) بتخفّف الكلام: <span class="de">könnte</span> (ممكن / تقدر)، <span class="de">würde</span> (كنت هـ)، <span class="de">hätte</span> (كان عندي / لو عندي).</p>
+ <table>
+ <tr><td><span class="de">Könnten Sie mir bitte helfen?</span></td><td><span class="de">kann → könnte</span></td></tr>
+ <tr><td><span class="de">Ich hätte eine Frage.</span></td><td><span class="de">habe → hätte</span></td></tr>
+ <tr><td><span class="de">Würden Sie das bitte wiederholen?</span></td><td><span class="de">werden → würde</span></td></tr>
+ <tr><td><span class="de">Es wäre besser, wenn wir später sprechen.</span></td><td><span class="de">ist → wäre</span></td></tr></table>
+ <div class="note"><b>الفكرة:</b> <span class="de">kann / habe / werde</span> مباشرين. <span class="de">könnte / hätte / würde</span> بيحوّلوا الطلب لاقتراح مؤدب — وده اللي بيتقال في الشغل والمصالح مش الأمر.</div>
+ <div class="note">معاها بنستخدم <span class="de">bitte</span> و<span class="de">vielleicht</span> و<span class="de">mal</span> عشان نخفّف أكتر: <span class="de">Könnten Sie mir vielleicht kurz helfen?</span></div>`,
+ ex:{de:"Könnten Sie mir bitte helfen? Ich hätte eine Frage.",ar:"ممكن تساعدني من فضلك؟ عندي سؤال."},
+ words:[W("höflich","مؤدب"),W("freundlich","ودود"),W("Hilfe","المساعدة","die"),W("Gefallen","خدمة (جميل)","der"),W("behilflich","متعاون (يساعد)"),W("Rat","النصيحة (رأي)","der"),W("Rücksicht","المراعاة","die"),W("wichtig","مهم"),W("Vorschlag","الاقتراح","der"),W("Anliegen","الطلب (موضوعك)","das"),W("Anfrage","الاستفسار","die"),W("Rückfrage","سؤال توضيحي","die"),W("Kompromiss","حل وسط","der"),W("Einwand","الاعتراض","der"),W("zustimmen","يوافق"),W("ablehnen","يرفض"),W("um Hilfe bitten","يطلب مساعدة"),W("sich Zeit nehmen","ياخد وقت"),W("lauter","أعلى (بصوت)"),W("Terminvorschlag","اقتراح ميعاد","der")],
+ phrases:[["Könnten Sie mir bitte helfen?","ممكن تساعدني من فضلك؟"],["Ich hätte eine Frage.","عندي سؤال."],["Würden Sie das bitte wiederholen?","ممكن تعيدها من فضلك؟"],["Könnten Sie etwas lauter sprechen?","ممكن تتكلم بصوت أعلى شوية؟"],["Es wäre besser, wenn wir einen Termin machen.","يبقى أحسن لو عملنا ميعاد."],["Ich hätte einen Vorschlag.","عندي اقتراح."]],
+ gaps:[
+  {s:"___ Sie mir bitte helfen?",a:"Könnten",o:["Könnten","Kann","Konnte","Können"]},
+  {s:"Ich ___ eine Frage.",a:"hätte",o:["hätte","habe","hat","hatte"]},
+  {s:"___ Sie das bitte wiederholen?",a:"Würden",o:["Würden","Werden","Wurden","Werde"]},
+  {s:"Es ___ besser, wenn wir später sprechen.",a:"wäre",o:["wäre","ist","war","wird"]},
+  {s:"Ich ___ einen Vorschlag.",a:"hätte",o:["hätte","habe","haben","hatte"]},
+  {s:"___ Sie etwas lauter sprechen?",a:"Könnten",o:["Könnten","Können","Konntet","Kann"]},
+  {s:"Das ___ mir sehr helfen.",a:"würde",o:["würde","wird","wurde","werden"]}
+ ],
+ tiles:[["Könnten Sie mir bitte helfen","ممكن تساعدني من فضلك"],["Ich hätte eine Frage","عندي سؤال"],["Würden Sie das wiederholen","ممكن تعيدها"],["Ich hätte einen Vorschlag","عندي اقتراح"]],
+ qs:[
+  {q:"إيه أذوق طريقة تطلب بيها مساعدة؟",o:["Könnten Sie mir bitte helfen?","Helfen Sie mir!","Sie helfen mir.","Kannst du helfen."],a:0},
+  {q:"«عندي سؤال» بالألماني المؤدب؟",o:["Ich hätte eine Frage.","Ich habe eine Frage jetzt.","Ich will eine Frage.","Ich bin eine Frage."],a:0},
+  {q:"<span class='de'>würde</span> أصلها إيه؟",o:["werden","sein","haben","können"],a:0},
+  {q:"أي جملة فيها غلطة؟",o:["Ich würde eine Frage habe.","Ich hätte eine Frage.","Könnten Sie mir helfen?","Würden Sie das wiederholen?"],a:0},
+  {q:"إيه معنى <span class='de'>der Vorschlag</span>؟",o:["الاقتراح","الاعتراض","الاستفسار","المراعاة"],a:0},
+  {q:"كلمة «يرفض» بالألماني؟",o:["ablehnen","zustimmen","sich Zeit nehmen","bitten"],a:0},
+  {q:"عشان تطلب من حد يتكلم بصوت أعلى؟",o:["Könnten Sie etwas lauter sprechen?","Sprechen Sie laut!","Sie sprechen lauter.","Kann laut sprechen."],a:0}
+ ],
+ dlg:{title:"في مكتب الاستقبال",turns:[
+  {o:"Guten Tag, was kann ich für Sie tun?",oa:"يوم سعيد، أقدر أساعدك بإيه؟",me:["Guten Tag. Ich hätte eine Frage zu meinem Termin.","Guten Tag. Ich habe Frage mein Termin.","Guten Tag. Ich will Termin.","Guten Tag. Ich bin eine Frage."]},
+  {o:"Natürlich. Möchten Sie den Termin verschieben?",oa:"طبعًا. عايز تأجّل الميعاد؟",me:["Könnten Sie den Termin auf Freitag verschieben?","Können Sie verschieben auf Freitag den Termin?","Sie verschieben Termin Freitag.","Ich will verschieben."]},
+  {o:"Freitag ist schwierig. Wäre Montag besser?",oa:"الجمعة صعب. الاثنين أحسن؟",me:["Montag wäre besser, danke.","Montag ist besser gewesen.","Montag besser sein.","Montag ich besser."]},
+  {o:"Gut, ich trage Sie ein. Sonst noch etwas?",oa:"تمام، هسجلك. أي حاجة تانية؟",me:["Nein, danke. Das würde mir sehr helfen.","Nein, danke. Das hilft mir sehr gewesen.","Nein. Ich bin fertig helfen.","Nein, danke. Das würde helfen mir sehr gewesen."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2473,7 +2513,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 18 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 19 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -2728,7 +2768,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 18 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 19 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
