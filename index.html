@@ -1137,6 +1137,48 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-9", lvl:"B1", t:"أفعال بحرف جر ثابت", de:"Verben mit Präpositionen",
+ intro:`<p>في ألماني أفعال بتيجي مع <b>حرف جر ثابت</b> — الحرف ده من الفعل نفسه، مش بترجمه من العربي. <span class="de">warten auf</span> = يستنى على (مش <span class="de">für</span>)، و<span class="de">sich interessieren für</span> = يهتم بـ.</p>
+ <p>فاكر الحرف لوحده مش كفاية: لازم تعرف <b>الحالة</b> كمان.</p>
+ <table>
+ <tr><td><span class="de">Ich warte <b>auf</b> den Bus.</span></td><td><span class="de">auf + Akkusativ</span></td></tr>
+ <tr><td><span class="de">Ich interessiere mich <b>für</b> Sport.</span></td><td><span class="de">für + Akkusativ</span></td></tr>
+ <tr><td><span class="de">Ich habe Angst <b>vor</b> dem Hund.</span></td><td><span class="de">vor + Dativ</span></td></tr>
+ <tr><td><span class="de">Wir nehmen <b>an</b> dem Kurs teil.</span></td><td><span class="de">an + Dativ</span></td></tr></table>
+ <div class="note"><b>القاعدة العملية:</b> معظم الأفعال دي بتاخد <span class="de">Akkusativ</span>، لكن <span class="de">mit</span> و<span class="de">zu</span> و<span class="de">nach</span> و<span class="de">vor</span> و<span class="de">an</span> (مع teilnehmen) بياخدوا <span class="de">Dativ</span>.</div>
+ <div class="note">في الكلام بنسأل بـ<span class="de">Worauf?</span> (على إيه؟) و<span class="de">Wofür?</span> (عشان إيه؟) — وبنرد بـ<span class="de">darauf</span> و<span class="de">dafür</span>.</div>`,
+ ex:{de:"Ich interessiere mich für Deutsch und warte auf den nächsten Kurs.",ar:"بيهتم بالألماني ومستني الكورس الجاي."},
+ words:[W("warten auf","يستنى (على حد)"),W("sich interessieren für","يهتم بـ"),W("sich freuen auf","متشوّق لـ"),W("denken an","يفكر في"),W("sprechen über","يتكلم عن"),W("Angst haben vor","خايف من"),W("sich ärgern über","يتضايق من"),W("teilnehmen an","يشارك في"),W("sich beschäftigen mit","ينشغل بـ"),W("bitten um","يطلب (من حد حاجة)"),W("gehören zu","من ضمن / بيتبع"),W("achten auf","يخد باله من"),W("sich entscheiden für","يختار (يقرر لصالح)"),W("danken für","يشكر على"),W("fragen nach","يسأل عن"),W("Lust haben auf","عنده نفس في"),W("Interesse","الاهتمام","das"),W("Kontakt zu","تواصل مع","der"),W("Erfahrung mit","خبرة في","die"),W("Problem mit","مشكلة مع","das")],
+ phrases:[["Ich warte auf den Bus.","مستني الأتوبيس."],["Ich interessiere mich für Musik.","بيهتم بالموسيقى."],["Ich freue mich auf den Urlaub.","متشوّق للإجازة."],["Wir nehmen an dem Kurs teil.","إحنا بنشارك في الكورس."],["Ich habe Angst vor dem Hund.","أنا خايف من الكلب."],["Ich danke dir für die Hilfe.","بشكرك على المساعدة."]],
+ gaps:[
+  {s:"Ich warte ___ den Bus.",a:"auf",o:["auf","für","an","über"]},
+  {s:"Sie interessiert sich ___ Musik.",a:"für",o:["für","auf","an","über"]},
+  {s:"Ich habe Angst ___ Hunden.",a:"vor",o:["vor","von","für","mit"]},
+  {s:"Wir nehmen ___ dem Kurs teil.",a:"an",o:["an","in","auf","bei"]},
+  {s:"Er beschäftigt sich ___ Deutsch.",a:"mit",o:["mit","für","auf","über"]},
+  {s:"Ich danke dir ___ die Hilfe.",a:"für",o:["für","auf","über","an"]},
+  {s:"Sie fragt ___ dem Weg.",a:"nach",o:["nach","für","auf","über"]},
+  {s:"Ich freue mich ___ den Urlaub.",a:"auf",o:["auf","für","über","an"]}
+ ],
+ tiles:[["Ich warte auf den Bus","مستني الأتوبيس"],["Ich interessiere mich für Sport","بيهتم بالرياضة"],["Wir nehmen an dem Kurs teil","إحنا بنشارك في الكورس"],["Ich habe Angst vor dem Hund","أنا خايف من الكلب"]],
+ qs:[
+  {q:"إيه الحرف اللي بيمشي مع <span class='de'>warten</span>؟",o:["auf","für","an","über"],a:0},
+  {q:"«بيهتم بالرياضة» بالألماني إزاي؟",o:["Er interessiert sich für Sport.","Er interessiert sich auf Sport.","Er interessiert für Sport.","Er interessiert sich an Sport."],a:0},
+  {q:"<span class='de'>Angst haben</span> بياخد أي حالة؟",o:["Dativ (vor dem Hund)","Akkusativ (vor den Hund)","Nominativ","Genitiv"],a:0},
+  {q:"إيه معنى <span class='de'>teilnehmen an</span>؟",o:["يشارك في","يفكر في","يشكر على","يسأل عن"],a:0},
+  {q:"أي جملة صح؟",o:["Ich warte auf dich.","Ich warte für dich.","Ich warte dich auf.","Ich warte an dich."],a:0},
+  {q:"الحروف mit و zu و nach و vor بتاخد عادة إيه؟",o:["Dativ","Akkusativ","Nominativ","Genitiv"],a:0},
+  {q:"كلمة «تواصل مع» بالألماني؟",o:["der Kontakt zu","das Interesse","die Erfahrung mit","das Problem mit"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن الاهتمامات",turns:[
+  {o:"Wofür interessierst du dich?",oa:"بتهتم بإيه؟",me:["Ich interessiere mich für Musik und Sport.","Ich interessiere mich auf Musik.","Ich interessiere für Musik und Sport.","Ich interessiere mich an Musik."]},
+  {o:"Wartest du auf jemanden?",oa:"مستني حد؟",me:["Ja, ich warte auf meinen Freund.","Ja, ich warte für meinen Freund.","Ja, ich warte meinen Freund auf.","Ja, ich warte an meinen Freund."]},
+  {o:"Nimmst du auch am Deutschkurs teil?",oa:"بتشارك في كورس الألماني كمان؟",me:["Ja, ich nehme am Kurs teil.","Ja, ich nehme in dem Kurs teil.","Ja, ich nehme auf dem Kurs teil.","Ja, ich teilnehme am Kurs."]},
+  {o:"Und wovor hast du Angst?",oa:"وخايف من إيه؟",me:["Ich habe Angst vor Prüfungen.","Ich habe Angst von Prüfungen.","Ich habe Angst für Prüfungen.","Ich habe Angst über Prüfungen."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2431,7 +2473,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 17 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 18 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -2686,7 +2728,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 17 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 18 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
