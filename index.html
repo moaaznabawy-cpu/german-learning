@@ -1219,6 +1219,46 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-11", lvl:"B1", t:"المبني للمجهول (بيتبني / بيتعمل)", de:"Passiv: Das wird gemacht",
+ intro:`<p>لما <b>الحدث</b> هو المهم ومش الفاعل، بنستخدم المبني للمجهول: <span class="de">werden + Partizip II</span>. <span class="de">Das Haus wird gebaut.</span> (البيت بيتبني — مش مهم مين بيبنيه).</p>
+ <table>
+ <tr><td><span class="de">Das Haus <b>wird</b> gebaut.</span></td><td><span class="de">bauen → gebaut</span></td></tr>
+ <tr><td><span class="de">Die Rechnung <b>wird</b> bezahlt.</span></td><td><span class="de">bezahlen → bezahlt</span></td></tr>
+ <tr><td><span class="de">Die Pakete <b>werden</b> geliefert.</span></td><td><span class="de">liefern → geliefert</span></td></tr>
+ <tr><td><span class="de">Der Antrag muss geprüft <b>werden</b>.</span></td><td><span class="de">مصدر werden في الآخر</span></td></tr></table>
+ <div class="note"><b>ترتيب الجملة:</b> <span class="de">wird / werden</span> في المكان التاني زي أي فعل، و<span class="de">Partizip II</span> في آخر الجملة. ولو فيه فعل مساعد (<span class="de">muss, kann, soll</span>)، <span class="de">werden</span> بيروح آخر الجملة.</div>
+ <div class="note">لو لازم تقول مين عملها: <span class="de">von</span> + <span class="de">Dativ</span> — <span class="de">Die Rechnung wird <b>vom Kunden</b> bezahlt.</span></div>`,
+ ex:{de:"Das Auto wird morgen repariert und die Rechnung wird per E-Mail geschickt.",ar:"العربية هتتصلح بكرة والفاتورة هتتبعت بالإيميل."},
+ words:[W("produzieren","ينتج"),W("reinigen","ينضّف"),W("erledigen","يخلّص (ينجز)"),W("genehmigen","يوافق رسميًا"),W("Bau","البناء","der"),W("Lieferung","التسليم","die"),W("Hersteller","المصنّع","der"),W("Werkstatt","الورشة","die"),W("Defekt","عيب (باظ)","der"),W("Verantwortung","المسؤولية","die"),W("Ablauf","سير العمل","der"),W("Bestellung","الطلب (الأوردر)","die"),W("Vertrag","العقد","der"),W("kaputt","بايت (خربان)"),W("Montage","التركيب","die"),W("Wartung","الصيانة","die"),W("Störung","عطل","die"),W("Garantie","الضمان","die"),W("Ersatzteil","قطعة غيار","das"),W("Abteilung","القسم","die")],
+ phrases:[["Das Haus wird gebaut.","البيت بيتبني."],["Die Rechnung wird morgen bezahlt.","الفاتورة هتتدفع بكرة."],["Das Auto muss repariert werden.","العربية لازم تتصلح."],["Die Pakete werden pünktlich geliefert.","الطرود بتتسلّم في الميعاد."],["Die Wohnung wird jede Woche gereinigt.","الشقة بتتنضف كل أسبوع."],["Sie werden morgen informiert.","هتتبلّغوا بكرة."]],
+ gaps:[
+  {s:"Das Haus ___ gebaut.",a:"wird",o:["wird","werden","wurde","ist"]},
+  {s:"Die Rechnungen ___ bezahlt.",a:"werden",o:["werden","wird","wurde","sind"]},
+  {s:"Das Auto ___ morgen repariert.",a:"wird",o:["wird","werden","werdet","hat"]},
+  {s:"Der Antrag muss geprüft ___.",a:"werden",o:["werden","wird","worden","wurde"]},
+  {s:"Die Wohnung ___ jede Woche gereinigt.",a:"wird",o:["wird","werden","werdet","ist"]},
+  {s:"Die Pakete ___ pünktlich geliefert.",a:"werden",o:["werden","wird","wurden","sind"]},
+  {s:"Das Problem kann schnell ___ werden.",a:"erledigt",o:["erledigt","erledigen","erledigte","erledige"]}
+ ],
+ tiles:[["Das Haus wird gebaut","البيت بيتبني"],["Die Rechnung wird bezahlt","الفاتورة بتتدفع"],["Das Auto wird repariert","العربية بتتصلح"],["Die Pakete werden geliefert","الطرود بتتسلّم"]],
+ qs:[
+  {q:"المبني للمجهول في المضارع بيتكوّن إزاي؟",o:["werden + Partizip II","sein + Partizip II","haben + Partizip II","werden + Infinitiv"],a:0},
+  {q:"«البيت بيتبني» بالألماني إزاي؟",o:["Das Haus wird gebaut.","Das Haus ist gebaut.","Das Haus baut.","Das Haus hat gebaut."],a:0},
+  {q:"لو عايز أقول مين اللي عملها، بستخدم إيه؟",o:["von + Dativ","für + Akkusativ","mit + Dativ","an + Akkusativ"],a:0},
+  {q:"مع الفعل المساعد، <span class='de'>werden</span> بيروح فين؟",o:["آخر الجملة","أول الجملة","بعد الفاعل على طول","قبل الفعل المساعد"],a:0},
+  {q:"<span class='de'>Partizip II</span> بتاع <span class='de'>reparieren</span>؟",o:["repariert","gerepariert","reparieren","reparierte"],a:0},
+  {q:"إيه معنى <span class='de'>erledigen</span>؟",o:["يخلّص (ينجز)","يوافق","يصلّح","يسلّم"],a:0},
+  {q:"أي جملة صح؟",o:["Die Rechnung wird morgen bezahlt.","Die Rechnung wird morgen bezahlen.","Die Rechnung ist morgen bezahlt werden.","Die Rechnung bezahlt wird morgen."],a:0}
+ ],
+ dlg:{title:"في الصيانة: عطل",turns:[
+  {o:"Guten Tag, was ist das Problem?",oa:"يوم سعيد، المشكلة إيه؟",me:["Mein Drucker ist kaputt. Er muss repariert werden.","Mein Drucker ist kaputt. Er muss reparieren.","Mein Drucker kaputt ist und repariert.","Mein Drucker wird kaputt reparieren."]},
+  {o:"Wann wird er abgeholt?",oa:"هيتاخد إمتى؟",me:["Er wird morgen abgeholt.","Er wird morgen abholen.","Er ist morgen abgeholt werden.","Er abholt morgen wird."]},
+  {o:"Die Reparatur wird drei Tage dauern.",oa:"التصليح هياخد تلات أيام.",me:["Das ist okay. Die Arbeit wird trotzdem erledigt.","Das ist okay. Die Arbeit wird trotzdem erledigen.","Das ist okay. Die Arbeit erledigt wird trotzdem.","Das ist okay. Die Arbeit ist erledigt werden."]},
+  {o:"Gut. Sie werden informiert.",oa:"تمام. هتتبلّغ.",me:["Danke, ich warte auf die Nachricht.","Danke, ich warte für die Nachricht.","Danke, ich bin die Nachricht.","Danke, ich habe gewartet die Nachricht."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2513,7 +2553,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 19 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 20 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -2768,7 +2808,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 19 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 20 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
