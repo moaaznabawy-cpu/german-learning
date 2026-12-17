@@ -1097,6 +1097,46 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-8", lvl:"B1", t:"عشان / لكي (الغرض)", de:"damit & um … zu",
+ intro:`<p><b><span class="de">um … zu</span> = عشان + مصدر.</b> بنستخدمها لما <b>الفاعل واحد</b> في الجملتين: <span class="de">Ich lerne Deutsch, um in Deutschland zu arbeiten.</span> (بتعلم ألماني عشان أشتغل في ألمانيا — أنا اللي بتعلم وأنا اللي هشتغل.)</p>
+ <p><b><span class="de">damit</span> = عشان / لكي + جملة كاملة.</b> بنستخدمها لما <b>الفاعل مختلف</b>: <span class="de">Ich spreche langsam, damit du mich verstehst.</span> (بتكلم ببطء عشان إنت تفهمني — أنا بتكلم وإنت اللي بتفهم.)</p>
+ <table>
+ <tr><td><span class="de">Ich lerne Deutsch,</span></td><td><span class="de"><b>um</b> in Deutschland <b>zu</b> arbeiten.</span></td></tr>
+ <tr><td><span class="de">Ich spreche langsam,</span></td><td><span class="de"><b>damit</b> du mich verstehst.</span></td></tr>
+ <tr><td><span class="de">Er schreibt alles auf,</span></td><td><span class="de"><b>damit</b> er nichts vergisst.</span></td></tr></table>
+ <div class="note"><b>القاعدة في سطر:</b> فاعل واحد → <span class="de">um … zu</span>. فاعل مختلف → <span class="de">damit</span> والفعل آخر الجملة. ومينفعش <span class="de">um</span> لو الفاعل مختلف، ومينفعش <span class="de">damit</span> + مصدر.</div>
+ <div class="note">السؤال المقابل: <span class="de">Wozu?</span> (عشان إيه؟) أو <span class="de">Warum?</span> (ليه؟) — والجواب بيبدأ بـ<span class="de">um … zu</span> أو <span class="de">damit</span>.</div>`,
+ ex:{de:"Ich lerne jeden Tag, um das Bewerbungsgespräch zu schaffen.",ar:"بتعلم كل يوم عشان أعدّي مقابلة الشغل."},
+ words:[W("damit","عشان (لكي)"),W("Zweck","الغرض","der"),W("Übung","تمرين (تدريب)","die"),W("Vorbereitung","الاستعداد","die"),W("Gelegenheit","فرصة","die"),W("sich bewerben","يقدّم على شغل"),W("Kurs","الكورس (الدورة)","der"),W("aufschreiben","يكتب (ملاحظة)"),W("bestimmt","بالتأكيد"),W("Infinitiv","المصدر (الفعل الأصلي)","der"),W("verbinden","يربط"),W("Erfolg","النجاح","der"),W("Gespräch","الكلام (المحادثة)","das"),W("Bewerbungsgespräch","مقابلة الشغل","das"),W("Fortschritt","التقدّم","der"),W("Wortschatz","المفردات","der"),W("Aussprache","النطق","die"),W("übersetzen","يترجم"),W("fließend","بطلاقة"),W("Muttersprache","اللغة الأم","die")],
+ phrases:[["Ich lerne Deutsch, um in Deutschland zu arbeiten.","بتعلم ألماني عشان أشتغل في ألمانيا."],["Ich spreche langsam, damit du mich verstehst.","بتكلم ببطء عشان تفهمني."],["Er schreibt alles auf, damit er nichts vergisst.","هو بيكتب كل حاجة عشان ما ينسى حاجة."],["Sie macht einen Kurs, um ihren Wortschatz zu verbessern.","هي بتاخد كورس عشان تحسّن مفرداتها."],["Wozu lernst du Deutsch?","بتتعلم ألماني عشان إيه؟"],["Viel Erfolg beim Bewerbungsgespräch!","بالتوفيق في مقابلة الشغل!"]],
+ gaps:[
+  {s:"Ich lerne Deutsch, ___ in Deutschland zu arbeiten.",a:"um",o:["um","damit","dass","weil"]},
+  {s:"Ich spreche langsam, ___ du mich verstehst.",a:"damit",o:["damit","um","dass","weil"]},
+  {s:"Er lernt viel, ___ die Prüfung zu bestehen.",a:"um",o:["um","damit","dass","weil"]},
+  {s:"Sie schreibt alles auf, ___ sie nichts vergisst.",a:"damit",o:["damit","um","dass","weil"]},
+  {s:"Ich mache das, ___ dir zu helfen.",a:"um",o:["um","damit","dass","weil"]},
+  {s:"Der Lehrer spricht deutlich, ___ alle ihn verstehen.",a:"damit",o:["damit","um","dass","weil"]},
+  {s:"Ich brauche einen Kurs, ___ mein Deutsch zu verbessern.",a:"um",o:["um","damit","dass","weil"]}
+ ],
+ tiles:[["Ich lerne Deutsch um in Deutschland zu arbeiten","بتعلم ألماني عشان أشتغل في ألمانيا"],["Ich spreche langsam damit du mich verstehst","بتكلم ببطء عشان تفهمني"],["Sie schreibt alles auf","هي بتكتب كل حاجة"],["Der Kurs macht mir Spaß","الكورس بيعجبني"]],
+ qs:[
+  {q:"لو الفاعل في الجملتين واحد، بنستخدم إيه؟",o:["um ... zu + المصدر","damit + جملة","weil + جملة","dass + جملة"],a:0},
+  {q:"ولو الفاعل مختلف؟",o:["damit + جملة والفعل آخرها","um ... zu + المصدر","zu + المصدر","dass + الفعل بعديها"],a:0},
+  {q:"أي جملة صح؟",o:["Ich lerne Deutsch, um in Deutschland zu arbeiten.","Ich lerne Deutsch, um ich in Deutschland arbeite.","Ich lerne Deutsch, damit in Deutschland zu arbeiten.","Ich lerne Deutsch, um in Deutschland arbeiten."],a:0},
+  {q:"«بكتبلك عشان تلاقي شغل» والفاعل مختلف — أي واحدة صح؟",o:["Ich schreibe dir, damit du eine Stelle findest.","Ich schreibe dir, um du eine Stelle findest.","Ich schreibe dir, damit du eine Stelle zu finden.","Ich schreibe dir, um eine Stelle du findest."],a:0},
+  {q:"إيه معنى <span class='de'>der Zweck</span>؟",o:["الغرض","النجاح","التقدّم","المقابلة"],a:0},
+  {q:"كلمة «مقابلة الشغل» بالألماني؟",o:["das Bewerbungsgespräch","die Vorbereitung","der Fortschritt","der Infinitiv"],a:0},
+  {q:"في <span class='de'>um … zu</span> الفعل بيقف فين؟",o:["آخر الجملة بعد zu","أول الجملة","بعد um على طول","قبل zu"],a:0}
+ ],
+ dlg:{title:"قبل مقابلة الشغل",turns:[
+  {o:"Warum lernen Sie Deutsch?",oa:"بتتعلم ألماني ليه؟",me:["Um in Deutschland zu arbeiten.","Damit ich in Deutschland arbeiten.","Um ich arbeite in Deutschland.","Damit zu arbeiten in Deutschland."]},
+  {o:"Verstehen Sie schon viel?",oa:"بتفهم كتير خلاص؟",me:["Ich übe jeden Tag, damit ich alles verstehe.","Ich übe jeden Tag, um ich alles verstehe.","Ich übe jeden Tag, damit alles zu verstehen.","Ich übe jeden Tag, um alles verstehen."]},
+  {o:"Was machen Sie vor dem Bewerbungsgespräch?",oa:"بتعمل إيه قبل مقابلة الشغل؟",me:["Ich schreibe Fragen auf, um sie zu üben.","Ich schreibe Fragen auf, damit sie zu üben.","Ich schreibe Fragen auf, um ich sie übe.","Ich schreibe Fragen auf, damit üben sie."]},
+  {o:"Viel Erfolg!",oa:"بالتوفيق!",me:["Danke, ich gebe mein Bestes.","Danke, ich bin Erfolg.","Danke für das Erfolg.","Danke, ich habe Erfolg zu sein."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2391,7 +2431,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 16 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 17 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -2646,7 +2686,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 16 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 17 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
