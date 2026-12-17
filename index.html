@@ -1268,14 +1268,14 @@ const UNITS = [
  words:[W("frühstücken","يفطر"),W("duschen","يستحم"),W("dauern","ياخد وقت (يدوم)"),W("Alltag","اليومي (الحياة اليومية)","der"),W("Mittagspause","بريك الضهر","die"),W("Wecker","المنبه","der"),W("Uhrzeit","الوقت بالساعة","die"),W("Pünktlichkeit","الالتزام بالميعاد","die"),W("Tagesablauf","يومك بيمشي إزاي","der"),W("Gewohnheit","العادة","die"),W("rechtzeitig","في الميعاد (مش متأخر)"),W("verpassen den Bus","يفوّت الأتوبيس"),W("Erinnerung","تذكير","die"),W("Nachmittag","بعد الضهر","der"),W("Mittagessen","الغدا","das"),W("Abendessen","العشا","das"),W("aufwachen","يصحى (من النوم)"),W("einschlafen","ينام (يغرق في النوم)"),W("Schlaf","النوم","der"),W("sich ausruhen","ياخد بريك (يرتاح)")],
  phrases:[["Bevor ich zur Arbeit gehe, frühstücke ich.","قبل ما أروح الشغل بفطر."],["Nachdem ich geduscht habe, gehe ich raus.","بعد ما استحميت بخرج."],["Während ich koche, hört sie Musik.","بينما أنا بطخ هي بتسمع مزيكا."],["Ich habe um sechs Feierabend.","بخلص شغل الساعة ستة."],["Der Wecker klingelt um sieben.","المنبه بيرن الساعة سبعة."],["Ich rufe dich in der Mittagspause an.","هكلمك في بريك الضهر."]],
  gaps:[
-  {s:"___ ich zur Arbeit gehe, frühstücke ich.",a:"Bevor",o:["Bevor","Nachdem","Während","Damit"]},
-  {s:"___ ich gefrühstückt habe, gehe ich zur Arbeit.",a:"Nachdem",o:["Nachdem","Bevor","Während","Weil"]},
-  {s:"___ ich koche, hört sie Musik.",a:"Während",o:["Während","Nachdem","Bevor","Damit"]},
-  {s:"Ich räume die Küche auf, ___ ich schlafe.",a:"bevor",o:["bevor","nachdem","während","damit"]},
-  {s:"Er arbeitet, ___ ich mich ausruhe.",a:"während",o:["während","bevor","nachdem","damit"]},
-  {s:"___ ich Feierabend habe, gehe ich noch einkaufen.",a:"Bevor",o:["Bevor","Nachdem","Während","Damit"]},
-  {s:"___ sie duscht, klingelt das Telefon.",a:"Während",o:["Während","Nachdem","Bevor","Weil"]},
-  {s:"___ ich das Buch gelesen habe, schlafe ich ein.",a:"Nachdem",o:["Nachdem","Bevor","Während","Damit"]}
+  {s:"___ ich zur Arbeit gehe, frühstücke ich.",a:"Bevor",o:["Bevor","Trotzdem","Deshalb","Dann"]},
+  {s:"___ ich gefrühstückt habe, gehe ich zur Arbeit.",a:"Nachdem",o:["Nachdem","Deshalb","Danach","Zuerst"]},
+  {s:"___ ich koche, hört sie Musik.",a:"Während",o:["Während","Trotzdem","Dann","Danach"]},
+  {s:"Ich räume die Küche auf, ___ ich schlafe.",a:"bevor",o:["bevor","deshalb","dann","zuerst"]},
+  {s:"Er arbeitet, ___ ich mich ausruhe.",a:"während",o:["während","trotzdem","danach","zuerst"]},
+  {s:"___ ich Feierabend habe, gehe ich noch einkaufen.",a:"Bevor",o:["Bevor","Deshalb","Dann","Zuerst"]},
+  {s:"___ sie duscht, klingelt das Telefon.",a:"Während",o:["Während","Trotzdem","Deshalb","Zuerst"]},
+  {s:"___ ich das Buch gelesen habe, schlafe ich ein.",a:"Nachdem",o:["Nachdem","Dann","Danach","Trotzdem"]}
  ],
  tiles:[["Bevor ich arbeite frühstücke ich","قبل ما أشتغل بفطر"],["Nachdem ich geduscht habe gehe ich raus","بعد ما استحميت بخرج"],["Während ich koche hört sie Musik","بينما أنا بطخ هي بتسمع"],["Ich habe um sechs Feierabend","بخلص شغل الساعة ستة"]],
  qs:[
@@ -1309,10 +1309,10 @@ const UNITS = [
  phrases:[["Meiner Meinung nach ist das richtig.","في رأيي ده صح."],["Da stimme ich dir zu.","أنا موافقك."],["Das stimmt, aber es ist teuer.","ده صح، بس غالي."],["Das sehe ich anders.","أنا شايف غير كده."],["Einerseits ja, andererseits nein.","من ناحية أيوة، ومن ناحية تانية لأ."],["Ehrlich gesagt habe ich Bedenken.","بصراحة عندي تحفظ."]],
  gaps:[
   {s:"___ ist das eine gute Idee.",a:"Meiner Meinung nach",o:["Meiner Meinung nach","Nach meiner Meinung","Meine Meinung nach","Meiner Meinung ist"]},
-  {s:"Ich finde, ___ das nicht stimmt.",a:"dass",o:["dass","das","weil","ob"]},
+  {s:"Ich finde, ___ das nicht stimmt.",a:"dass",o:["dass","das","dann","ob"]},
   {s:"Da ___ ich dir zu.",a:"stimme",o:["stimme","stimmst","stimmen","gestimmt"]},
-  {s:"___ bin ich anderer Meinung.",a:"Da",o:["Da","Das","Dann","Weil"]},
-  {s:"Einerseits ist es teuer, ___ ist es gut.",a:"andererseits",o:["andererseits","einerseits","trotzdem","deshalb"]},
+  {s:"___ bin ich anderer Meinung.",a:"Da",o:["Da","Das","Desto","Weil"]},
+  {s:"Einerseits ist es teuer, ___ ist es gut.",a:"andererseits",o:["andererseits","einerseits","damit","weil"]},
   {s:"Das ___ ich anders.",a:"sehe",o:["sehe","siehst","sehen","gesehen"]},
   {s:"___ gesagt, ich bin nicht sicher.",a:"Ehrlich",o:["Ehrlich","Ehrliche","Ehrlichen","Ehrlichkeit"]}
  ],
@@ -1351,9 +1351,9 @@ const UNITS = [
  gaps:[
   {s:"Das ist das Auto ___ Vaters.",a:"meines",o:["meines","meinem","mein","meinen"]},
   {s:"Das ist die Tasche ___ Mutter.",a:"meiner",o:["meiner","meine","meinen","meinem"]},
-  {s:"___ des Regens bleiben wir zu Hause.",a:"Wegen",o:["Wegen","Trotz","Während","Damit"]},
-  {s:"___ des Stresses arbeitet sie weiter.",a:"Trotz",o:["Trotz","Wegen","Während","Ohne"]},
-  {s:"___ der Pause trinke ich Kaffee.",a:"Während",o:["Während","Wegen","Trotz","Für"]},
+  {s:"___ des Regens bleiben wir zu Hause.",a:"Wegen",o:["Wegen","Mit","Für","Ohne"]},
+  {s:"___ des Stresses arbeitet sie weiter.",a:"Trotz",o:["Trotz","Mit","Ohne","Für"]},
+  {s:"___ der Pause trinke ich Kaffee.",a:"Während",o:["Während","Ohne","Mit","Für"]},
   {s:"Die Spielsachen ___ Kinder liegen hier.",a:"der",o:["der","den","die","dem"]},
   {s:"Das ist die Rezeption ___ Hotels.",a:"des",o:["des","dem","der","den"]}
  ],
