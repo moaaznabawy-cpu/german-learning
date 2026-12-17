@@ -1057,6 +1057,46 @@ const UNITS = [
  ]}
 },
 {
+ id:"b1-7", lvl:"B1", t:"رغم إن / ومع ذلك", de:"obwohl & trotzdem",
+ intro:`<p><b><span class="de">obwohl</span> = رغم إن.</b> دي أداة وصل، فالفعل بيروح <b>آخر</b> الجملة: <span class="de">Obwohl es regnet, gehe ich raus.</span> (رغم إنها بتمطر، أنا خارج.)</p>
+ <p><b><span class="de">trotzdem</span> = ومع ذلك / برضه.</b> دي مش أداة وصل، دي ظرف، والفعل بييجي <b>بعديها على طول</b>: <span class="de">Es regnet. Trotzdem gehe ich raus.</span></p>
+ <table>
+ <tr><td><span class="de">Obwohl es regnet,</span></td><td><span class="de"><b>gehe</b> ich raus.</span></td></tr>
+ <tr><td><span class="de">Es regnet.</span></td><td><span class="de"><b>Trotzdem gehe</b> ich raus.</span></td></tr>
+ <tr><td><span class="de">Ich bin müde.</span></td><td><span class="de"><b>Trotzdem arbeite</b> ich weiter.</span></td></tr></table>
+ <div class="note"><b>الغلطة الشهيرة:</b> متجمعهمش في جملة واحدة. <span class="de">Obwohl es regnet, trotzdem gehe ich raus.</span> غلط. واحدة منهم بس.</div>
+ <div class="note">وفي نسخة أرقى شوية: <span class="de">trotz</span> + اسم (رغم + اسم): <span class="de">Trotz des Regens gehe ich raus.</span></div>`,
+ ex:{de:"Obwohl ich müde bin, arbeite ich weiter.",ar:"رغم إني تعبان، بكمّل شغل."},
+ words:[W("obwohl","رغم إن"),W("trotzdem","ومع ذلك (برضه)"),W("trotz","رغم (بعدها اسم)"),W("dennoch","بالرغم من كده"),W("Schuld","الغلط (الذنب)","die"),W("Ausrede","العُذر (حجة)","die"),W("Missverständnis","سوء الفهم","das"),W("Stau","الزحمة","der"),W("Verspätung","التأخير (الوصول متأخر)","die"),W("sich verspäten","يتأخر"),W("absagen","يلغي (ميعاد)"),W("Absage","الإلغاء (إلغاء ميعاد)","die"),W("ärgerlich","مضايق (حاجة تزعّل)"),W("geduldig","صبور"),W("Geduld","الصبر","die"),W("anstrengend","مرهق"),W("ehrlich","صريح (بصراحة)"),W("sich entschuldigen","يعتذر"),W("lieber","يفضّل (أحبّ)"),W("nass","مبلول"),W("Streit","الخناقة","der")],
+ phrases:[["Obwohl es regnet, gehe ich raus.","رغم إنها بتمطر، أنا خارج."],["Ich bin müde. Trotzdem arbeite ich weiter.","أنا تعبان. ومع ذلك بكمّل شغل."],["Er hat den Termin abgesagt.","هو لغى الميعاد."],["Es gab einen Stau, deshalb bin ich zu spät.","كان في زحمة، عشان كده أنا متأخر."],["Sie hat viel Geduld.","هي عندها صبر كتير."],["Trotz des Regens gehe ich raus.","رغم المطر، أنا خارج."]],
+ gaps:[
+  {s:"___ es regnet, gehe ich raus.",a:"Obwohl",o:["Obwohl","Trotzdem","Weil","Dass"]},
+  {s:"Es regnet. ___ gehe ich raus.",a:"Trotzdem",o:["Trotzdem","Obwohl","Weil","Dass"]},
+  {s:"Ich gehe raus, ___ es regnet.",a:"obwohl",o:["obwohl","trotzdem","weil","dass"]},
+  {s:"Ich bin müde. ___ arbeite ich weiter.",a:"Trotzdem",o:["Trotzdem","Obwohl","Damit","Weil"]},
+  {s:"___ ich müde bin, arbeite ich weiter.",a:"Obwohl",o:["Obwohl","Trotzdem","Deshalb","Dann"]},
+  {s:"Er kommt pünktlich, ___ er den Bus verpasst hat.",a:"obwohl",o:["obwohl","trotzdem","denn","damit"]},
+  {s:"Sie hat den Termin ___. (absagen, Perfekt)",a:"abgesagt",o:["abgesagt","absagt","absagte","absagen"]}
+ ],
+ tiles:[["Obwohl es regnet gehe ich raus","رغم إنها بتمطر أنا خارج"],["Ich bin müde trotzdem arbeite ich","أنا تعبان ومع ذلك بشتغل"],["Er hat den Termin abgesagt","هو لغى الميعاد"],["Sie hat keine Geduld mehr","هي مبقاش عندها صبر"]],
+ qs:[
+  {q:"«رغم إن» بالألماني إيه؟",o:["obwohl","trotzdem","denn","damit"],a:0},
+  {q:"في جملة فيها <span class='de'>obwohl</span> الفعل بيروح فين؟",o:["آخر الجملة","بعد obwohl على طول","أول الجملة","بعد الفاعل على طول"],a:0},
+  {q:"إيه معنى <span class='de'>trotzdem</span>؟",o:["ومع ذلك (برضه)","رغم إن","عشان كده","بعد كده"],a:0},
+  {q:"أي جملة صح؟",o:["Obwohl es regnet, gehe ich raus.","Obwohl es regnet, ich gehe raus.","Trotzdem es regnet, gehe ich raus.","Obwohl regnet es, gehe ich raus."],a:0},
+  {q:"إزاي تقول «أنا تعبان، ومع ذلك هكمّل»؟",o:["Ich bin müde. Trotzdem mache ich weiter.","Ich bin müde. Trotzdem ich mache weiter.","Obwohl ich müde bin, trotzdem mache ich weiter.","Ich bin müde, obwohl mache ich weiter."],a:0},
+  {q:"إيه معنى الكلمة <span class='de'>die Geduld</span>؟",o:["الصبر","الزحمة","الخناقة","العُذر"],a:0},
+  {q:"كلمة «الخناقة» بالألماني؟",o:["der Streit","die Geduld","die Absage","der Stau"],a:0}
+ ],
+ dlg:{title:"في الشغل: اتأخرت تاني",turns:[
+  {o:"Du bist schon wieder zu spät. Was ist passiert?",oa:"إنت اتأخرت تاني. إيه اللي حصل؟",me:["Es gab einen Stau, obwohl ich früh losgefahren bin.","Es gab einen Stau, trotzdem ich früh losgefahren bin.","Ich bin Stau, obwohl früh.","Es gab obwohl einen Stau."]},
+  {o:"Das ist die dritte Absage diese Woche.",oa:"ده تالت إلغاء الأسبوع ده.",me:["Ich weiß. Trotzdem gebe ich mein Bestes.","Ich weiß. Trotzdem ich gebe mein Bestes.","Obwohl ich weiß. Trotzdem gebe ich.","Ich weiß nicht, obwohl."]},
+  {o:"Wir brauchen eine Lösung. Hast du eine Idee?",oa:"محتاجين حل. عندك فكرة؟",me:["Ja, obwohl es schwer ist, versuche ich es.","Ja, obwohl es schwer ist, ich versuche es.","Ja, trotzdem es schwer ist, versuche ich es.","Ja, es ist obwohl schwer, ich versuche."]},
+  {o:"Gut. Dann versuchen wir es so.",oa:"تمام. نجرب كده.",me:["Danke für die Geduld.","Danke für die Stau.","Ich bin die Geduld.","Danke obwohl."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2351,7 +2391,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 7 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 16 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -2606,7 +2646,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 7 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 16 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
