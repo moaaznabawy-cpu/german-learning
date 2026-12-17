@@ -1060,10 +1060,9 @@ const UNITS = [
  id:"b1-7", lvl:"B1", t:"رغم إن / ومع ذلك", de:"obwohl & trotzdem",
  intro:`<p><b><span class="de">obwohl</span> = رغم إن.</b> دي أداة وصل، فالفعل بيروح <b>آخر</b> الجملة: <span class="de">Obwohl es regnet, gehe ich raus.</span> (رغم إنها بتمطر، أنا خارج.)</p>
  <p><b><span class="de">trotzdem</span> = ومع ذلك / برضه.</b> دي مش أداة وصل، دي ظرف، والفعل بييجي <b>بعديها على طول</b>: <span class="de">Es regnet. Trotzdem gehe ich raus.</span></p>
- <table>
- <tr><td><span class="de">Obwohl es regnet,</span></td><td><span class="de"><b>gehe</b> ich raus.</span></td></tr>
- <tr><td><span class="de">Es regnet.</span></td><td><span class="de"><b>Trotzdem gehe</b> ich raus.</span></td></tr>
- <tr><td><span class="de">Ich bin müde.</span></td><td><span class="de"><b>Trotzdem arbeite</b> ich weiter.</span></td></tr></table>
+ <p><span class="de"><b>Obwohl</b> es regnet, gehe ich raus.</span></p>
+ <p><span class="de">Es regnet. <b>Trotzdem</b> gehe ich raus.</span></p>
+ <p><span class="de">Ich bin müde. <b>Trotzdem</b> arbeite ich weiter.</span></p>
  <div class="note"><b>الغلطة الشهيرة:</b> متجمعهمش في جملة واحدة. <span class="de">Obwohl es regnet, trotzdem gehe ich raus.</span> غلط. واحدة منهم بس.</div>
  <div class="note">وفي نسخة أرقى شوية: <span class="de">trotz</span> + اسم (رغم + اسم): <span class="de">Trotz des Regens gehe ich raus.</span></div>`,
  ex:{de:"Obwohl ich müde bin, arbeite ich weiter.",ar:"رغم إني تعبان، بكمّل شغل."},
@@ -1100,10 +1099,9 @@ const UNITS = [
  id:"b1-8", lvl:"B1", t:"عشان / لكي (الغرض)", de:"damit & um … zu",
  intro:`<p><b><span class="de">um … zu</span> = عشان + مصدر.</b> بنستخدمها لما <b>الفاعل واحد</b> في الجملتين: <span class="de">Ich lerne Deutsch, um in Deutschland zu arbeiten.</span> (بتعلم ألماني عشان أشتغل في ألمانيا — أنا اللي بتعلم وأنا اللي هشتغل.)</p>
  <p><b><span class="de">damit</span> = عشان / لكي + جملة كاملة.</b> بنستخدمها لما <b>الفاعل مختلف</b>: <span class="de">Ich spreche langsam, damit du mich verstehst.</span> (بتكلم ببطء عشان إنت تفهمني — أنا بتكلم وإنت اللي بتفهم.)</p>
- <table>
- <tr><td><span class="de">Ich lerne Deutsch,</span></td><td><span class="de"><b>um</b> in Deutschland <b>zu</b> arbeiten.</span></td></tr>
- <tr><td><span class="de">Ich spreche langsam,</span></td><td><span class="de"><b>damit</b> du mich verstehst.</span></td></tr>
- <tr><td><span class="de">Er schreibt alles auf,</span></td><td><span class="de"><b>damit</b> er nichts vergisst.</span></td></tr></table>
+ <p><span class="de">Ich stehe früh auf, <b>um</b> pünktlich zu sein.</span></p>
+ <p><span class="de">Sie macht einen Kurs, <b>um</b> ihren Wortschatz zu verbessern.</span></p>
+ <p><span class="de">Er schreibt alles auf, <b>damit</b> er nichts vergisst.</span></p>
  <div class="note"><b>القاعدة في سطر:</b> فاعل واحد → <span class="de">um … zu</span>. فاعل مختلف → <span class="de">damit</span> والفعل آخر الجملة. ومينفعش <span class="de">um</span> لو الفاعل مختلف، ومينفعش <span class="de">damit</span> + مصدر.</div>
  <div class="note">السؤال المقابل: <span class="de">Wozu?</span> (عشان إيه؟) أو <span class="de">Warum?</span> (ليه؟) — والجواب بيبدأ بـ<span class="de">um … zu</span> أو <span class="de">damit</span>.</div>`,
  ex:{de:"Ich lerne jeden Tag, um das Bewerbungsgespräch zu schaffen.",ar:"بتعلم كل يوم عشان أعدّي مقابلة الشغل."},
@@ -1255,6 +1253,45 @@ const UNITS = [
   {o:"Wann wird er abgeholt?",oa:"هيتاخد إمتى؟",me:["Er wird morgen abgeholt.","Er wird morgen abholen.","Er ist morgen abgeholt werden.","Er abholt morgen wird."]},
   {o:"Die Reparatur wird drei Tage dauern.",oa:"التصليح هياخد تلات أيام.",me:["Das ist okay. Die Arbeit wird trotzdem erledigt.","Das ist okay. Die Arbeit wird trotzdem erledigen.","Das ist okay. Die Arbeit erledigt wird trotzdem.","Das ist okay. Die Arbeit ist erledigt werden."]},
   {o:"Gut. Sie werden informiert.",oa:"تمام. هتتبلّغ.",me:["Danke, ich warte auf die Nachricht.","Danke, ich warte für die Nachricht.","Danke, ich bin die Nachricht.","Danke, ich habe gewartet die Nachricht."]}
+ ]}
+}
+,
+{
+ id:"b1-12", lvl:"B1", t:"قبل / بعد / بينما", de:"bevor, nachdem, während",
+ intro:`<p>تلات أدوات بترتّب الكلام بالوقت، وكلها بتبعت الفعل <b>آخر</b> الجملة: <span class="de">bevor</span> (قبل ما)، <span class="de">nachdem</span> (بعد ما)، <span class="de">während</span> (بينما).</p>
+ <p><span class="de"><b>Bevor</b> ich zur Arbeit gehe, frühstücke ich.</span></p>
+ <p><span class="de"><b>Nachdem</b> ich gefrühstückt habe, gehe ich zur Arbeit.</span></p>
+ <p><span class="de"><b>Während</b> ich koche, hört sie Musik.</span></p>
+ <div class="note"><b>الفرق المهم:</b> <span class="de">nachdem</span> بياخد <span class="de">Perfekt</span> دايمًا، لأن الحدث خلص قبل التاني: <span class="de">Nachdem ich gegessen <b>habe</b>, …</span>. أما <span class="de">bevor</span> و<span class="de">während</span> فبياخدوا المضارع عادي.</div>
+ <div class="note">ولو الجملة بتبدأ بالأداة، الفعل اللي بعدها بيروح الآخر، وبعدين الفعل التاني بييجي على طول: <span class="de">Bevor ich gehe, frühstücke ich.</span></div>`,
+ ex:{de:"Nachdem der Wecker geklingelt hat, frühstücke ich, bevor ich zur Arbeit gehe.",ar:"بعد ما المنبه يرن بفطر، قبل ما أروح الشغل."},
+ words:[W("frühstücken","يفطر"),W("duschen","يستحم"),W("dauern","ياخد وقت (يدوم)"),W("Alltag","اليومي (الحياة اليومية)","der"),W("Mittagspause","بريك الضهر","die"),W("Wecker","المنبه","der"),W("Uhrzeit","الوقت بالساعة","die"),W("Pünktlichkeit","الالتزام بالميعاد","die"),W("Tagesablauf","يومك بيمشي إزاي","der"),W("Gewohnheit","العادة","die"),W("rechtzeitig","في الميعاد (مش متأخر)"),W("verpassen den Bus","يفوّت الأتوبيس"),W("Erinnerung","تذكير","die"),W("Nachmittag","بعد الضهر","der"),W("Mittagessen","الغدا","das"),W("Abendessen","العشا","das"),W("aufwachen","يصحى (من النوم)"),W("einschlafen","ينام (يغرق في النوم)"),W("Schlaf","النوم","der"),W("sich ausruhen","ياخد بريك (يرتاح)")],
+ phrases:[["Bevor ich zur Arbeit gehe, frühstücke ich.","قبل ما أروح الشغل بفطر."],["Nachdem ich geduscht habe, gehe ich raus.","بعد ما استحميت بخرج."],["Während ich koche, hört sie Musik.","بينما أنا بطخ هي بتسمع مزيكا."],["Ich habe um sechs Feierabend.","بخلص شغل الساعة ستة."],["Der Wecker klingelt um sieben.","المنبه بيرن الساعة سبعة."],["Ich rufe dich in der Mittagspause an.","هكلمك في بريك الضهر."]],
+ gaps:[
+  {s:"___ ich zur Arbeit gehe, frühstücke ich.",a:"Bevor",o:["Bevor","Nachdem","Während","Damit"]},
+  {s:"___ ich gefrühstückt habe, gehe ich zur Arbeit.",a:"Nachdem",o:["Nachdem","Bevor","Während","Weil"]},
+  {s:"___ ich koche, hört sie Musik.",a:"Während",o:["Während","Nachdem","Bevor","Damit"]},
+  {s:"Ich räume die Küche auf, ___ ich schlafe.",a:"bevor",o:["bevor","nachdem","während","damit"]},
+  {s:"Er arbeitet, ___ ich mich ausruhe.",a:"während",o:["während","bevor","nachdem","damit"]},
+  {s:"___ ich Feierabend habe, gehe ich noch einkaufen.",a:"Bevor",o:["Bevor","Nachdem","Während","Damit"]},
+  {s:"___ sie duscht, klingelt das Telefon.",a:"Während",o:["Während","Nachdem","Bevor","Weil"]},
+  {s:"___ ich das Buch gelesen habe, schlafe ich ein.",a:"Nachdem",o:["Nachdem","Bevor","Während","Damit"]}
+ ],
+ tiles:[["Bevor ich arbeite frühstücke ich","قبل ما أشتغل بفطر"],["Nachdem ich geduscht habe gehe ich raus","بعد ما استحميت بخرج"],["Während ich koche hört sie Musik","بينما أنا بطخ هي بتسمع"],["Ich habe um sechs Feierabend","بخلص شغل الساعة ستة"]],
+ qs:[
+  {q:"بعد <span class='de'>nachdem</span> الفعل بيبقى في أي زمن؟",o:["Perfekt","Präsens","Präteritum","Futur"],a:0},
+  {q:"أي أداة معناها «قبل ما»؟",o:["bevor","nachdem","während","damit"],a:0},
+  {q:"«بينما أنا بطخ، هي بتسمع مزيكا» بالألماني؟",o:["Während ich koche, hört sie Musik.","Während ich koche, sie hört Musik.","Nachdem ich koche, hört sie Musik.","Bevor ich koche, hört sie Musik."],a:0},
+  {q:"الفعل بعد <span class='de'>bevor</span> بيروح فين؟",o:["آخر الجملة","أول الجملة","المكان التاني","بعد الفاعل على طول"],a:0},
+  {q:"إيه معنى <span class='de'>der Feierabend</span>؟",o:["آخر الشغل","بريك الضهر","المنبه","العادة"],a:0},
+  {q:"كلمة «في الميعاد (مش متأخر)» بالألماني؟",o:["rechtzeitig","dauern","verpassen","frühstücken"],a:0},
+  {q:"أي جملة صح؟",o:["Nachdem ich gegessen habe, gehe ich raus.","Nachdem ich esse, gehe ich raus.","Nachdem ich gegessen habe, ich gehe raus.","Nachdem esse ich, gehe ich raus."],a:0}
+ ],
+ dlg:{title:"يومك بيمشي إزاي؟",turns:[
+  {o:"Wann stehst du morgens auf?",oa:"بتصحى الصبح إمتى؟",me:["Nachdem der Wecker geklingelt hat, stehe ich auf.","Nachdem der Wecker klingelt, stehe ich auf.","Nachdem klingelt der Wecker, stehe ich auf.","Bevor der Wecker geklingelt hat, stehe ich auf."]},
+  {o:"Frühstückst du vor der Arbeit?",oa:"بتفطر قبل الشغل؟",me:["Ja, bevor ich zur Arbeit gehe, frühstücke ich.","Ja, bevor ich frühstücke, gehe zur Arbeit ich.","Ja, nachdem ich zur Arbeit gehe, frühstücke ich.","Ja, während ich zur Arbeit gehe, frühstücke ich."]},
+  {o:"Und was machst du nach der Arbeit?",oa:"وبتعمل إيه بعد الشغل؟",me:["Nachdem ich Feierabend gemacht habe, gehe ich ins Fitnessstudio.","Nachdem ich Feierabend habe, ich gehe ins Fitnessstudio.","Bevor ich Feierabend gemacht habe, gehe ich ins Fitnessstudio.","Während ich Feierabend habe, ich gehe ins Studio."]},
+  {o:"Nimmst du dir Zeit zum Ausruhen?",oa:"بتاخد وقت ترتاح فيه؟",me:["Ja, während ich Musik höre, ruhe ich mich aus.","Ja, während ich Musik höre, ich ruhe mich aus.","Ja, nachdem ich Musik höre, ruhe ich mich aus.","Ja, bevor höre ich Musik, ruhe mich aus."]}
  ]}
 }
 ,
@@ -2553,7 +2590,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 20 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 23 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -2589,7 +2626,7 @@ function showQ(){
   if(Q.i>=Q.list.length){return endQuiz()}
   const e=Q.list[Q.i]; let h=head(Q.title,Q.back)+`<main><div class="prog"><i style="width:${Math.round(Q.i/Q.list.length*100)}%"></i></div>`;
   if(e.type==="tiles"){
-    h+=`<div class="prompt">${e.prompt}</div><div class="tiles ans" id="ans"></div><div class="tiles" id="pool">${e.tiles.map((t,i)=>`<button class="tile" data-i="${i}">${esc(t)}</button>`).join("")}</div><div id="fb"></div><button class="btn" id="chk">تحقق</button></main>`;
+    h+=`<div class="prompt">${e.prompt}</div><div class="mut">فيه كلمتين زيادة مش هتستخدمهم — رتّب الكلمات اللي بتبني الجملة بس.</div><div class="tiles ans" id="ans"></div><div class="tiles" id="pool">${e.tiles.map((t,i)=>`<button class="tile" data-i="${i}">${esc(t)}</button>`).join("")}</div><div id="fb"></div><button class="btn" id="chk">تحقق</button></main>`;
     app.innerHTML=h; const ans=[]; const render=()=>{$("#ans").innerHTML=ans.map((i,k)=>`<button class="tile" data-k="${k}">${esc(e.tiles[i])}</button>`).join("");$("#pool").querySelectorAll(".tile").forEach(b=>b.style.visibility=ans.includes(+b.dataset.i)?"hidden":"visible")};
     $("#pool").onclick=ev=>{const b=ev.target.closest(".tile");if(!b)return;ans.push(+b.dataset.i);render()};
     $("#ans").onclick=ev=>{const b=ev.target.closest(".tile");if(!b)return;ans.splice(+b.dataset.k,1);render()};
@@ -2808,7 +2845,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 20 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 23 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
