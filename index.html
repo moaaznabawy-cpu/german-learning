@@ -1296,6 +1296,86 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-13", lvl:"B1", t:"إبداء الرأي: أوافق / أعترض", de:"Die eigene Meinung sagen",
+ intro:`<p>عشان تقول رأيك مش محتاج جمل معقدة، محتاج تلات حاجات: مقدمة رأي، موافقة، واعتراض.</p>
+ <p><span class="de"><b>Meiner Meinung nach</b> ist das richtig.</span> (في رأيي ده صح — وبعدها الفعل على طول في المكان التاني.)</p>
+ <p><span class="de">Ich finde, <b>dass</b> das nicht stimmt.</span> (أنا شايف إن ده مش صح — وبعد dass الفعل بيروح الآخر.)</p>
+ <p><span class="de"><b>Da stimme ich dir zu.</b></span> (أنا موافقك.) و<span class="de"><b>Das stimmt.</b></span> (ده صح.)</p>
+ <p><span class="de"><b>Das sehe ich anders.</b></span> (أنا شايف غير كده.) و<span class="de"><b>Da bin ich anderer Meinung.</b></span> (أنا رأيي غير كده.)</p>
+ <div class="note"><b>مهم:</b> <span class="de">meiner Meinung nach</span> جواها <span class="de">Dativ</span> (meiner)، والتعبير ثابت كده ومش بنقول <span class="de">nach meiner Meinung</span> في أول الجملة.</div>
+ <div class="note">ولو عايز رأيك يبان متوازن: <span class="de"><b>Einerseits</b> ist es teuer, <b>andererseits</b> ist es gut.</span> (من ناحية غالي، ومن ناحية تانية حلو.)</div>`,
+ ex:{de:"Meiner Meinung nach ist Homeoffice gut, andererseits braucht man den Kontakt im Büro.",ar:"في رأيي الشغل من البيت حلو، ومن ناحية تانية الإنسان محتاج تواصل في المكتب."},
+ words:[W("Ansicht","الوجهة (رأي)","die"),W("widersprechen","يعارض"),W("Widerspruch","الاعتراض (معارضة)","der"),W("Das stimmt","ده صح"),W("Ich finde","أنا شايف إن"),W("einerseits","من ناحية"),W("andererseits","من ناحية تانية"),W("übrigens","بالمناسبة"),W("ehrlich gesagt","بصراحة"),W("meiner Meinung nach","في رأيي"),W("Diskussion","المناقشة","die"),W("Argument","الحجة","das"),W("Unterschied","الفرق","der"),W("ähnlich","زي بعض"),W("ziemlich","إلى حد كبير"),W("zweifeln","يشك"),W("Standpunkt","الموقف (وجهة النظر)","der"),W("Zustimmung","الموافقة","die"),W("überzeugen","يقنع"),W("Bedenken","التحفظ (قلق)","das")],
+ phrases:[["Meiner Meinung nach ist das richtig.","في رأيي ده صح."],["Da stimme ich dir zu.","أنا موافقك."],["Das stimmt, aber es ist teuer.","ده صح، بس غالي."],["Das sehe ich anders.","أنا شايف غير كده."],["Einerseits ja, andererseits nein.","من ناحية أيوة، ومن ناحية تانية لأ."],["Ehrlich gesagt habe ich Bedenken.","بصراحة عندي تحفظ."]],
+ gaps:[
+  {s:"___ ist das eine gute Idee.",a:"Meiner Meinung nach",o:["Meiner Meinung nach","Nach meiner Meinung","Meine Meinung nach","Meiner Meinung ist"]},
+  {s:"Ich finde, ___ das nicht stimmt.",a:"dass",o:["dass","das","weil","ob"]},
+  {s:"Da ___ ich dir zu.",a:"stimme",o:["stimme","stimmst","stimmen","gestimmt"]},
+  {s:"___ bin ich anderer Meinung.",a:"Da",o:["Da","Das","Dann","Weil"]},
+  {s:"Einerseits ist es teuer, ___ ist es gut.",a:"andererseits",o:["andererseits","einerseits","trotzdem","deshalb"]},
+  {s:"Das ___ ich anders.",a:"sehe",o:["sehe","siehst","sehen","gesehen"]},
+  {s:"___ gesagt, ich bin nicht sicher.",a:"Ehrlich",o:["Ehrlich","Ehrliche","Ehrlichen","Ehrlichkeit"]}
+ ],
+ tiles:[["Meiner Meinung nach ist das richtig","في رأيي ده صح"],["Da stimme ich dir zu","أنا موافقك"],["Das sehe ich anders","أنا شايف غير كده"],["Einerseits ja andererseits nein","من ناحية أيوة ومن ناحية لأ"]],
+ qs:[
+  {q:"«في رأيي» بالألماني؟",o:["Meiner Meinung nach","Nach meiner Meinung","Meine Meinung nach","In meiner Meinung"],a:0},
+  {q:"بعد <span class='de'>meiner Meinung nach</span> الفعل بييجي فين؟",o:["المكان التاني على طول","آخر الجملة","أول الجملة","قبل الفاعل بس"],a:0},
+  {q:"«أنا موافقك» بالألماني؟",o:["Da stimme ich dir zu.","Da stimme ich dir an.","Ich bin dein Meinung.","Ich stimme dir nicht."],a:0},
+  {q:"«أنا شايف غير كده»؟",o:["Das sehe ich anders.","Das sehe ich andere.","Ich sehe nicht gleich.","Das ist anders ich."],a:0},
+  {q:"إيه معنى <span class='de'>der Widerspruch</span>؟",o:["الاعتراض (معارضة)","الموافقة","الحجة","المناقشة"],a:0},
+  {q:"<span class='de'>einerseits … andererseits</span> بتستخدم امتى؟",o:["لما تعرض ناحيتين للحاجة","لما توافق بس","لما تعترض بس","لما تسأل سؤال"],a:0},
+  {q:"أي جملة صح؟",o:["Ich finde, dass das nicht stimmt.","Ich finde, dass das stimmt nicht.","Ich finde, das nicht stimmt.","Ich finde dass nicht stimmt das."],a:0}
+ ],
+ dlg:{title:"مناقشة الشغل من البيت",turns:[
+  {o:"Was hältst du von Homeoffice?",oa:"إيه رأيك في الشغل من البيت؟",me:["Meiner Meinung nach ist das eine gute Idee.","Nach meiner Meinung ist das gut Idee.","Meine Meinung nach das ist gut.","Ich bin Meinung gute Idee."]},
+  {o:"Ich finde, dass man im Büro besser arbeitet.",oa:"أنا شايف إن الشغل في المكتب أحسن.",me:["Das sehe ich anders. Zu Hause bin ich ruhiger.","Das sehe ich andere. Zu Hause ich ruhiger bin.","Ich sehe nicht. Zu Hause ruhig.","Das ist anders, ich bin ruhig zu Hause nicht."]},
+  {o:"Aber der Kontakt mit den Kollegen fehlt.",oa:"بس التواصل مع الزمايل ناقص.",me:["Da stimme ich dir zu. Einerseits ja, andererseits nein.","Da stimme ich dir an. Einerseits ja.","Ich stimme nicht. Aber ja.","Das stimmt nicht, ich bin einverstanden."]},
+  {o:"Also ein Kompromiss: zwei Tage im Büro?",oa:"يبقى حل وسط: يومين في المكتب؟",me:["Ehrlich gesagt habe ich Bedenken, aber ich probiere es.","Ehrlich gesagt ich habe Bedenken, aber probiere.","Ehrliche gesagt Bedenken ich habe.","Ich habe ehrlich gesagt nicht probiere."]}
+ ]}
+}
+,
+{
+ id:"b1-14", lvl:"B1", t:"الملكية وحروف الجر معاها", de:"Genitiv: Besitz und wegen / trotz / während",
+ intro:`<p><b>الـGenitiv</b> بيقول إن حاجة تبع حاجة (ملكية أو علاقة): <span class="de">das Auto <b>meines Vaters</b></span> (عربية والدي).</p>
+ <p>التصريف: المذكر والمحايد بياخدوا <span class="de">-es</span> أو <span class="de">-s</span> (<span class="de">des Vaters، des Kindes</span>)، والمؤنث والجمع بياخدوا <span class="de">-er</span> (<span class="de">der Mutter، der Kinder</span>).</p>
+ <p>وتلات حروف جر بتيجي مع الـGenitiv في الكلام الرسمي: <span class="de">wegen</span> (بسبب) و<span class="de">trotz</span> (رغم) و<span class="de">während</span> (خلال).</p>
+ <p><span class="de">Das ist das Auto meines Vaters.</span></p>
+ <p><span class="de">Das ist die Tasche meiner Mutter.</span></p>
+ <p><span class="de">Wegen des Regens bleiben wir zu Hause.</span></p>
+ <p><span class="de">Trotz des Stresses arbeitet sie weiter.</span></p>
+ <p><span class="de">Während der Pause trinke ich Kaffee.</span></p>
+ <div class="note"><b>خد بالك:</b> في الكلام السريع ساعات بتسمع <span class="de">wegen dem Regen</span> بالـDativ، لكن الصح في الكتابة والامتحان <span class="de">wegen des Regens</span>.</div>`,
+ ex:{de:"Wegen des Regens bleiben wir zu Hause, trotz des Stresses arbeite ich weiter.",ar:"بسبب المطر قاعدين في البيت، ورغم الضغط بكمّل شغل."},
+ words:[W("Besitz","الملكية","der"),W("Eigentümer","المالك","der"),W("Mieter","المستأجر","der"),W("wegen","بسبب"),W("Besitzer","صاحب الحاجة","der"),W("Eigentumswohnung","شقة تمليك","die"),W("Kopie","النسخة","die"),W("Original","الأصل","das"),W("Behörde","المصلحة الحكومية","die"),W("Gebühr","الرسم (فلوس)","die"),W("Kündigung","إلغاء العقد","die"),W("Kaution","التأمين (وديعة)","die"),W("Mietvertrag","عقد الإيجار","der"),W("Vollmacht","التوكيل","die"),W("Bescheinigung","الشهادة (ورقة رسمية)","die"),W("Ummeldung","تغيير العنوان","die"),W("Erbe","الميراث","das"),W("Personalausweis","البطاقة الشخصية","der")],
+ phrases:[["Das ist das Auto meines Vaters.","دي عربية والدي."],["Das ist die Tasche meiner Mutter.","دي شنطة والدتي."],["Wegen des Regens bleiben wir zu Hause.","بسبب المطر قاعدين في البيت."],["Trotz des Stresses arbeitet sie weiter.","رغم الضغط هي بتكمّل شغل."],["Während der Pause trinke ich Kaffee.","خلال البريك بشرب قهوة."],["Ich brauche eine Kopie des Vertrags.","محتاج نسخة من العقد."]],
+ gaps:[
+  {s:"Das ist das Auto ___ Vaters.",a:"meines",o:["meines","meinem","mein","meinen"]},
+  {s:"Das ist die Tasche ___ Mutter.",a:"meiner",o:["meiner","meine","meinen","meinem"]},
+  {s:"___ des Regens bleiben wir zu Hause.",a:"Wegen",o:["Wegen","Trotz","Während","Damit"]},
+  {s:"___ des Stresses arbeitet sie weiter.",a:"Trotz",o:["Trotz","Wegen","Während","Ohne"]},
+  {s:"___ der Pause trinke ich Kaffee.",a:"Während",o:["Während","Wegen","Trotz","Für"]},
+  {s:"Die Spielsachen ___ Kinder liegen hier.",a:"der",o:["der","den","die","dem"]},
+  {s:"Das ist die Rezeption ___ Hotels.",a:"des",o:["des","dem","der","den"]}
+ ],
+ tiles:[["Das ist das Auto meines Vaters","دي عربية والدي"],["Wegen des Regens bleiben wir zu Hause","بسبب المطر قاعدين في البيت"],["Trotz des Stresses arbeitet sie weiter","رغم الضغط هي بتكمل شغل"],["Ich brauche eine Kopie des Vertrags","محتاج نسخة من العقد"]],
+ qs:[
+  {q:"«عربية والدي» بالألماني؟",o:["das Auto meines Vaters","das Auto meinem Vater","das Auto mein Vater","das Auto meinen Vater"],a:0},
+  {q:"المؤنث في الـGenitiv بياخد إيه؟",o:["-er (der Mutter)","-es (des Mutter)","-s (der Mutters)","من غير تغيير"],a:0},
+  {q:"<span class='de'>wegen</span> معناها إيه؟",o:["بسبب","رغم","خلال","بدون"],a:0},
+  {q:"أي حرف جر معاه Genitiv بمعنى «خلال»؟",o:["während","wegen","trotz","für"],a:0},
+  {q:"أي جملة صح؟",o:["Wegen des Regens bleiben wir zu Hause.","Wegen dem Regen bleiben wir zu Hause.","Wegen der Regen bleiben wir zu Hause.","Wegen den Regen bleiben wir zu Hause."],a:0},
+  {q:"إيه معنى <span class='de'>die Kaution</span>؟",o:["التأمين (وديعة)","الإيجار","العقد","الرسم"],a:0},
+  {q:"كلمة «عقد الإيجار» بالألماني؟",o:["der Mietvertrag","die Kündigung","die Ummeldung","der Personalausweis"],a:0}
+ ],
+ dlg:{title:"في مكتب الإيجار",turns:[
+  {o:"Guten Tag, wie kann ich helfen?",oa:"يوم سعيد، أساعدك في إيه؟",me:["Guten Tag. Ich brauche eine Kopie des Mietvertrags.","Guten Tag. Ich brauche eine Kopie dem Mietvertrag.","Guten Tag. Ich brauche Kopie von Mietvertrag der.","Guten Tag. Ich brauche eine Kopie mein Mietvertrag."]},
+  {o:"Haben Sie den Personalausweis dabei?",oa:"معاك البطاقة الشخصية؟",me:["Ja, hier ist der Ausweis. Wegen der Kaution habe ich eine Frage.","Ja, hier ist Ausweis. Wegen die Kaution ich frage.","Ja. Kaution wegen habe ich Frage.","Ja, hier der Ausweis wegen Frage Kaution."]},
+  {o:"Die Kaution beträgt zwei Monatsmieten.",oa:"التأمين بيساوي إيجار شهرين.",me:["Trotz der Kaution möchte ich die Wohnung nehmen.","Trotz die Kaution ich möchte Wohnung nehmen.","Trotz der Kaution möchte ich nehmen die Wohnung nicht.","Wegen der Kaution trotz möchte ich die Wohnung."]},
+  {o:"Gut. Dann unterschreiben Sie hier.",oa:"تمام. امضي هنا.",me:["Während der Unterschrift lese ich den Vertrag noch einmal.","Während der Unterschrift ich lese den Vertrag.","Während die Unterschrift lese ich Vertrag.","Während Unterschrift der lese ich noch."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2590,7 +2670,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 23 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 25 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -2845,7 +2925,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 23 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 25 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
