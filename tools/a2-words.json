@@ -2,7 +2,7 @@
   "source": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf",
   "list": "Alphabetischer Wortschatz, main entries. Extracted from the PDF's headword columns (left and right column, entries at the column margin, verb forms on the following lines folded into the headword). Word groups (numbers, countries, professions, exam instruction words) are a separate section and are not in this file.",
   "retrieved": "2026-12-14",
-  "count": 1131,
+  "count": 1107,
   "words": [
     "Apparat",
     "arbeiten",
@@ -1111,5 +1111,6 @@
     "fahren",
     "zusammen",
     "zwischen"
-  ]
+  ],
+  "repairs": "40 broken entries from the PDF extraction were repaired or removed; see tools/a2-list-repairs.md"
 }
