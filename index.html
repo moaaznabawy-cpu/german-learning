@@ -1719,6 +1719,44 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-24", lvl:"B1", t:"المبني للمجهول في الماضي (اتبنى / اتعمل)", de:"Passiv: Vergangenheit",
+ intro:`<p>في b1-11 اتعلمت <span class="de">Das wird gemacht</span> (بيتعمل)، وفي b1-18 اتعلمت <span class="de">Das muss gemacht werden</span> (لازم يتعمل). فاضل الماضي:</p>
+ <p><b>الماضي البسيط:</b> <span class="de">werden → wurde</span> + التصريف التالت: <span class="de">Die Brücke wurde 1990 gebaut.</span> (الكوبري اتبنى سنة ١٩٩٠.)</p>
+ <p><b>الماضي القريب:</b> <span class="de">ist</span> + التصريف التالت + <span class="de">worden</span>: <span class="de">Das Haus ist letztes Jahr renoviert worden.</span> (البيت اتعمل له تجديد السنة اللي فاتت.)</p>
+ <p>خد بالك: في الماضي القريب بنقول <span class="de">worden</span> مش <span class="de">geworden</span>.</p>
+ <p>والفاعل اللي عمل الحاجة بيتشال، ولو مهم بنحطه بـ<span class="de">von</span>: <span class="de">Das Denkmal wurde von einem Künstler gebaut.</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> ماضي بسيط = <span class="de">wurde</span> + Partizip II. ماضي قريب = <span class="de">ist</span> + Partizip II + <span class="de">worden</span>.</div>`,
+ ex:{de:"Die Brücke wurde 1990 gebaut.",ar:"الكوبري اتبنى سنة ١٩٩٠."},
+ words:[W("Architekt","المهندس المعماري","der","Architekten"),W("Gebäude","المبنى","das","Gebäude"),W("Umbau","التعديل في المبنى","der","Umbauten"),W("Eröffnung","الافتتاح","die","Eröffnungen"),W("Sanierung","التجديد الشامل","die","Sanierungen"),W("Denkmal","الأثر/التمثال التذكاري","das","Denkmäler"),W("Innenstadt","وسط البلد","die","Innenstädte"),W("Vorort","الضاحية","der","Vororte"),W("Grundstück","قطعة الأرض","das","Grundstücke"),W("Baujahr","سنة البناء","das","Baujahre"),W("Zuschauer","المتفرج","der","Zuschauer"),W("Besucher","الزائر","der","Besucher"),W("Restaurierung","الترميم","die","Restaurierungen"),W("Fassade","الواجهة","die","Fassaden"),W("Turm","البرج","der","Türme"),W("Abriss","الهدم","der","Abrisse")],
+ phrases:[["Die Brücke wurde 1990 gebaut.","الكوبري اتبنى سنة ١٩٩٠."],["Das Haus ist letztes Jahr renoviert worden.","البيت اتعمل له تجديد السنة اللي فاتت."],["Das Denkmal wurde von einem Künstler gebaut.","التمثال التذكاري بناه فنان."],["Die alte Schule wurde 2015 abgerissen.","المدرسة القديمة اتهدت سنة ٢٠١٥."],["Die Innenstadt ist in zwei Jahren saniert worden.","وسط البلد اتجدد في سنتين."],["Das Gebäude wurde für die Eröffnung renoviert.","المبنى اتجدد للافتتاح."]],
+ gaps:[
+  {s:"Die Brücke ___ 1990 gebaut.",a:"wurde",o:["wurde","wird","werden","geworden"]},
+  {s:"Das Haus ist letztes Jahr renoviert ___.",a:"worden",o:["worden","geworden","wurde","werden"]},
+  {s:"Die alte Schule ___ 2015 abgerissen.",a:"wurde",o:["wurde","wird","worden","war"]},
+  {s:"Die Innenstadt ist in zwei Jahren saniert ___.",a:"worden",o:["worden","geworden","wordet","werden"]},
+  {s:"Das Denkmal wurde ___ einem Künstler gebaut.",a:"von",o:["von","bei","mit","aus"]},
+  {s:"Die Wohnungen ___ letztes Jahr gebaut.",a:"wurden",o:["wurden","wurde","werden","geworden"]},
+  {s:"Der Turm ist im Krieg zerstört ___.",a:"worden",o:["worden","geworden","wurde","wurden"]}
+ ],
+ tiles:[["Die Brücke wurde 1990 gebaut","الكوبري اتبنى سنة ١٩٩٠"],["Das Haus ist letztes Jahr renoviert worden","البيت اتجدد السنة اللي فاتت"],["Die alte Schule wurde 2015 abgerissen","المدرسة القديمة اتهدت سنة ٢٠١٥"],["Das Denkmal wurde von einem Künstler gebaut","التمثال بناه فنان"]],
+ qs:[
+  {q:"المبني للمجهول في الماضي البسيط بيتكوّن من إيه؟",o:["wurde + التصريف التالت","wird + التصريف التالت","ist + المصدر","hat + التصريف التالت"],a:0},
+  {q:"في الماضي القريب بنقول إيه؟",o:["ist … worden","ist … geworden","hat … gewurden","wurde … worden"],a:0},
+  {q:"«الكوبري اتبنى سنة ١٩٩٠» بالألماني؟",o:["Die Brücke wurde 1990 gebaut.","Die Brücke wird 1990 gebaut.","Die Brücke wurde 1990 bauen.","Die Brücke ist 1990 gebaut."],a:0},
+  {q:"«البيت اتجدد السنة اللي فاتت» بالألماني؟",o:["Das Haus ist letztes Jahr renoviert worden.","Das Haus ist letztes Jahr renoviert geworden.","Das Haus wurde letztes Jahr renoviert worden.","Das Haus hat letztes Jahr renoviert worden."],a:0},
+  {q:"إزاي بنقول مين عمل الحاجة؟",o:["بـvon + الشخص","بـmit + الشخص","بـfür + الشخص","بـbei + الشخص"],a:0},
+  {q:"إيه معنى <span class='de'>die Fassade</span>؟",o:["الواجهة","البرج","السطح","السلم"],a:0},
+  {q:"كلمة «الترميم» بالألماني؟",o:["die Restaurierung","der Abriss","der Umbau","der Vorort"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن مبنى قديم",turns:[
+  {o:"Weißt du, wann dieses Gebäude gebaut wurde?",oa:"تعرف المبنى ده اتبنى امتى؟",me:["Ja, es wurde 1902 gebaut.","Ja, es wird 1902 gebaut.","Ja, es wurde 1902 bauen.","Ja, es ist 1902 gebaut."]},
+  {o:"Und was ist damit in den letzten Jahren passiert?",oa:"وحصل له إيه في السنين الأخيرة؟",me:["Es ist vor zwei Jahren komplett saniert worden.","Es ist vor zwei Jahren komplett saniert geworden.","Es wurde vor zwei Jahren saniert worden.","Es hat vor zwei Jahren saniert worden."]},
+  {o:"Wer hat die Sanierung gemacht?",oa:"مين اللي عمل التجديد؟",me:["Die Sanierung wurde von einem Architekten geleitet.","Die Sanierung wurde mit einem Architekten geleitet.","Die Sanierung ist von einem Architekten geleitet worden ist.","Die Sanierung wurde geleitet von einem Architekten worden."]},
+  {o:"Super, danke für die Informationen!",oa:"عظيم، شكرًا على المعلومات!",me:["Gern, die Eröffnung ist nächste Woche.","Gern, die Eröffnung wird nächste Woche sein.","Gern, die Eröffnung ist nächste Woche gewesen.","Gern, die Eröffnung nächste Woche ist."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -3013,7 +3051,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 37 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 38 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3268,7 +3306,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 37 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 38 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
