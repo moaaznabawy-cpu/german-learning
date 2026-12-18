@@ -18,27 +18,43 @@ header.top{background:var(--g);color:#fff;padding:14px 16px;display:flex;align-i
 header.top h1{font-size:19px;margin:0;flex:1}
 header.top button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;padding:6px 12px;font-size:16px}
 main{padding:14px}
+/* ☰ والقايمة الجانبية وحجم الخط */
+.menu-btn{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;padding:4px 12px;font-size:22px;line-height:1.1;min-width:44px;min-height:40px}
+#drawer{position:fixed;inset:0;z-index:40;display:none}
+#drawer.open{display:block}
+#drawer .ov{position:absolute;inset:0;background:rgba(15,25,45,.45)}
+#drawer .panel{position:absolute;top:0;right:0;bottom:0;width:80%;max-width:330px;background:var(--card);box-shadow:-8px 0 24px rgba(0,0,0,.18);padding:14px;overflow:auto}
+#drawer h3{margin:4px 0 10px;font-size:18px}
+#drawer a{display:block;padding:12px;border-radius:12px;color:var(--tx);text-decoration:none;font-size:17px;border:1px solid var(--line);margin:0 0 8px;background:#fff}
+#drawer a:active{background:#eef3fb}
+.zoom{display:flex;gap:8px;margin-top:8px}
+.zoom button{flex:1;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px;font-size:18px;color:var(--tx)}
+.start-here{background:linear-gradient(180deg,#fff3e2,#fff);border:2px solid var(--gold)}
 .card{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:0 0 12px}
 .card h2,.card h3{margin:0 0 6px;font-size:18px}
-.mut{color:var(--mut);font-size:14px}
-td .mut.de{display:block;font-weight:400;margin-top:2px;font-size:13px}
+.mut{color:var(--mut);font-size:16px}
+td .mut.de{display:block;font-weight:400;margin-top:2px;font-size:16px}
 .btn{display:block;width:100%;border:0;border-radius:14px;padding:14px;font-size:18px;font-weight:700;background:var(--g);color:#fff;margin:8px 0;text-align:center}
 .btn.alt{background:#fff;color:var(--g);border:2px solid var(--g)}
 .btn.gold{background:var(--gold);color:#2a1503}
 .btn[disabled]{opacity:.45}
 .row{display:flex;gap:8px;align-items:center}
 .row>*{flex:1}
-.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;background:#e4ebf8;color:var(--g);margin-inline-start:6px}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:16px;background:#e4ebf8;color:var(--g);margin-inline-start:6px}
 .pill.gold{background:#fde9cf;color:#8a4a07}
 .unit{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:0 0 8px;width:100%;text-align:right;font-size:17px;color:var(--tx)}
 .unit .n{width:38px;height:38px;border-radius:50%;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
 .unit.done .n{background:var(--gold)}
 .unit .t{flex:1}
-.unit .s{font-size:13px;color:var(--mut)}
+.unit .s{font-size:16px;color:var(--mut)}
 .lvl{font-weight:700;color:var(--g);margin:16px 4px 6px}
 table{border-collapse:collapse;width:100%}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0;border-radius:10px}
+.konj div{display:flex;align-items:baseline;gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0;font-size:16px}
+.konj b{min-width:66px;color:var(--g);font-size:16px}
+.konj .vals{direction:ltr;display:flex;flex-wrap:wrap;gap:2px 10px;flex:1;justify-content:flex-start}
 td,th{border-bottom:1px solid var(--line);padding:7px 4px;text-align:right;vertical-align:middle}
-th{font-size:13px;color:var(--mut);font-weight:600}
+th{font-size:16px;color:var(--mut);font-weight:600}
 .say{border:0;background:#e4ebf8;color:var(--g);border-radius:50%;width:38px;height:38px;font-size:18px;flex:none}
 .opt{display:block;width:100%;background:#fff;border:2px solid var(--line);border-radius:14px;padding:13px;margin:8px 0;font-size:18px;text-align:center;color:var(--tx)}
 .opt.ok{border-color:var(--ok);background:#e6f6ec}
@@ -56,16 +72,16 @@ th{font-size:13px;color:var(--mut);font-weight:600}
 .bub.o{background:#fff;border:1px solid var(--line);margin-right:auto}
 .bub.m{background:#dbe6f7;margin-left:auto}
 .ring{width:74px;height:74px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
-.ring span{background:var(--card);width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--tx)}
-.note{background:#fff3e2;border:1px solid #f1d3a8;border-radius:12px;padding:10px 12px;font-size:15px;margin:8px 0}
-.warn{background:#fdf0e6;border:1px solid #f1cfb0;border-radius:12px;padding:10px 12px;font-size:15px;margin:8px 0}
+.ring span{background:var(--card);width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--tx)}
+.note{background:#fff3e2;border:1px solid #f1d3a8;border-radius:12px;padding:10px 12px;font-size:16px;margin:8px 0}
+.warn{background:#fdf0e6;border:1px solid #f1cfb0;border-radius:12px;padding:10px 12px;font-size:16px;margin:8px 0}
 .shake{animation:sh .3s}
 @keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-textarea{width:100%;height:110px;direction:ltr;font-size:12px}
+textarea{width:100%;height:120px;direction:ltr;font-size:16px}
 .big{font-size:44px;text-align:center}
 nav.bar{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;max-width:560px;margin:0 auto;padding-bottom:env(safe-area-inset-bottom)}
-nav.bar a{flex:1;text-align:center;padding:9px 0 7px;color:var(--mut);text-decoration:none;font-size:13px}
-nav.bar a b{display:block;font-size:21px}
+nav.bar a{flex:1;text-align:center;padding:8px 0 6px;color:var(--mut);text-decoration:none;font-size:16px}
+nav.bar a b{display:flex;align-items:center;justify-content:center;height:24px;margin-bottom:2px}
 nav.bar a.on{color:var(--g);font-weight:700}
 </style>
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"></head>
@@ -420,13 +436,15 @@ const UNITS = [
  id:"a1-10", lvl:"A1", t:"الأفعال المساعدة (können, müssen, wollen, dürfen)", de:"Modalverben",
  intro:`<p>الأفعال المساعدة (<span class="de">Modalverben</span>) بتقول لو أنت <b>تقدر</b> أو <b>لازم</b> أو <b>عايز</b> أو <b>مسموح لك</b>. أهم قاعدة: الفعل المساعد في المكان رقم 2، والفعل الأساسي (المصدر) <b>في آخر الجملة</b>.</p>
  <p><span class="de">Ich kann Deutsch sprechen.</span><br><span class="de">Ich muss jetzt gehen.</span></p>
- <table style="font-size:13px"><tr><th></th><th><span class="de">können</span></th><th><span class="de">müssen</span></th><th><span class="de">wollen</span></th><th><span class="de">dürfen</span></th><th><span class="de">möchten</span></th></tr>
- <tr><td><span class="de">ich</span></td><td><span class="de">kann</span></td><td><span class="de">muss</span></td><td><span class="de">will</span></td><td><span class="de">darf</span></td><td><span class="de">möchte</span></td></tr>
- <tr><td><span class="de">du</span></td><td><span class="de">kannst</span></td><td><span class="de">musst</span></td><td><span class="de">willst</span></td><td><span class="de">darfst</span></td><td><span class="de">möchtest</span></td></tr>
- <tr><td><span class="de">er/sie</span></td><td><span class="de">kann</span></td><td><span class="de">muss</span></td><td><span class="de">will</span></td><td><span class="de">darf</span></td><td><span class="de">möchte</span></td></tr>
- <tr><td><span class="de">wir</span></td><td><span class="de">können</span></td><td><span class="de">müssen</span></td><td><span class="de">wollen</span></td><td><span class="de">dürfen</span></td><td><span class="de">möchten</span></td></tr>
- <tr><td><span class="de">ihr</span></td><td><span class="de">könnt</span></td><td><span class="de">müsst</span></td><td><span class="de">wollt</span></td><td><span class="de">dürft</span></td><td><span class="de">möchtet</span></td></tr>
- <tr><td><span class="de">sie/Sie</span></td><td><span class="de">können</span></td><td><span class="de">müssen</span></td><td><span class="de">wollen</span></td><td><span class="de">dürfen</span></td><td><span class="de">möchten</span></td></tr></table>
+ <div class="mut" style="direction:ltr;text-align:right;margin-bottom:4px">können · müssen · wollen · dürfen · möchten</div>
+ <div class="konj">
+  <div><b>ich</b><span class="vals"><span class="de">kann</span><span class="de">muss</span><span class="de">will</span><span class="de">darf</span><span class="de">möchte</span></span></div>
+  <div><b>du</b><span class="vals"><span class="de">kannst</span><span class="de">musst</span><span class="de">willst</span><span class="de">darfst</span><span class="de">möchtest</span></span></div>
+  <div><b>er/sie/es</b><span class="vals"><span class="de">kann</span><span class="de">muss</span><span class="de">will</span><span class="de">darf</span><span class="de">möchte</span></span></div>
+  <div><b>wir</b><span class="vals"><span class="de">können</span><span class="de">müssen</span><span class="de">wollen</span><span class="de">dürfen</span><span class="de">möchten</span></span></div>
+  <div><b>ihr</b><span class="vals"><span class="de">könnt</span><span class="de">müsst</span><span class="de">wollt</span><span class="de">dürft</span><span class="de">möchtet</span></span></div>
+  <div><b>sie/Sie</b><span class="vals"><span class="de">können</span><span class="de">müssen</span><span class="de">wollen</span><span class="de">dürfen</span><span class="de">möchten</span></span></div>
+ </div>
  <div class="note">لاحظ: مع <span class="de">ich</span> وer/<span class="de">sie</span>/es الفعل المساعد <b>من غير نهاية</b> (<span class="de">ich kann, er kann</span>). وفي جمل مفيدة للمحادثة: <span class="de">Ich verstehe nicht</span> و<span class="de">Können Sie das bitte wiederholen?</span> و<span class="de">Sprechen Sie bitte langsam.</span></div>`,
  ex:{de:"Ich kann ein bisschen Deutsch sprechen.",ar:"أنا أقدر أتكلم شوية ألماني."},
  words:[W("können","يقدر (can)"),W("müssen","لازم (must)"),W("wollen","يريد (عايز بقوة)"),W("dürfen","مسموح له"),W("sprechen","يتكلم"),W("gehen","يمشي / يروح"),W("schlafen","ينام"),W("bleiben","يبقى في مكانه"),W("warten","يستنى"),W("verstehen","يفهم"),W("wiederholen","يعيد / يكرر"),W("langsam","بطيء / ببطء"),W("Deutsch","ألماني (اللغة)"),W("Englisch","إنجليزي (اللغة)"),W("ein bisschen","شوية"),W("noch einmal","مرة تانية")],
@@ -1312,7 +1330,7 @@ const UNITS = [
   {s:"Ich finde, ___ das nicht stimmt.",a:"dass",o:["dass","das","dann","ob"]},
   {s:"Da ___ ich dir zu.",a:"stimme",o:["stimme","stimmst","stimmen","gestimmt"]},
   {s:"___ bin ich anderer Meinung.",a:"Da",o:["Da","Das","Desto","Weil"]},
-  {s:"Einerseits ist es teuer, ___ ist es gut.",a:"andererseits",o:["andererseits","einerseits","damit","weil"]},
+  {s:"Einerseits ist es teuer, ___ ist es gut.",a:"andererseits",o:["andererseits","desto","damit","weil"]},
   {s:"Das ___ ich anders.",a:"sehe",o:["sehe","siehst","sehen","gesehen"]},
   {s:"___ gesagt, ich bin nicht sicher.",a:"Ehrlich",o:["Ehrlich","Ehrliche","Ehrlichen","Ehrlichkeit"]}
  ],
@@ -2923,7 +2941,7 @@ const PLACE = [
 /* ================= STATE ================= */
 const KEY = "german_learning_v1";
 let memFallback = false;
-function blank(){return {name:"Alex",v:1,units:{},cards:{},days:{},speak:{},known:{},placed:false,minutes:0,stars:0}}
+function blank(){return {name:"Alex",v:1,units:{},cards:{},days:{},speak:{},known:{},placed:false,minutes:0,stars:0,zoom:1}}
 let S = blank();
 function load(){
   try{const r=localStorage.getItem(KEY); if(r){const o=JSON.parse(r); S=Object.assign(blank(),o);} }
@@ -3010,7 +3028,7 @@ function viewDict(id){
     const w=items[i];
     app.innerHTML=head("إملاء الكلمات","#/unit/"+id)+`<main>
       <div class="card"><h3>اكتب الكلمة اللي سمعتها (${i+1}/${items.length})</h3>
-      <div class="row"><button class="btn" id="play">▶ اسمع</button><button class="btn alt" id="slow">أبطأ</button></div>
+      <div class="row"><button class="btn" id="play">${IC.play} اسمع</button><button class="btn alt" id="slow">أبطأ</button></div>
       <input id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب بالألماني" style="margin-top:10px;width:100%;font-size:20px;padding:10px;border-radius:12px;border:2px solid #ccd">
       <div class="row" style="margin-top:10px"><button class="btn" id="chk">تحقق</button><button class="btn alt" id="skip">تخطّي</button></div>
       <div id="fb" class="mut" style="margin-top:8px"></div></div></main>`;
@@ -3029,7 +3047,7 @@ function viewDict(id){
   };
   paint();
 }
-function toast(m){const t=document.createElement("div");t.textContent=m;t.style.cssText="position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:12px;z-index:20;max-width:90%;font-size:15px";document.body.appendChild(t);setTimeout(()=>t.remove(),3200)}
+function toast(m){const t=document.createElement("div");t.textContent=m;t.style.cssText="position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:12px;z-index:20;max-width:90%;font-size:16px";document.body.appendChild(t);setTimeout(()=>t.remove(),3200)}
 
 /* ================= HELPERS ================= */
 const $=s=>document.querySelector(s);
@@ -3107,40 +3125,103 @@ function NM(v){const n=String((S&&S.name)||"Alex").trim()||"Alex";const safe=n.r
 const _ih=Object.getOwnPropertyDescriptor(Element.prototype,"innerHTML");
 Object.defineProperty(app,"innerHTML",{configurable:true,get(){return _ih.get.call(app)},set(v){_ih.set.call(app,NM(v))}});
 
+const ICONS={
+ home:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>',
+ review:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 014-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>',
+ mic:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0"/><path d="M12 18v3"/></svg>',
+ me:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9c.14.5.55.9 1.06 1H21a2 2 0 110 4h-.09c-.51.1-.92.5-1.06 1z"/></svg>'
+};
+const IC={
+ flame:'<svg viewBox="0 0 24 24" width="17" height="17" fill="#e08a2e" aria-hidden="true" style="vertical-align:-3px"><path d="M12 2c1 4-3 5-3 9a3 3 0 006 0c0-1-.4-2-1-3 2 1 4 3 4 6a6 6 0 11-12 0C6 8 12 7 12 2z"/></svg>',
+ star:'<svg viewBox="0 0 24 24" width="17" height="17" fill="#e08a2e" aria-hidden="true" style="vertical-align:-3px"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.5 7L12 17.7 5.7 21l1.5-7L2 9.3l7-.8L12 2z"/></svg>',
+ starBig:'<svg viewBox="0 0 24 24" width="34" height="34" fill="#e08a2e" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.5 7L12 17.7 5.7 21l1.5-7L2 9.3l7-.8L12 2z"/></svg>',
+ party:'<svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M4 20l5-14 9 9-14 5z" fill="#e08a2e"/><path d="M15 4l1 3M19 7l3-1M17 11l3 1M13 3l-1 3" stroke="#1f3f7a" stroke-width="2" stroke-linecap="round"/></svg>',
+ play:'<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" style="vertical-align:-2px"><path d="M8 5l11 7-11 7V5z"/></svg>',
+ mic:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="vertical-align:-3px"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0"/><path d="M12 18v3"/></svg>',
+ head:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="vertical-align:-3px"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="2" y="13" width="4" height="7" rx="2"/><rect x="18" y="13" width="4" height="7" rx="2"/></svg>',
+ book:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="vertical-align:-3px"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg>',
+ pen:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="vertical-align:-3px"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/><path d="M14 6l3 3"/></svg>'
+};
+const FLAG_DE='<svg class="flag-de" viewBox="0 0 27 18" width="24" height="16" role="img" aria-label="علم ألمانيا" style="vertical-align:-2px;margin-inline-start:6px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.55)"><rect width="27" height="6" y="0" fill="#000"/><rect width="27" height="6" y="6" fill="#dd0000"/><rect width="27" height="6" y="12" fill="#ffce00"/></svg>';
 function setNav(on){
-  $("#nav").innerHTML=[["#/","🏠","الرئيسية"],["#/review","🔁","مراجعة"],["#/speak","🎙","كلام"],["#/me","⚙️","أنا"]].map(([h,i,t])=>`<a href="${h}" class="${on===h?"on":""}"><b>${i}</b>${t}</a>`).join("");
+  $("#nav").innerHTML=[["#/","home","الرئيسية"],["#/review","review","مراجعة"],["#/speak","mic","كلام"],["#/me","me","أنا"]].map(([h,i,t])=>`<a href="${h}" class="${on===h?"on":""}" aria-label="${t}"><b>${ICONS[i]}</b>${t}</a>`).join("");
 }
-function head(title,back){return `<header class="top">${back?`<button onclick="location.hash='${back}'">→</button>`:""}<h1>${title}</h1></header>`}
+/* ☰: قايمة من اليمين فيها كل الأقسام + حجم الخط */
+function openMenu(){const d=$("#drawer"); if(d) d.classList.add("open")}
+function closeMenu(){const d=$("#drawer"); if(d) d.classList.remove("open")}
+function setZoom(delta){
+  const cur=Number(S.zoom)||1;
+  S.zoom=Math.min(1.4,Math.max(1,Math.round((cur+delta)*100)/100));
+  save(); applyZoom(); const z=$("#zv"); if(z) z.textContent=Math.round(S.zoom*100)+"%";
+}
+function applyZoom(){ try{ document.body.style.zoom=String(Number(S.zoom)||1) }catch(e){} }
+function menuHtml(){
+  return `<div id="drawer"><div class="ov" onclick="closeMenu()"></div><div class="panel">
+   <h3>الأقسام</h3>
+   <a href="#/" onclick="closeMenu()">الرئيسية</a>
+   <a href="#/review" onclick="closeMenu()">مراجعة الكلمات</a>
+   <a href="#/speak" onclick="closeMenu()">كلام (نطق)</a>
+   <a href="#/dash" onclick="closeMenu()">لوحة المتابعة</a>
+   <a href="#/exam" onclick="closeMenu()">امتحان A1 تجريبي</a>
+   <a href="#/place" onclick="closeMenu()">اختبار تحديد المستوى</a>
+   <a href="#/me" onclick="closeMenu()">أنا والإعدادات</a>
+   <div class="card" style="margin-top:10px"><h3>حجم الخط</h3>
+     <div class="zoom"><button onclick="setZoom(-0.1)">أ −</button><button onclick="setZoom(0.1)">أ +</button></div>
+     <div class="mut" id="zv">${Math.round((Number(S.zoom)||1)*100)}%</div></div>
+   <button class="btn alt" onclick="closeMenu()">اقفل القايمة</button>
+  </div></div>`;
+}
+/* السحب من الشمال لليمين = اللي بعدها */
+(function(){
+  let x0=0,y0=0,on=false;
+  document.addEventListener("touchstart",function(e){const t=e.touches[0]; x0=t.clientX; y0=t.clientY; on=true},{passive:true});
+  document.addEventListener("touchend",function(e){
+    if(!on) return; on=false;
+    const t=e.changedTouches[0]; const dx=t.clientX-x0, dy=t.clientY-y0;
+    if(dx<80||Math.abs(dy)>70) return;
+    if($("#drawer")&&$("#drawer").classList.contains("open")) return;
+    const b=$("#chk");
+    if(b && b.offsetParent!==null && b.style.display!=="none"){
+      if(typeof Q!=="undefined" && Q && Q.locked) nextQ(); else b.click();
+    }
+  },{passive:true});
+})();
+function ttl(t){return esc(String(t)).replace(/\(([^()]*[A-Za-zÄÖÜäöüß][^()]*)\)/g,'<span dir="ltr">($1)</span>')}
+function head(title,back){const T=(typeof title==="string"&&title.indexOf("<")<0)?ttl(title):title; return `<header class="top"><button class="menu-btn" onclick="openMenu()" aria-label="القايمة">☰</button><h1>${T}</h1>${back?`<button onclick="location.hash='${back}'">→</button>`:""}</header>`}
 function updRing(el){const p=Math.min(1,todaySec()/GOAL);el.style.background=`conic-gradient(var(--gold) ${p*360}deg,#dde3f0 0)`;el.firstElementChild.textContent=Math.floor(todaySec()/60)+"/15"}
 
 function viewHome(){
   setNav("#/");
   const due=dueKeys().length;
   const nextU=UNITS.find(u=>!(S.units[u.id]&&S.units[u.id].done)&&!S.known[u.id])||null;
-  let h=head("تعلّم الألماني 🇩🇪");
+  let h=head("تعلّم الألماني"+FLAG_DE);
   h+=`<main>
   <div class="card row"><div class="ring" id="ring"><span></span></div>
-  <div><a href="#/dash" style="color:inherit;text-decoration:none"><b>هدف النهاردة: 15 دقيقة ›</b></a><div class="mut">سلسلة الأيام: <b>${streak()}</b> 🔥 · نجوم: ${S.stars} ⭐</div></div></div>`;
+  <div><a href="#/dash" style="color:inherit;text-decoration:none"><b>هدف النهاردة: 15 دقيقة ›</b></a><div class="mut">سلسلة الأيام: <b>${streak()}</b> ${IC.flame} · نجوم: ${S.stars} ${IC.star}</div></div></div>`;
+  const fresh=!Object.keys(S.units).length && !Object.keys(S.cards).length && !S.placed;
+  if(fresh) h+=`<div class="card start-here"><h3>ابدأ هنا</h3><div class="mut">لسه مابدأتش. اختار: اختبر مستواك الأول (25 سؤال، 5 دقايق) أو ابدأ من أول وحدة على طول.</div>
+   <button class="btn" onclick="location.hash='#/place'">اختبر مستواي (٢٥ سؤال)</button>
+   <button class="btn alt" onclick="location.hash='#/unit/${UNITS[0].id}'">ابدأ من أول وحدة</button></div>`;
   if(TTS.ok&&TTS.loaded&&TTS.hasDe===false) h+=`<div class="warn">مش لاقي صوت ألماني على الموبايل. فعّله من: الإعدادات ← إدارة عامة ← اللغة ← تحويل النص إلى كلام ← محرك Google ← تثبيت بيانات الصوت ← ألماني. بعدها اقفل Chrome وافتحه تاني.</div>`;
   if(!TTS.ok) h+=`<div class="warn">المتصفح ده مش بيدعم الصوت. افتح الملف في Chrome على الموبايل.</div>`;
   if(memFallback) h+=`<div class="warn">المتصفح مش سامح بحفظ التقدّم هنا، فالتقدم هيضيع لما تقفل. افتح الملف من Chrome مباشرة.</div>`;
-  if(!S.placed) h+=`<div class="card"><h3>اختبار تحديد المستوى</h3><div class="mut">25 سؤال بيحددوا تبدأ منين، لأنك أخدت ألماني زمان.</div><button class="btn gold" onclick="location.hash='#/place'">ابدأ الاختبار</button></div>`;
-  if(nextU) h+=`<div class="card"><div class="mut">الوحدة الجاية</div><h3>${esc(nextU.t)}</h3><button class="btn" onclick="location.hash='#/unit/${nextU.id}'">كمّل ←</button></div>`;   h+=`<div class="card"><h3>امتحان A1 تجريبي</h3><div class="mut">سماع وقراءة وكتابة وكلام، ونتيجة لكل قسم.</div><button class="btn alt" onclick="location.hash='#/exam'">افتح الامتحان</button></div>`;
+  if(!S.placed && !fresh) h+=`<div class="card"><h3>اختبار تحديد المستوى</h3><div class="mut">25 سؤال بيحددوا تبدأ منين، لأنك أخدت ألماني زمان.</div><button class="btn gold" onclick="location.hash='#/place'">ابدأ الاختبار</button></div>`;
+  if(nextU) h+=`<div class="card"><div class="mut">الوحدة الجاية</div><h3>${ttl(nextU.t)}</h3><button class="btn" onclick="location.hash='#/unit/${nextU.id}'">كمّل ←</button></div>`;   h+=`<div class="card"><h3>امتحان A1 تجريبي</h3><div class="mut">سماع وقراءة وكتابة وكلام، ونتيجة لكل قسم.</div><button class="btn alt" onclick="location.hash='#/exam'">افتح الامتحان</button></div>`;
   h+=`<div class="card row" style="gap:10px"><div><h3>مراجعة</h3><div class="mut">${due} كلمة مستحقة</div></div><button class="btn alt" ${due?"":"disabled"} onclick="location.hash='#/review'">راجع</button></div>`;
   let lv="";
   UNITS.forEach((u,i)=>{
     if(u.lvl!==lv){lv=u.lvl;h+=`<div class="lvl">مستوى ${lv}${lv==="A0"?" (البداية)":""}</div>`}
     const st=S.units[u.id]||{}; const done=st.done;
-    h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
+    h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 42 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 43 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
 function viewUnit(id){
   const u=unitById(id); if(!u){location.hash="#/";return}
   setNav("#/"); const st=S.units[id]||(S.units[id]={});
-  let h=head(esc(u.t),"#/")+`<main>
+  let h=head(u.t,"#/")+`<main>
   <div class="card">${u.intro}</div>
   <div class="card"><h3>سماع وإملاء</h3><div class="mut">تسمع الجملة وتختار معناها، وبعدها تكتبها من السمع. وفيه سرعة أبطأ.</div><a class="btn" href="#/listen/${u.id}" style="display:inline-block;margin-top:8px">ابدأ تمرين السماع</a></div>
   <div class="mut" style="margin-top:10px">إملاء الكلمات: تسمع الكلمة لوحدها وتكتبها، والتصحيح فوري.</div><a class="btn alt" href="#/dict/${u.id}" style="display:inline-block;margin-top:8px">ابدأ إملاء الكلمات</a></div>
@@ -3198,7 +3279,7 @@ function nextQ(){Q.i++;showQ()}
 function endQuiz(){
   const pct=Q.answeredFirst?Math.round(Q.firstTry/Q.answeredFirst*100):0;
   const stars=pct>=90?3:pct>=70?2:pct>=40?1:0; S.stars+=stars; save();
-  app.innerHTML=head(Q.title,Q.back)+`<main><div class="card"><div class="big">${"⭐".repeat(stars)||"💪"}</div><h2 style="text-align:center">${pct}% من أول محاولة</h2><div class="mut" style="text-align:center">${Q.firstTry} من ${Q.answeredFirst}</div></div><div id="endx"></div></main>`;
+  app.innerHTML=head(Q.title,Q.back)+`<main><div class="card"><div class="big">${stars?IC.starBig.repeat(stars):IC.starBig}</div><h2 style="text-align:center">${pct}% من أول محاولة</h2><div class="mut" style="text-align:center">${Q.firstTry} من ${Q.answeredFirst}</div></div><div id="endx"></div></main>`;
   const d=Q.done; if(d)d(pct); Q=null;
 }
 function viewPractice(id){
@@ -3211,7 +3292,7 @@ function viewPractice(id){
 }
 function viewReview(){
   const list=buildReview();
-  if(!list.length){setNav("#/review");app.innerHTML=head("مراجعة")+`<main><div class="card"><h3>مفيش كلمات مستحقة دلوقتي 🎉</h3><div class="mut">الكلمات بتتضاف بعد ما تضغط "فهمت الشرح" في الوحدة. وبترجع تظهر بعد يوم، 2، 4، 8 أيام وهكذا.</div></div></main>`;return}
+  if(!list.length){setNav("#/review");app.innerHTML=head("مراجعة")+`<main><div class="card"><h3>مفيش كلمات مستحقة دلوقتي ${IC.party}</h3><div class="mut">الكلمات بتتضاف بعد ما تضغط "فهمت الشرح" في الوحدة. وبترجع تظهر بعد يوم، 2، 4، 8 أيام وهكذا.</div></div></main>`;return}
   runQuiz("مراجعة","#/",list,()=>{$("#endx").innerHTML=`<button class="btn" onclick="location.hash='#/'">الرئيسية</button>`});
 }
 /* placement: separate small runner so scoring is per unit */
@@ -3225,7 +3306,7 @@ function viewPlace2(){
       S.known=final; S.placed=true; save();
       const first=UNITS.find(u=>!final[u.id]);
       const extra=!bad.x;
-      app.innerHTML=head("نتيجة الاختبار","#/")+`<main><div class="card"><h3>${first?"ابدأ من: "+esc(first.t):"محتوى النسخة الحالية أسهل من مستواك"}</h3><div class="mut">الوحدات اللي جاوبت عليها صح اتعلّمت "عرفتها في الاختبار". تقدر تفتح أي وحدة وقت ما تحب.${extra&&!first?" جاوبت صح على كل أسئلة الاختبار، حتى أسئلة B1. هنزود وحدات ومحادثات أكتر في النسخة الجاية.":""}</div>${first?`<button class="btn" onclick="location.hash='#/unit/${first.id}'">ابدأ</button>`:""}<button class="btn alt" onclick="location.hash='#/'">الرئيسية</button></div></main>`;
+      app.innerHTML=head("نتيجة الاختبار","#/")+`<main><div class="card"><h3>${first?"ابدأ من: "+ttl(first.t):"محتوى النسخة الحالية أسهل من مستواك"}</h3><div class="mut">الوحدات اللي جاوبت عليها صح اتعلّمت "عرفتها في الاختبار". تقدر تفتح أي وحدة وقت ما تحب.${extra&&!first?" جاوبت صح على كل أسئلة الاختبار، حتى أسئلة B1. هنزود وحدات ومحادثات أكتر في النسخة الجاية.":""}</div>${first?`<button class="btn" onclick="location.hash='#/unit/${first.id}'">ابدأ</button>`:""}<button class="btn alt" onclick="location.hash='#/'">الرئيسية</button></div></main>`;
       return;
     }
     const it=items[k]; app.innerHTML=head("اختبار تحديد المستوى ("+(k+1)+"/"+items.length+")","#/")+`<main><div class="prog"><i style="width:${Math.round(k/items.length*100)}%"></i></div><div class="prompt">${it.q}</div>`+it.o.map((o,i)=>`<button class="opt ${/^[A-Za-zÄÖÜäöüß]/.test(o)?"de":""}" data-i="${i}" style="display:block;width:100%">${esc(o)}</button>`).join("")+`<button class="btn alt" id="dk">مش عارف</button></main>`;
@@ -3241,7 +3322,7 @@ function viewDialog(id){
   const step=()=>{
     const T=u.dlg.turns;
     let h=head(esc(u.dlg.title),"#/unit/"+id)+`<main>`+log;
-    if(t>=T.length){h+=`<div class="card"><div class="big">🎉</div><div class="mut" style="text-align:center">خلصت المحادثة. جرّب تقولها بصوت عالي، وتعيدها بدون ما تبص.</div><button class="btn" onclick="location.hash='#/dialog/${id}'">أعد</button><button class="btn alt" onclick="location.hash='#/unit/${id}'">رجوع</button></div></main>`;app.innerHTML=h;return}
+    if(t>=T.length){h+=`<div class="card"><div class="big">${IC.party}</div><div class="mut" style="text-align:center">خلصت المحادثة. جرّب تقولها بصوت عالي، وتعيدها بدون ما تبص.</div><button class="btn" onclick="location.hash='#/dialog/${id}'">أعد</button><button class="btn alt" onclick="location.hash='#/unit/${id}'">رجوع</button></div></main>`;app.innerHTML=h;return}
     const turn=T[t];
     h+=`<div class="bub o"><span class="de">${esc(turn.o)}</span> ${sayBtn(turn.o)}<div class="mut" style="font-family:inherit">${esc(turn.oa)}</div></div><div class="mut">اختار ردك:</div>`;
     const opts=shuffle(turn.me);
@@ -3313,7 +3394,7 @@ function viewListen(id) {
       const opts = [it.ar, ...wrongs].sort(() => Math.random() - 0.5);
       app.innerHTML = head("تمرين سماع", "#/unit/" + id) + `<main>
         <div class="card"><h3>اسمع واختار المعنى (${i + 1}/${items.length})</h3>
-        <div class="row"><button class="btn" id="play">▶ اسمع</button><button class="btn alt" id="slow">أبطأ ×0.75</button></div>
+        <div class="row"><button class="btn" id="play">${IC.play} اسمع</button><button class="btn alt" id="slow">أبطأ ×0.75</button></div>
         <div class="mut">اسمع الجملة الأول، وبعدين اختار معناها.</div></div>
         <div class="card">${opts.map((o, k) => `<button class="btn alt" data-k="${k}" style="display:block;width:100%;margin:6px 0;text-align:right">${esc(o)}</button>`).join("")}</div></main>`;
       $("#play").onclick = () => speakRate(it.de, 0.85);
@@ -3331,7 +3412,7 @@ function viewListen(id) {
     // dictation
     app.innerHTML = head("تمرين سماع", "#/unit/" + id) + `<main>
       <div class="card"><h3>اكتب اللي سمعته (${i + 1}/${items.length})</h3>
-      <div class="row"><button class="btn" id="play">▶ اسمع</button><button class="btn alt" id="slow">أبطأ ×0.75</button></div>
+      <div class="row"><button class="btn" id="play">${IC.play} اسمع</button><button class="btn alt" id="slow">أبطأ ×0.75</button></div>
       <input id="dict" placeholder="اكتب الجملة بالألماني" style="width:100%;padding:12px;border-radius:12px;border:1px solid #ccd;font:inherit;margin:10px 0">
       <button class="btn" id="check">تحقق</button>
       <div class="mut" id="fb"></div></div></main>`;
@@ -3360,16 +3441,16 @@ function viewSpeak(id){
     const p=phrases[i]; const key=p.de; const rated=S.speak[key];
     app.innerHTML=head("تدريب الكلام ("+(i+1)+"/"+phrases.length+")",id?"#/unit/"+id:null)+`<main>
     <div class="card"><div class="prompt"><span class="de">${esc(p.de)}</span></div><div class="mut" style="text-align:center">${esc(p.ar)}</div>
-    <ol class="mut" style="font-size:15px"><li>اسمع الجملة (عادي، وبعدين بطيء)</li><li>كررها بصوت عالي 3 مرات</li><li>سجّل نفسك واسمع تسجيلك</li><li>قارن وقيّم نفسك بصراحة</li></ol>
+    <ol class="mut" style="font-size:16px"><li>اسمع الجملة (عادي، وبعدين بطيء)</li><li>كررها بصوت عالي 3 مرات</li><li>سجّل نفسك واسمع تسجيلك</li><li>قارن وقيّم نفسك بصراحة</li></ol>
     <div class="row"><button class="btn alt" id="s1">🔊 عادي</button><button class="btn alt" id="s2">🐢 بطيء</button></div>
-    <div class="row"><button class="btn gold" id="rec">🎙 سجّل</button><button class="btn alt" id="playme" disabled>▶ تسجيلي</button></div>
+    <div class="row"><button class="btn gold" id="rec">${IC.mic} سجّل</button><button class="btn alt" id="playme" disabled>${IC.play} تسجيلي</button></div>
     <div id="st"></div>
     <div class="row"><button class="btn alt" id="r1">محتاج أعيد</button><button class="btn" id="r2">تمام ✓</button></div>
     ${rated?`<div class="mut">آخر تقييم: ${rated==="ok"?"تمام":"محتاج إعادة"}</div>`:""}
     <div class="row"><button class="btn alt" id="pv" ${i?"":"disabled"}>السابقة</button><button class="btn alt" id="nx" ${i<phrases.length-1?"":"disabled"}>التالية</button></div>
     <div class="note">ملاحظة صريحة: التطبيق مش بيصحح نطقك. إنت اللي بتسمع الفرق. لقاء حقيقي مع شخص بيتكلم ألماني هو اللي هيصحح لك فعلًا.</div></div></main>`;
     $("#s1").onclick=()=>speak(p.de,false); $("#s2").onclick=()=>speak(p.de,true);
-    $("#rec").onclick=function(){ if(this.dataset.on==="1"){REC.rec&&REC.rec.state!=="inactive"&&REC.rec.stop();this.textContent="🎙 سجّل";this.dataset.on="0"} else startRec(key,this,$("#st")) };
+    $("#rec").onclick=function(){ if(this.dataset.on==="1"){REC.rec&&REC.rec.state!=="inactive"&&REC.rec.stop();this.innerHTML=IC.mic+" سجّل";this.dataset.on="0"} else startRec(key,this,$("#st")) };
     const pm=$("#playme"); if(REC.url[key])pm.disabled=false;
     pm.onclick=()=>{ if(REC.url[key]){new Audio(REC.url[key]).play().catch(()=>toast("مقدرتش أشغل التسجيل"))} };
     $("#r1").onclick=()=>{S.speak[key]="again";save();toast("هنعيدها بعدين")};
@@ -3391,7 +3472,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 42 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 43 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
@@ -3542,7 +3623,7 @@ function examPartScore(k){const r=examRes();return (r[k]&&r[k].of)?r[k]:null;}
 function examTotal(){let got=0,of=0;["horen","lesen","schreiben","sprechen"].forEach(k=>{const p=examPartScore(k);if(p){got+=p.score;of+=p.of}});return {got,of};}
 function viewExam(){
   setNav("#/me");
-  const rows=[["horen","🎧 سماع · Hören",5,"تسمع جملة وتختار معناها"],["lesen","📖 قراءة · Lesen",5,"تقرا نص قصير وتجاوب"],["schreiben","✍️ كتابة · Schreiben",4,"تكتب رسالتين وتقارن بالنموذج"],["sprechen","🎙 كلام · Sprechen",6,"تتكلم ٣ مواقف وتقيّم نفسك"]];
+  const rows=[["horen",IC.head+" سماع · Hören",5,"تسمع جملة وتختار معناها"],["lesen",IC.book+" قراءة · Lesen",5,"تقرا نص قصير وتجاوب"],["schreiben",IC.pen+" كتابة · Schreiben",4,"تكتب رسالتين وتقارن بالنموذج"],["sprechen",IC.mic+" كلام · Sprechen",6,"تتكلم ٣ مواقف وتقيّم نفسك"]];
   let h=head("امتحان A1 تجريبي","#/");
   h+='<main><div class="card"><h3>بنفس أقسام امتحان Goethe A1</h3><div class="mut">كل قسم لوحده وله نتيجة. الترتيب مش مهم، وتقدر تعيد أي قسم في أي وقت. ده تدريب مش امتحان رسمي.</div></div>';
   rows.forEach(([k,t,of,d])=>{const p=examPartScore(k);h+=`<div class="card"><h3>${t}</h3><div class="mut">${d}</div><div class="row"><button class="btn" onclick="location.hash='#/exam/${k}'">${p?"أعد القسم":"ابدأ القسم"}</button>${p?`<b>${p.score} من ${p.of}</b>`:""}</div></div>`;});
@@ -3604,7 +3685,7 @@ function viewExamPart(k){
     const it=items[i];
     let h=head(title,back)+`<main><div class="card"><div class="mut">${k==="schreiben"?"مهمة":"موقف"} ${i+1} من ${items.length}</div><h3>${esc(it.task)}</h3>`;
     if(k==="schreiben"){h+=`<textarea id="ans" rows="5" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccd;font:inherit;direction:ltr" placeholder="Schreib hier..."></textarea>`;}
-    else{h+=`<button class="btn gold" id="say">🎙 اسمع المثال (لو حبيت)</button>`;}
+    else{h+=`<button class="btn gold" id="say">${IC.mic} اسمع المثال (لو حبيت)</button>`;}
     h+=`<div class="card" style="background:#f7f7fb"><div class="mut">نموذج إجابة</div><b style="direction:ltr;display:block;text-align:left;white-space:pre-line">${esc(it.model||it.tip)}</b>${it.hint?`<div class="mut">${esc(it.hint)}</div>`:""}</div>`;
     h+=`<div class="mut">قيّم نفسك بصراحة:</div><div class="row"><button class="btn" data-s="2">كامل ✓</button><button class="btn alt" data-s="1">ناقص</button><button class="btn alt" data-s="0">مش كتبت / مش قلت</button></div></div></main>`;
     app.innerHTML=h;
@@ -3641,7 +3722,7 @@ function viewDash(){
   let h=head("لوحتي","#/");
   h+='<main>';
   h+=`<div class="card"><h3>هدف النهاردة</h3><div class="mut">${doneMin} من ${goalMin} دقيقة · ${pct}٪</div><div style="height:10px;background:#dde3f0;border-radius:6px;overflow:hidden;margin:8px 0"><div style="height:100%;width:${pct}%;background:var(--gold)"></div></div><div class="mut">${pct>=100?"خلصت هدف النهاردة ✓":"فاضل "+Math.max(0,goalMin-doneMin)+" دقيقة"}</div></div>`;
-  h+=`<div class="card row"><div><b>سلسلة الأيام: ${streak()}</b><div class="mut">${streak()?"كمّل كل يوم عشان السلسلة متتقطعش":"ابدأ النهاردة"}</div></div><div><b>${S.stars} ⭐</b><div class="mut">نجوم</div></div></div>`;
+  h+=`<div class="card row"><div><b>سلسلة الأيام: ${streak()}</b><div class="mut">${streak()?"كمّل كل يوم عشان السلسلة متتقطعش":"ابدأ النهاردة"}</div></div><div><b>${S.stars} ${IC.star}</b><div class="mut">نجوم</div></div></div>`;
   h+='<div class="card"><h3>الكلمات لكل مستوى</h3><div class="mut">الكلمات اللي في الوحدات اللي خلّصتها أو عرفتها من اختبار تحديد المستوى.</div>';
   order.forEach(L=>{
     const x=lv[L];
@@ -3671,7 +3752,9 @@ var PERSIST = {supported:false, granted:false};
     const r=selfTest(); const el=$("#selftest"); el.style.display="block"; el.textContent=(r.fails?"FAILURES: "+r.fails:"ALL PASSED")+"\n"+r.out.join("\n");
     return;
   }
-  window.addEventListener("hashchange",route); route();
+  document.body.insertAdjacentHTML("beforeend",menuHtml());
+applyZoom();
+window.addEventListener("hashchange",route); route();
 })();
 </script>
 <script>
@@ -3680,8 +3763,8 @@ function showUpdateBar(worker){
   if(document.getElementById('updbar')) return;
   var d=document.createElement('div');
   d.id='updbar';
-  d.style.cssText='position:fixed;bottom:70px;left:12px;right:12px;background:#1f3f7a;color:#fff;padding:12px 14px;border-radius:14px;z-index:30;display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:15px;box-shadow:0 6px 18px rgba(0,0,0,.25)';
-  d.innerHTML='<span>فيه تحديث جديد للتطبيق</span><button id="updgo" style="background:#f39c12;color:#1a1a1a;border:0;border-radius:10px;padding:8px 14px;font-size:15px;font-weight:700">تحديث</button>';
+  d.style.cssText='position:fixed;bottom:70px;left:12px;right:12px;background:#1f3f7a;color:#fff;padding:12px 14px;border-radius:14px;z-index:30;display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:16px;box-shadow:0 6px 18px rgba(0,0,0,.25)';
+  d.innerHTML='<span>فيه تحديث جديد للتطبيق</span><button id="updgo" style="background:#f39c12;color:#1a1a1a;border:0;border-radius:10px;padding:8px 14px;font-size:16px;font-weight:700">تحديث</button>';
   document.body.appendChild(d);
   document.getElementById('updgo').onclick=function(){
     d.remove();
