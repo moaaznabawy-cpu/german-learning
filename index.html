@@ -1493,6 +1493,44 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-18", lvl:"B1", t:"المبني للمجهول مع فعل مساعد (لازم يتصلّح / ينفع يتغيّر)", de:"Passiv mit Modalverben",
+ intro:`<p>في b1-11 اتعلمت <span class="de">Das wird gemacht</span> (بيتعمل). لو عايز تضيف «لازم» أو «ينفع» أو «ممنوع»، الفعل المساعد بييجي في المكان التاني، و<span class="de">werden</span> بيفضل في الآخر في المصدر:</p>
+ <p><span class="de">Das Gerät muss repariert werden.</span> (الجهاز لازم يتصلّح.)</p>
+ <p><span class="de">Der Auftrag kann nicht mehr geändert werden.</span> (الطلب مينفعش يتغيّر تاني.)</p>
+ <p><span class="de">Das darf nicht geöffnet werden.</span> (ده ممنوع يتفتح.)</p>
+ <p>الترتيب ثابت: <b>modal + … + Partizip II + werden</b>. الفعل المساعد بيتصرّف على الفاعل، والـ<span class="de">werden</span> بيفضل مصدر في الآخر.</p>
+ <div class="note"><b>القاعدة في سطر:</b> المبني للمجهول مع فعل مساعد = <span class="de">muss / kann / darf / soll</span> + التصريف التالت + <span class="de">werden</span>. ومينفعش <span class="de">werden</span> يتصرّف هنا.</div>`,
+ ex:{de:"Das Gerät muss bis Freitag repariert werden.",ar:"الجهاز لازم يتصلّح قبل الجمعة."},
+ words:[W("Auftrag","الطلب (تكليف شغل)","der","Aufträge"),W("Kostenvoranschlag","عرض سعر مبدئي","der","Kostenvoranschläge"),W("Tastatur","الكيبورد","die","Tastaturen"),W("ersetzen","يستبدل"),W("einbauen","يركّب (جوّه)"),W("voraussichtlich","متوقع (على الأرجح)"),W("defekt","بايت / عطلان"),W("Anleitung","تعليمات التشغيل","die","Anleitungen"),W("Kundendienst","خدمة العملاء","der"),W("Werkzeug","العدة","das","Werkzeuge"),W("Kabel","السلك","das","Kabel"),W("Batterie","البطارية","die","Batterien"),W("Bildschirm","الشاشة","der","Bildschirme"),W("Ladegerät","الشاحن","das","Ladegeräte"),W("Umtausch","الاستبدال (ترجيع حاجة)","der"),W("Karton","الكرتونة","der","Kartons")],
+ phrases:[["Das Gerät muss bis Freitag repariert werden.","الجهاز لازم يتصلّح قبل الجمعة."],["Der Auftrag kann nicht mehr geändert werden.","الطلب مينفعش يتغيّر تاني."],["Die Rechnung soll per Überweisung bezahlt werden.","الفاتورة المفروض تتدفع بتحويل بنكي."],["Die Teile müssen zuerst geprüft werden.","القطع لازم تتفحص الأول."],["Das Paket kann morgen abgeholt werden.","الباكيت ينفع ياخدوه بكرة."],["Leider kann das nicht kostenlos ersetzt werden.","للأسف ده مينفعش يتبدّل ببلاش."]],
+ gaps:[
+  {s:"Das Gerät muss heute ___ werden.",a:"repariert",o:["repariert","reparieren","reparierte","reparierend"]},
+  {s:"Der Auftrag kann nicht mehr ___ werden.",a:"geändert",o:["geändert","ändern","änderte","ändernd"]},
+  {s:"Die Rechnung soll bis Freitag ___ werden.",a:"bezahlt",o:["bezahlt","bezahlen","bezahlte","bezahlend"]},
+  {s:"Das Paket muss persönlich ___ werden.",a:"abgeholt",o:["abgeholt","abholen","abholte","abholend"]},
+  {s:"Der Drucker darf nicht ___ werden.",a:"benutzt",o:["benutzt","benutzen","benutzte","benutzend"]},
+  {s:"Wann ___ das Fahrrad repariert werden?",a:"kann",o:["kann","können","kannst","können wir"]},
+  {s:"Die Teile müssen zuerst ___ werden.",a:"geprüft",o:["geprüft","prüfen","prüfte","prüfend"]}
+ ],
+ tiles:[["Das Gerät muss repariert werden","الجهاز لازم يتصلّح"],["Der Auftrag kann nicht geändert werden","الطلب مينفعش يتغيّر"],["Die Teile müssen geprüft werden","القطع لازم تتفحص"],["Das Paket kann morgen abgeholt werden","الباكيت ينفع ياخدوه بكرة"]],
+ qs:[
+  {q:"المبني للمجهول مع فعل مساعد بيتكوّن إزاي؟",o:["فعل مساعد + التصريف التالت + werden","werden + المصدر","فعل مساعد + المصدر","haben + التصريف التالت"],a:0},
+  {q:"«الجهاز لازم يتصلّح» بالألماني؟",o:["Das Gerät muss repariert werden.","Das Gerät muss reparieren werden.","Das Gerät muss repariert.","Das Gerät muss werden repariert."],a:0},
+  {q:"أي جملة صح؟",o:["Der Auftrag kann morgen abgeholt werden.","Der Auftrag kann morgen abholen werden.","Der Auftrag kann morgen abgeholt.","Der Auftrag kann werden morgen abgeholt."],a:0},
+  {q:"إيه معنى <span class='de'>der Kostenvoranschlag</span>؟",o:["عرض سعر مبدئي","الفاتورة النهائية","الضمان","التعليمات"],a:0},
+  {q:"كلمة «يستبدل» بالألماني؟",o:["ersetzen","prüfen","einbauen","abholen"],a:0},
+  {q:"الفعل المساعد بيروح فين في الجملة؟",o:["المكان التاني، وwerden آخر الجملة","آخر الجملة","أول الجملة","قبل التصريف التالت"],a:0},
+  {q:"أي جملة فيها منع؟",o:["Das darf nicht geöffnet werden.","Das muss geöffnet werden.","Das kann geöffnet werden.","Das wird geöffnet."],a:0}
+ ],
+ dlg:{title:"في محل التصليح",turns:[
+  {o:"Guten Tag, was kann ich für Sie tun?",oa:"يوم سعيد، أقدر أساعدك في إيه؟",me:["Mein Laptop ist defekt, er muss repariert werden.","Mein Laptop ist defekt, er muss reparieren werden.","Mein Laptop ist defekt, er muss repariert.","Mein Laptop ist defekt, muss er repariert werden."]},
+  {o:"Das kann ich erst prüfen. Es dauert etwa eine Woche.",oa:"لازم أفحصه الأول. بياخد حوالي أسبوع.",me:["Kann ein Ersatzteil eingebaut werden?","Kann ein Ersatzteil einbauen werden?","Kann ein Ersatzteil eingebaut?","Kann werden ein Ersatzteil eingebaut?"]},
+  {o:"Wahrscheinlich ja. Ein Kostenvoranschlag wird per E-Mail geschickt.",oa:"غالبًا أيوه. عرض السعر المبدئي هيتبعت بالإيميل.",me:["Gut, dann kann der Auftrag sofort erteilt werden.","Gut, dann kann der Auftrag sofort erteilen werden.","Gut, dann kann der Auftrag sofort erteilt.","Gut, dann der Auftrag kann sofort erteilt werden."]},
+  {o:"Alles klar. Sie werden benachrichtigt, sobald es fertig ist.",oa:"تمام. هنبلغك أول ما يخلص.",me:["Danke, ich hoffe, es kann bald abgeholt werden.","Danke, ich hoffe, es kann bald abholen werden.","Danke, ich hoffe, es kann bald abgeholt.","Danke, ich hoffe, es kann werden bald abgeholt."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2787,7 +2825,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 30 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 31 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3042,7 +3080,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 30 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 31 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
