@@ -1416,6 +1416,45 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-16", lvl:"B1", t:"روابط مزدوجة (يا ... يا / سواء ... أو / لا ... ولا / كل ما ... كل ما)", de:"Zweiteilige Konnektoren",
+ intro:`<p>في B1 بتبدأ تربط جملتين بأداتين مع بعض، وكل أداة ليها شريك ثابت:</p>
+ <p><span class="de">entweder … oder</span> (يا ... يا): واحد بس من الاتنين هيحصل. <span class="de">Entweder wir fahren mit dem Zug, oder wir nehmen das Auto.</span></p>
+ <p><span class="de">sowohl … als auch</span> (سواء ... أو / الاتنين مع بعض): الاتنين صح. <span class="de">Sie spricht sowohl Deutsch als auch Englisch.</span></p>
+ <p><span class="de">weder … noch</span> (لا ... ولا): الاتنين مش صح، وهي نفي في نفسها — مابنجيبش معاها <span class="de">nicht</span>. <span class="de">Ich trinke weder Kaffee noch Tee.</span></p>
+ <p><span class="de">je … desto</span> (كل ما ... كل ما): بعد <span class="de">je</span> الفعل بيروح الآخر، وبعد <span class="de">desto</span> الفعل بييجي على طول بعده. <span class="de">Je mehr ich übe, desto besser werde ich.</span></p>
+ <p><span class="de">zwar … aber</span> (أيوه كده، بس): بتعترف بحاجة وبعدين تحط استثناء. <span class="de">Zwar ist die Wohnung klein, aber sie ist sehr hell.</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> الأداتين بيجيبوا بعض، ومينفعش تخلط بينهم. ولو الجملة بدأت بـ<span class="de">zwar</span> أو <span class="de">desto</span>، الفعل بييجي بعديهم على طول.</div>`,
+ ex:{de:"Entweder wir nehmen das günstigere Angebot, oder wir warten noch eine Woche.",ar:"يا ناخد العرض الأرخص، يا نستنى أسبوع كمان."},
+ words:[W("Auswahl","الاختيار من بين حاجات","die"),W("Entscheidung","القرار","die"),W("Vorteil","الميزة","der"),W("Nachteil","العيب","der"),W("Vergleich","المقارنة","der"),W("vergleichen","يقارن"),W("Unterschied","الفرق","der"),W("Durchschnitt","المتوسط","der"),W("beide","الاتنين"),W("Rabatt","الخصم","der"),W("Qualität","الجودة","die"),W("entscheiden","يقرر (يستقر على رأي)"),W("abwägen","يوازن بين حاجتين"),W("Kompromiss","حل وسط","der"),W("mindestens","على الأقل"),W("lohnen","يستاهل (يستحق)")],
+ phrases:[["Ich vergleiche die beiden Angebote, bevor ich mich entscheide.","بقارن بين العرضين قبل ما أقرر."],["Entweder nehmen wir das günstigere, oder wir warten noch.","يا ناخد الأرخص، يا نستنى كمان."],["Der Preis ist niedriger, aber die Qualität ist auch schlechter.","السعر أقل، بس الجودة كمان أوحش."],["Je länger ich überlege, desto unsicherer werde ich.","كل ما أفكر أطول، كل ما أبقى أقل تأكيد."],["Beide haben Vor- und Nachteile.","الاتنين ليهم مزايا وعيوب."],["Letztendlich habe ich mich für das kleinere Modell entschieden.","في الآخر استقريت على الموديل الأصغر."]],
+ gaps:[
+  {s:"Entweder wir fahren mit dem Zug, ___ wir nehmen das Auto.",a:"oder",o:["oder","sondern","noch","als"]},
+  {s:"Ich trinke weder Kaffee ___ Tee.",a:"noch",o:["noch","oder","als auch","auch"]},
+  {s:"Sie spricht ___ Deutsch als auch Englisch.",a:"sowohl",o:["sowohl","entweder","weder","zwar"]},
+  {s:"Je mehr ich übe, ___ besser werde ich.",a:"desto",o:["desto","je","als","wie"]},
+  {s:"Zwar ist die Wohnung klein, ___ sie ist sehr hell.",a:"aber",o:["aber","sondern","deshalb","trotzdem"]},
+  {s:"Ich habe ___ Zeit noch Lust.",a:"weder",o:["weder","entweder","sowohl","zwar"]},
+  {s:"___ du früher kommst, desto mehr schaffen wir.",a:"Je",o:["Je","Desto","Als","Wie"]}
+ ],
+ tiles:[["Entweder wir fahren mit dem Zug oder wir nehmen das Auto","يا نروح بالقطر يا ناخد العربية"],["Ich trinke weder Kaffee noch Tee","أنا مش بشرب قهوة ولا شاي"],["Je mehr ich übe desto besser werde ich","كل ما أتمرن أكتر كل ما أبقى أحسن"],["Zwar ist die Wohnung klein aber sie ist sehr hell","أيوه الشقة صغيرة بس منورة جدًا"]],
+ qs:[
+  {q:"entweder … oder معناها إيه؟",o:["يا ... يا (واحد بس من الاتنين)","سواء ... أو (الاتنين)","لا ... ولا","أيوه كده، بس"],a:0},
+  {q:"sowohl … als auch معناها إيه؟",o:["سواء ... أو (الاتنين مع بعض)","يا ... يا","لا ... ولا","كل ما ... كل ما"],a:0},
+  {q:"weder … noch معناها إيه؟",o:["لا ... ولا","يا ... يا","سواء ... أو","أيوه كده، بس"],a:0},
+  {q:"«كل ما ... كل ما» (زيادة متوازية) بتبدأ بإيه؟",o:["Je …, desto …","Zwar …, aber …","Entweder …, oder …","Weder …, noch …"],a:0},
+  {q:"أي جملة صح؟",o:["Zwar ist die Wohnung klein, aber sie ist sehr hell.","Zwar ist die Wohnung klein, aber ist sie sehr hell.","Zwar die Wohnung ist klein, aber sie ist sehr hell.","Zwar ist die Wohnung klein, aber sie sehr hell ist."],a:0},
+  {q:"إيه معنى <span class='de'>der Vorteil</span>؟",o:["الميزة","العيب","المقارنة","الفرق"],a:0},
+  {q:"كلمة «حل وسط» بالألماني؟",o:["der Kompromiss","der Vergleich","der Unterschied","die Auswahl"],a:0}
+ ],
+ dlg:{title:"في المحل بنقارن",turns:[
+  {o:"Guten Tag, kann ich Ihnen helfen?",oa:"يوم سعيد، أقدر أساعدك؟",me:["Ja, ich möchte zwei Modelle vergleichen.","Ja, ich möchte vergleichen zwei Modelle.","Ja, ich will zwei Modelle vergleichen möchte.","Ja, zwei Modelle ich vergleichen möchte."]},
+  {o:"Das eine ist günstiger, das andere hat mehr Funktionen.",oa:"واحد أرخص، والتاني فيه وظايف أكتر.",me:["Dann muss ich abwägen: Preis oder Qualität.","Dann ich muss abwägen: Preis oder Qualität.","Dann muss abwägen ich: Preis oder Qualität.","Dann muss ich abwägen Preis oder Qualität."]},
+  {o:"Wenn Sie beide testen wollen, können Sie sie ausprobieren.",oa:"لو عايز تجرب الاتنين، تقدر تجربهم.",me:["Gut, ich nehme weder das erste noch das zweite sofort.","Gut, ich nehme weder das erste oder das zweite sofort.","Gut, ich nehme weder das erste noch nehmen das zweite sofort.","Gut, ich nehme weder das erste nicht noch das zweite sofort."]},
+  {o:"Nehmen Sie sich Zeit. Wir haben bis 20 Uhr offen.",oa:"خد وقتك. إحنا فاتحين لحد ٨ بالليل.",me:["Danke, ich entscheide mich letztendlich für das günstigere Angebot.","Danke, ich entscheide letztendlich mich für das günstigere Angebot.","Danke, ich mich entscheide letztendlich für das günstigere Angebot.","Danke, ich entscheide mich letztendlich für günstigere Angebot."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2710,7 +2749,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 26 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 27 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -2965,7 +3004,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 26 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 27 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
