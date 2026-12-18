@@ -1607,6 +1607,44 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-21", lvl:"B1", t:"الحكي في الماضي البسيط (Präteritum)", de:"Präteritum: erzählen",
+ intro:`<p>في القصص والحكايات المكتوبة بنحكي بالماضي البسيط (Präteritum): <span class="de">ging</span> مش <span class="de">ist gegangen</span>، و<span class="de">fand</span> مش <span class="de">hat gefunden</span>.</p>
+ <p>الأفعال القوية بتغيّر الحرف اللي في النص: <span class="de">gehen → ging</span> · <span class="de">finden → fand</span> · <span class="de">sehen → sah</span> · <span class="de">kommen → kam</span>.</p>
+ <p>وأهم تلاتة في أي حكاية: <span class="de">sein → war</span>، <span class="de">haben → hatte</span>، و<span class="de">werden → wurde</span>.</p>
+ <p><span class="de">Es war einmal ein König, der keine Zeit hatte.</span> (كان يا ما كان في ملك ماعندوش وقت.)</p>
+ <p>في الكلام اليومي بنفضل Perfekt، لكن Präteritum بييجي في الحكي المكتوب، والأخبار، والحكايات.</p>
+ <div class="note"><b>القاعدة في سطر:</b> الحكي المكتوب = Präteritum. الأفعال القوية بتغيّر حرف النص (gehen → ging)، والأفعال المساعدة: <span class="de">war / hatte / wurde</span>.</div>`,
+ ex:{de:"Es war einmal ein König, der keine Zeit hatte.",ar:"كان يا ما كان في ملك ماعندوش وقت."},
+ words:[W("Erzählung","الحكاية","die","Erzählungen"),W("Handlung","الأحداث","die","Handlungen"),W("Figur","الشخصية (في قصة)","die","Figuren"),W("Schauplatz","المكان اللي بتحصل فيه","der","Schauplätze"),W("Spannung","التشويق","die"),W("Abschnitt","جزء من النص","der","Abschnitte"),W("Kapitel","الفصل","das","Kapitel"),W("Roman","الرواية","der","Romane"),W("Autor","المؤلف","der","Autoren"),W("Ereignis","الواقعة (حاجة حصلت)","das","Ereignisse"),W("Schicksal","المصير","das","Schicksale"),W("Überraschung","المفاجأة","die","Überraschungen"),W("Wendung","التحوّل في الأحداث","die","Wendungen"),W("Hauptfigur","الشخصية الرئيسية","die","Hauptfiguren"),W("Beschreibung","الوصف","die","Beschreibungen"),W("Inhalt","المحتوى","der","Inhalte")],
+ phrases:[["Es war einmal ein König, der keine Zeit hatte.","كان يا ما كان في ملك ماعندوش وقت."],["Sie ging nach Berlin und blieb dort drei Jahre.","راحت برلين وقعدت هناك تلات سنين."],["Plötzlich hörte sie ein lautes Geräusch.","فجأة سمعت صوت عالي."],["Am Ende kam der Held nach Hause zurück.","في الآخر البطل رجع البيت."],["Ich sah ihn, aber er wollte nicht bleiben.","شوفته، بس هو ماكانش عايز يقعد."],["Die Spannung steigt mit jedem Kapitel.","التشويق بيزيد مع كل فصل."]],
+ gaps:[
+  {s:"Es ___ einmal ein König, der keine Zeit hatte.",a:"war",o:["war","ist","wäre","wird"]},
+  {s:"Sie ___ nach Berlin und blieb dort drei Jahre.",a:"ging",o:["ging","geht","gegangen","gehen"]},
+  {s:"Er ___ einen Brief auf dem Tisch.",a:"fand",o:["fand","findet","gefunden","finden"]},
+  {s:"Wir ___ damals kein Geld, aber wir waren glücklich.",a:"hatten",o:["hatten","haben","hätten","hat"]},
+  {s:"Plötzlich ___ sie ein lautes Geräusch.",a:"hörte",o:["hörte","hört","gehört","hören"]},
+  {s:"Der Held ___ am Ende nach Hause zurück.",a:"kam",o:["kam","kommt","gekommen","kommen"]},
+  {s:"Ich ___ ihn, aber er wollte nicht bleiben.",a:"sah",o:["sah","sehe","gesehen","sehen"]}
+ ],
+ tiles:[["Es war einmal ein König der keine Zeit hatte","كان يا ما كان ملك ماعندوش وقت"],["Sie ging nach Berlin und blieb drei Jahre","راحت برلين وقعدت تلات سنين"],["Plötzlich hörte sie ein lautes Geräusch","فجأة سمعت صوت عالي"],["Am Ende kam der Held nach Hause zurück","في الآخر البطل رجع البيت"]],
+ qs:[
+  {q:"الماضي البسيط (Präteritum) بنستخدمه فين أكتر؟",o:["في الحكي المكتوب والقصص","في الكلام اليومي بس","في الأوامر","في الأسئلة بس"],a:0},
+  {q:"ماضي <span class='de'>ist</span> في الحكي؟",o:["war","wäre","wird","wurde"],a:0},
+  {q:"ماضي <span class='de'>geht</span> في الحكي؟",o:["ging","gegangen","gehe","geht"],a:0},
+  {q:"ماضي <span class='de'>findet</span> في الحكي؟",o:["fand","gefunden","finde","findet"],a:0},
+  {q:"ماضي <span class='de'>sieht</span> في الحكي؟",o:["sah","gesehen","sehe","sieht"],a:0},
+  {q:"إيه معنى <span class='de'>die Spannung</span>؟",o:["التشويق","الشخصية","المكان","العنوان"],a:0},
+  {q:"كلمة «الشخصية في قصة» بالألماني؟",o:["die Figur","die Handlung","das Kapitel","der Inhalt"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن رواية",turns:[
+  {o:"Hast du den Roman schon gelesen?",oa:"قريت الرواية خلاص؟",me:["Ja, ich las sie letzte Woche in drei Tagen.","Ja, ich habe sie letzte Woche in drei Tagen lesen.","Ja, ich lese sie letzte Woche in drei Tagen.","Ja, ich gelesen sie letzte Woche in drei Tagen."]},
+  {o:"Worum geht es in der Handlung?",oa:"الأحداث عن إيه؟",me:["Es geht um einen Mann, der seine Familie verlor.","Es geht um einen Mann, der verliert seine Familie.","Es geht um einen Mann, der seine Familie verloren hat war.","Es geht um einen Mann, der hat seine Familie verloren."]},
+  {o:"Und wie war das Ende?",oa:"والنهاية كانت إزاي؟",me:["Am Ende fand er seine Tochter in Alexandria.","Am Ende findet er seine Tochter in Alexandria.","Am Ende gefunden er seine Tochter in Alexandria.","Am Ende er fand seine Tochter in Alexandria."]},
+  {o:"Das klingt spannend. Ich lese es auch!",oa:"ده شكله مشوّق. هقراه أنا كمان!",me:["Gute Idee, die Wendung am Ende überrascht wirklich.","Gute Idee, die Wendung am Ende überraschen wirklich.","Gute Idee, die Wendung am Ende überrascht wirklich ist.","Gute Idee, am Ende die Wendung überrascht wirklich."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2901,7 +2939,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 33 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 34 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3156,7 +3194,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 33 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 34 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
