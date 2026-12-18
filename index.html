@@ -1645,6 +1645,43 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-22", lvl:"B1", t:"جمل الوصل بـwo وwas", de:"Relativsätze: wo & was",
+ intro:`<p>في b1-4 اتعلمت جمل الوصل بالعادي (der / die / das). فيه حالتين بس مختلفين:</p>
+ <p><b>1) المكان:</b> بنستخدم <span class="de">wo</span> بدل حرف الجر + الاسم: <span class="de">Die Stadt, wo ich geboren bin, ist klein.</span> (المدينة اللي اتولدت فيها صغيرة.)</p>
+ <p><b>2) بعد alles / nichts / etwas / viel / das:</b> بنستخدم <span class="de">was</span>: <span class="de">Das ist alles, was ich weiß.</span> · <span class="de">Es gibt viel, was ich noch lernen muss.</span></p>
+ <p>ومتنساش ترتيب الجملة التابعة: الفعل بيروح <b>آخر</b> الجملة: <span class="de">… wo ich geboren <b>bin</b></span>.</p>
+ <div class="note"><b>القاعدة في سطر:</b> مكان → <span class="de">wo</span>. بعد alles / nichts / etwas / viel / das → <span class="de">was</span>. والفعل في آخر الجملة التابعة.</div>`,
+ ex:{de:"Die Stadt, wo ich geboren bin, ist klein.",ar:"المدينة اللي اتولدت فيها صغيرة."},
+ words:[W("Umgebung","المنطقة اللي حوالين المكان","die","Umgebungen"),W("Gelände","أرض/مساحة","das","Gelände"),W("Erlebnis","التجربة اللي عشتها","das","Erlebnisse"),W("Augenblick","لحظة قصيرة","der","Augenblicke"),W("Zeitpunkt","الوقت المحدد","der","Zeitpunkte"),W("Stimmung","المزاج/الجو النفسي","die","Stimmungen"),W("Atmosphäre","الجو العام","die"),W("Eindruck","الانطباع","der","Eindrücke"),W("Nachbarschaft","الحي/الجيران","die","Nachbarschaften"),W("Vielfalt","التنوع","die"),W("Besonderheit","الحاجة المميزة","die","Besonderheiten"),W("Aussicht","المنظر","die","Aussichten"),W("Wanderung","المشية الطويلة","die","Wanderungen"),W("Rand","الطرف/الحافة","der","Ränder"),W("Höhe","الارتفاع","die","Höhen"),W("Ufer","شط البحر/النهر","das","Ufer")],
+ phrases:[["Die Stadt, wo ich geboren bin, ist klein.","المدينة اللي اتولدت فيها صغيرة."],["Das ist alles, was ich darüber weiß.","ده كل اللي أعرفه عن الموضوع ده."],["Es gibt viel, was ich noch lernen muss.","فيه حاجات كتير لسه لازم أتعلمها."],["Das Restaurant, wo wir gestern waren, ist neu.","المطعم اللي كنا فيه امبارح جديد."],["Der Ort, wo wir uns getroffen haben, ist schön.","المكان اللي اتقابلنا فيه حلو."],["Ich habe nichts, was mir helfen könnte.","ماعنديش حاجة تقدر تساعدني."]],
+ gaps:[
+  {s:"Das ist die Stadt, ___ ich geboren bin.",a:"wo",o:["wo","was","das","die"]},
+  {s:"Das ist alles, ___ ich weiß.",a:"was",o:["was","wo","das","dass"]},
+  {s:"Ich kenne einen Ort, ___ man gut schwimmen kann.",a:"wo",o:["wo","was","der","den"]},
+  {s:"Das ist etwas, ___ mich sehr freut.",a:"was",o:["was","wo","das","wer"]},
+  {s:"Der Ort, ___ wir uns getroffen haben, ist schön.",a:"wo",o:["wo","was","der","den"]},
+  {s:"Ich habe nichts, ___ mir helfen könnte.",a:"was",o:["was","wo","das","dass"]},
+  {s:"Es gibt viel, ___ ich noch lernen muss.",a:"was",o:["was","wo","das","dem"]}
+ ],
+ tiles:[["Die Stadt wo ich geboren bin ist klein","المدينة اللي اتولدت فيها صغيرة"],["Das ist alles was ich weiß","ده كل اللي أعرفه"],["Der Ort wo wir uns getroffen haben ist schön","المكان اللي اتقابلنا فيه حلو"],["Ich habe nichts was mir helfen könnte","ماعنديش حاجة تساعدني"]],
+ qs:[
+  {q:"إمتى بنستخدم wo في جملة الوصل؟",o:["لما بنتكلم عن مكان","لما بنتكلم عن شخص","لما بنتكلم عن وقت","لما بنتكلم عن سبب"],a:0},
+  {q:"إمتى بنستخدم was؟",o:["بعد alles / nichts / etwas / das","بعد الأماكن","بعد الأشخاص","بعد الأزمنة"],a:0},
+  {q:"«المدينة اللي اتولدت فيها» بالألماني؟",o:["Die Stadt, wo ich geboren bin.","Die Stadt, was ich geboren bin.","Die Stadt, wo ich geboren habe.","Die Stadt, das ich geboren bin."],a:0},
+  {q:"«ده كل اللي أعرفه» بالألماني؟",o:["Das ist alles, was ich weiß.","Das ist alles, wo ich weiß.","Das ist alles, das ich weiß.","Das ist alles, was ich weißt."],a:0},
+  {q:"الفعل في جملة الوصل بيروح فين؟",o:["آخر الجملة","أول الجملة","المكان التاني","بعد الأداة على طول"],a:0},
+  {q:"إيه معنى <span class='de'>die Umgebung</span>؟",o:["المنطقة اللي حوالين المكان","المدينة الكبيرة","المبنى","الطريق"],a:0},
+  {q:"كلمة «الانطباع» بالألماني؟",o:["der Eindruck","die Stimmung","der Augenblick","das Erlebnis"],a:0}
+ ],
+ dlg:{title:"بنسأل عن مكان",turns:[
+  {o:"Warst du schon in der Stadt, wo ich aufgewachsen bin?",oa:"روحت المدينة اللي اتربيت فيها؟",me:["Ja, die Stadt, wo du aufgewachsen bist, ist wirklich schön.","Ja, die Stadt, was du aufgewachsen bist, ist wirklich schön.","Ja, die Stadt, wo du aufgewachsen hast, ist wirklich schön.","Ja, die Stadt, wo bist du aufgewachsen, ist wirklich schön."]},
+  {o:"Und was hat dir am besten gefallen?",oa:"وإيه اللي عجبك أكتر؟",me:["Alles, was am Fluss liegt, hat mir gefallen.","Alles, wo am Fluss liegt, hat mir gefallen.","Alles, was am Fluss liegt, hat mir gefällt.","Alles, das am Fluss liegt, hat mir gefallen."]},
+  {o:"Kennst du auch die Umgebung?",oa:"تعرف المنطقة اللي حواليها كمان؟",me:["Ein bisschen. Es gibt viel, was ich noch sehen will.","Ein bisschen. Es gibt viel, wo ich noch sehen will.","Ein bisschen. Es gibt viel, was ich noch sehen willst.","Ein bisschen. Es gibt viel, das ich noch sehen will."]},
+  {o:"Dann zeige ich dir den Ort, wo man den besten Kaffee bekommt.",oa:"يبقى أوريك المكان اللي فيه أحسن قهوة.",me:["Sehr gern. Das ist genau das, was ich brauche.","Sehr gern. Das ist genau das, wo ich brauche.","Sehr gern. Das ist genau das, was ich brauchen.","Sehr gern. Das ist genau das, was brauche ich."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2939,7 +2976,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 35 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 36 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3194,7 +3231,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 35 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 36 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
