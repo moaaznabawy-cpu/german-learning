@@ -1682,6 +1682,43 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-23", lvl:"B1", t:"تعبيرات ثابتة: اسم + فعل", de:"Nomen-Verb-Verbindungen",
+ intro:`<p>في الألماني فيه تعبيرات بتتبني من <b>اسم + فعل</b> وبتتستخدم كأنها فعل واحد. الفعل لوحده مش كفاية، والاسم بيفضل زي ما هو:</p>
+ <p><span class="de">eine Rolle spielen</span> (يلعب دور) · <span class="de">Bescheid geben</span> (يبلّغ) · <span class="de">Angst haben</span> (يخاف) · <span class="de">Spaß machen</span> (يبقى ممتع) · <span class="de">Kritik üben</span> (ينتقد) · <span class="de">Abschied nehmen</span> (يودّع)</p>
+ <p>التعبير بياخد تصريف الفعل العادي: <span class="de">Das spielt keine Rolle.</span> · <span class="de">Ich gebe dir morgen Bescheid.</span> · <span class="de">Wir haben viel Spaß gehabt.</span></p>
+ <p>وفي حاجات بتتقال بالتعبير مش بالفعل: بنقول <span class="de">eine Entscheidung treffen</span> أكتر من <span class="de">entscheiden</span> في الكلام الرسمي.</p>
+ <div class="note"><b>القاعدة في سطر:</b> التعبير = اسم ثابت + فعل بيتصرّف. الاسم مابيتغيرش (مش «eine Rolle machen»)، والفعل هو اللي بيتصرّف ويتنفى ويتحول ماضي.</div>`,
+ ex:{de:"Das spielt keine Rolle, wir fangen trotzdem an.",ar:"ده مش فارق، هنبدأ برضه."},
+ words:[W("Rolle","الدور (في موقف أو مسرحية)","die","Rollen"),W("Abschied","الوداع","der","Abschiede"),W("Kritik","النقد","die","Kritiken"),W("Einfluss","التأثير","der","Einflüsse"),W("Zweifel","الشك","der","Zweifel"),W("Mut","الشجاعة","der"),W("Vertrauen","الثقة","das"),W("Respekt","الاحترام","der"),W("Erwartung","التوقع","die","Erwartungen"),W("Angst","الخوف","die","Ängste"),W("Recht","الحق","das","Rechte"),W("Hoffnung","الأمل","die","Hoffnungen"),W("Freude","الفرحة","die","Freuden"),W("Sorge","القلق","die","Sorgen"),W("Gedanke","الفكرة اللي في دماغك","der","Gedanken"),W("Wille","الإرادة","der")],
+ phrases:[["Das spielt keine Rolle, wir fangen trotzdem an.","ده مش فارق، هنبدأ برضه."],["Ich gebe dir morgen Bescheid.","هبلغك بكرة."],["Sie hat Angst vor der Prüfung.","هي خايفة من الامتحان."],["Der Kurs hat mir viel Spaß gemacht.","الكورس كان ممتع جدًا ليا."],["Er hat offene Kritik geübt.","هو انتقد بشكل صريح."],["Wir nehmen Abschied von unseren Freunden.","إحنا بنودّع أصحابنا."]],
+ gaps:[
+  {s:"Das spielt keine ___.",a:"Rolle",o:["Rolle","Rollen","Rolles","Roll"]},
+  {s:"Ich gebe dir morgen ___.",a:"Bescheid",o:["Bescheid","Bescheide","Bescheides","Bescheidung"]},
+  {s:"Sie hat ___ vor der Prüfung.",a:"Angst",o:["Angst","Ängste","ängstlich","Angsten"]},
+  {s:"Der Kurs hat mir viel ___ gemacht.",a:"Spaß",o:["Spaß","Späße","Spaßes","spaßig"]},
+  {s:"Er hat offene ___ geübt.",a:"Kritik",o:["Kritik","Kritiken","Kritikes","kritisch"]},
+  {s:"Wir nehmen ___ von unseren Freunden.",a:"Abschied",o:["Abschied","Abschiede","Abschieds","Abschieden"]},
+  {s:"Ich habe kein ___ mehr, ich gebe auf.",a:"Vertrauen",o:["Vertrauen","Vertrauens","vertrauen","Vertraute"]}
+ ],
+ tiles:[["Das spielt keine Rolle","ده مش فارق"],["Ich gebe dir morgen Bescheid","هبلغك بكرة"],["Sie hat Angst vor der Prüfung","هي خايفة من الامتحان"],["Der Kurs hat mir viel Spaß gemacht","الكورس كان ممتع ليا"]],
+ qs:[
+  {q:"«يلعب دور» بالألماني؟",o:["eine Rolle spielen","eine Rolle machen","eine Rolle haben machen","Rolle spielen eine"],a:0},
+  {q:"«هبلغك» بالألماني؟",o:["Ich gebe dir Bescheid.","Ich mache dir Bescheid.","Ich gebe dir eine Bescheid.","Ich Bescheid gebe dir."],a:0},
+  {q:"«الكورس كان ممتع» بالألماني؟",o:["Der Kurs hat mir Spaß gemacht.","Der Kurs hat mir Spaß gespielt.","Der Kurs hat mir Spaß getan.","Der Kurs war mir Spaß gemacht."],a:0},
+  {q:"«خايف من الامتحان» بالألماني؟",o:["Ich habe Angst vor der Prüfung.","Ich habe Angst von der Prüfung.","Ich bin Angst vor der Prüfung.","Ich mache Angst vor der Prüfung."],a:0},
+  {q:"إيه اللي بيتصرّف في التعبير الثابت؟",o:["الفعل","الاسم","الاتنين","ولا حاجة"],a:0},
+  {q:"إيه معنى <span class='de'>der Mut</span>؟",o:["الشجاعة","الخوف","الشك","الاحترام"],a:0},
+  {q:"كلمة «التوقع» بالألماني؟",o:["die Erwartung","die Freude","die Sorge","der Gedanke"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن شغل جديد",turns:[
+  {o:"Wie war dein erstes Meeting?",oa:"اجتماعك الأول كان إزاي؟",me:["Gut, meine Idee hat eine große Rolle gespielt.","Gut, meine Idee hat eine große Rolle gemacht.","Gut, meine Idee hat gespielt eine große Rolle.","Gut, meine Idee eine große Rolle gespielt hat."]},
+  {o:"Und die Kollegen?",oa:"والزمايل؟",me:["Sie haben mir offene Kritik gegeben.","Sie haben mir offene Kritik gemacht.","Sie haben mir offener Kritik gegeben.","Sie Kritik offene gegeben mir haben."]},
+  {o:"Hast du keine Angst vor der neuen Aufgabe?",oa:"مش خايف من المهمة الجديدة؟",me:["Nein, ich habe Vertrauen in das Team.","Nein, ich habe Vertrauen für das Team.","Nein, ich bin Vertrauen in das Team.","Nein, ich mache Vertrauen in das Team."]},
+  {o:"Dann gebe ich dir morgen Bescheid über den Start.",oa:"يبقى هبلغك بكرة عن البداية.",me:["Danke, ich habe Hoffnung, dass es gut wird.","Danke, ich habe Hoffnung, dass es gut werden.","Danke, ich bin Hoffnung, dass es gut wird.","Danke, ich mache Hoffnung, dass es gut wird."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2976,7 +3013,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 36 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 37 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3231,7 +3268,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 36 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 37 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
