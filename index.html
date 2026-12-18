@@ -505,7 +505,7 @@ const UNITS = [
  ex:{de:"Ich möchte ein Brötchen und einen Kaffee, bitte.",ar:"عايز عيش صغير وقهوة، من فضلك."},
  words:[W("Bier","بيرة","das"),W("Brötchen","عيش صغير","das"),W("Café","قهوة (المكان)","das"),W("Fleisch","لحمة","das"),W("Getränk","مشروب","das"),W("Öl","زيت","das"),W("Salz","ملح","das"),W("Fisch","سمك","der"),W("Kuchen","كيك","der"),W("Reis","رز","der"),W("Salat","سلطة","der"),W("Schinken","لانشون","der"),W("Wein","نبيت","der"),W("Banane","موزة","die"),W("Birne","كمثرى","die"),W("Butter","زبدة","die"),W("Bäckerei","فرن (مخبز)","die"),W("Lokal","مكان أكل","das"),W("Angebot","عرض","das"),W("Kunde","زبون","der"),W("Verkäufer","بائع","der"),W("Appetit","شهية","der"),W("billig","رخيص"),W("bitter","مُر"),W("bestellen","يطلب")],
  phrases:[["Was kostet das Brötchen?","العيش الصغير بكام؟"],["Ich möchte bezahlen, bitte.","عايز أدفع، من فضلك."],["Der Salat ist sehr frisch.","السلطة طازة جدًا."],["Ich esse keinen Fisch.","أنا مش بآكل سمك."],["Das ist zu teuer, das ist nicht billig.","ده غالي أوي، مش رخيص."]],
- gaps:[{s:"___ Banane ist gelb.",a:"Die",o:["Die","Der","Das","Den"]},{s:"Ich möchte ___ Kaffee.",a:"einen",o:["einen","ein","eine","einem"]},{s:"___ Brötchen kostet 50 Cent.",a:"Das",o:["Das","Der","Die","Dem"]},{s:"Ich trinke kein ___. (البيرة)",a:"Bier",o:["Bier","Biers","Biere","Bieren"]},{s:"Der Fisch ist heute ___. (غالي)",a:"teuer",o:["teuer","teure","teures","teuren"]},{s:"Ich möchte ___ Salat.",a:"einen",o:["einen","ein","eine","einem"]},{s:"___ Butter ist im Kühlschrank.",a:"Die",o:["Die","Der","Das","Den"]},{s:"Ich ___ gern Kuchen. (essen)",a:"esse",o:["esse","isst","essen","esst"]}],
+ gaps:[{s:"___ Banane ist gelb.",a:"Die",o:["Die","Der","Das","Den"]},{s:"Ich möchte ___ Tee, bitte.",a:"einen",o:["einen","ein","eine","einem"]},{s:"___ Brötchen kostet 50 Cent.",a:"Das",o:["Das","Der","Die","Dem"]},{s:"Ich trinke kein ___. (البيرة)",a:"Bier",o:["Bier","Biers","Biere","Bieren"]},{s:"Der Fisch ist heute ___. (غالي)",a:"teuer",o:["teuer","teure","teures","teuren"]},{s:"Ich möchte ___ Salat.",a:"einen",o:["einen","ein","eine","einem"]},{s:"___ Butter ist im Kühlschrank.",a:"Die",o:["Die","Der","Das","Den"]},{s:"Ich ___ gern Kuchen. (essen)",a:"esse",o:["esse","isst","essen","esst"]}],
  tiles:[["Was kostet das Brötchen","العيش الصغير بكام"],["Ich möchte bezahlen bitte","عايز أدفع من فضلك"],["Der Salat ist frisch","السلطة طازة"],["Ich trinke keinen Wein","أنا مش بشرب نبيت"],["Die Banane ist billig","الموزة رخيصة"]],
  qs:[{q:"أي أداة مع <span class='de'>Fleisch</span>؟",o:["das","der","die","den"],a:0},{q:"<span class='de'>Was kostet das?</span> معناها؟",o:["ده بكام؟","ده إيه؟","ده فين؟","ده لمين؟"],a:0},{q:"<span class='de'>Ich möchte bezahlen</span> يعني؟",o:["عايز أدفع","عايز آكل","عايز أمشي","عايز أطلب"],a:0},{q:"أي جملة صح؟",o:["Die Banane ist gelb.","Der Banane ist gelb.","Das Banane ist gelb.","Den Banane ist gelb."],a:0},
   {q:"إيه معنى الكلمة <span class='de'>die Bäckerei</span>؟",o:["سلطة","لانشون","فرن (مخبز)","موزة"],a:2}]
@@ -2277,7 +2277,7 @@ const UNITS = [
 ],
  phrases:[["Das Wetter ist furchtbar.","الجو فظيع."],["Das Haus ist hässlich.","البيت وحش الشكل."],["Das Brot ist hart.","العيش جامد."],["Sie ist ein kluges Mädchen.","هي بنت ذكية."],["Das ist komisch.","ده غريب."],["Heute ist es kühl.","النهاردة الجو ساقع."],["Der Film ist langweilig.","الفيلم ممل."],["Das Haus ist sehr modern.","البيت حديث جدًا."],["Natürlich komme ich mit.","طبعًا هاجي معاك."],["Der Ausweis ist nicht mehr gültig.","البطاقة مش سارية تاني."],["Ich bin gleich fertig.","هخلص حالًا."],["Er ist sehr fit.","هو في لياقة عالية."],["Das war eine blöde Idee.","كانت فكرة بايخة."],["Sie hat blonde Haare.","شعرها أشقر."],["Wir sind uns einig.","احنا متفقين."],["Das ist das Gegenteil.","ده العكس."]],
  gaps:[
-  {s:"Das Wetter ist ___.",a:"furchtbar",o:["furchtbar","klug","modern","blond"]},
+  {s:"Das Wetter ist heute wirklich ___.",a:"furchtbar",o:["furchtbar","klug","modern","blond"]},
   {s:"Das Haus ist ___.",a:"hässlich",o:["hässlich","klug","fit","gültig"]},
   {s:"Das Brot ist ___.",a:"hart",o:["hart","kühl","modern","fertig"]},
   {s:"Sie ist ein ___ Mädchen.",a:"kluges",o:["kluges","hartes","kühles","modernes"]},
@@ -2310,7 +2310,7 @@ const UNITS = [
   {s:"Ich habe eine ___ bekommen.",a:"Nachricht",o:["Nachricht","Mode","Kunst","Menge"]},
   {s:"Meine ___ ist voll.",a:"Mailbox",o:["Mailbox","Kreuzung","Kultur","Menge"]},
   {s:"Ich habe keinen ___ zu ihm.",a:"Kontakt",o:["Kontakt","Kredit","Motor","Krimi"]},
-  {s:"Ich brauche einen ___.",a:"Kredit",o:["Kredit","Kontakt","Motor","Laptop"]},
+  {s:"Ich brauche einen ___ von der Bank.",a:"Kredit",o:["Kredit","Kontakt","Motor","Laptop"]},
   {s:"Sie kauft ___.",a:"Kosmetik",o:["Kosmetik","Kultur","Kunst","Mode"]},
   {s:"___ interessiert mich nicht.",a:"Mode",o:["Mode","Menge","Kreuzung","Kosmetik"]},
   {s:"Der ___ ist kaputt.",a:"Motor",o:["Motor","Krimi","Kredit","Kontakt"]},
@@ -2371,7 +2371,7 @@ const UNITS = [
   {s:"Was ist ___?",a:"passiert",o:["passiert","passieren","passiere","passierte"]},
   {s:"Wir ___ einen Ausflug.",a:"planen",o:["planen","plane","plant","geplant"]},
   {s:"Die Kinder ___ Steine.",a:"sammeln",o:["sammeln","sammle","sammelt","gesammelt"]},
-  {s:"Er ist sehr ___.",a:"reich",o:["reich","offen","sauber","privat"]},
+  {s:"Er ist sehr ___, er hat drei Häuser.",a:"reich",o:["reich","offen","sauber","privat"]},
   {s:"Das Zimmer ist ___.",a:"sauber",o:["sauber","reich","romantisch","preiswert"]},
   {s:"Das Auto ist ___.",a:"preiswert",o:["preiswert","sauber","offen","reich"]}
  ],
@@ -2430,7 +2430,7 @@ const UNITS = [
   {s:"Ich habe meinen Pass ___.",a:"verloren",o:["verloren","vergessen","verschoben","verreist"]},
   {s:"Wir haben den Zug ___.",a:"verpasst",o:["verpasst","verloren","vergessen","verboten"]},
   {s:"Wir ___ das Treffen.",a:"verschieben",o:["verschieben","verlieren","vergessen","verbieten"]},
-  {s:"Der Arzt ___ den Patienten.",a:"untersucht",o:["untersucht","übersetzt","vereinbart","versucht"]},
+  {s:"Der Arzt ___ den Patienten jeden Morgen.",a:"untersucht",o:["untersucht","übersetzt","vereinbart","versucht"]},
   {s:"Ich nehme am Kurs ___.",a:"teil",o:["teil","teile","teilt","geteilt"]}
  ],
  tiles:[["Ich habe den Schlüssel vergessen","نسيت المفتاح"],["Ich habe meinen Pass verloren","ضيّعت جواز السفر"],["Wir haben den Zug verpasst","فوّتنا القطر"],["Der Arzt untersucht den Patienten","الدكتور بيفحص المريض"]],
@@ -2517,7 +2517,7 @@ const UNITS = [
   {s:"Ich habe es nicht ___.",a:"gemerkt",o:["gemerkt","merke","merken","merkt"]},
   {s:"___ ist zu Hause.",a:"Niemand",o:["Niemand","Manchmal","Mindestens","Meistens"]},
   {s:"Das ist ein ___ Tipp.",a:"nützlicher",o:["nützlicher","notwendiger","leidender","lügender"]},
-  {s:"Mein ___ tut weh.",a:"Ohr",o:["Ohr","Paar","Tipp","Leute"]},
+  {s:"Mein ___ tut seit gestern weh.",a:"Ohr",o:["Ohr","Paar","Tipp","Leute"]},
   {s:"Die ___ ist gut.",a:"Qualität",o:["Qualität","Lüge","Leute","Paar"]}
  ],
  tiles:[["Die Leute warten vor dem Kino","الناس مستنية قدام السينما"],["Es tut mir leid","أنا آسف"],["Niemand ist zu Hause","محدش في البيت"],["Die Qualität ist gut","الجودة كويسة"]],
@@ -2539,7 +2539,7 @@ const UNITS = [
  phrases:[["Das Wohnzimmer ist groß.","الصالة كبيرة."],["Die Reinigung ist teuer.","المغسلة غالية."],["Mein Nachbar ist Rentner.","جاري متقاعد."],["Das Mittagessen ist um zwei.","الغدا الساعة اتنين."],["Wir wohnen in der Nähe vom Bahnhof.","احنا ساكنين قريب من المحطة."],["Ich esse eine Orange.","بآكل برتقالة."],["Wir bestellen eine Pizza.","هنطلب بيتزا."],["Die Kinder mögen Pommes frites.","العيال بيحبوا البطاطس المحمرة."],["Das Produkt ist neu.","المنتج جديد."],["Das Programm ist interessant.","البرنامج مثير للاهتمام."],["Das Plakat hängt an der Wand.","الملصق معلّق على الحيطة."],["Das Parfüm riecht gut.","العطر ريحته حلوة."],["Ich habe mein Passwort vergessen.","نسيت كلمة السر."],["Meine Papiere sind im Ordner.","أوراقي في الملف."],["Er spart sein Taschengeld.","هو بيوفّر مصروفه."],["Die Webseite ist langsam.","الموقع بطيء."]],
  gaps:[
   {s:"Das ___ ist groß.",a:"Wohnzimmer",o:["Wohnzimmer","Passwort","Plakat","Produkt"]},
-  {s:"Die ___ ist teuer.",a:"Reinigung",o:["Reinigung","Orange","Pizza","Nähe"]},
+  {s:"Die ___ in dieser Straße ist teuer.",a:"Reinigung",o:["Reinigung","Orange","Pizza","Nähe"]},
   {s:"Mein Nachbar ist ___.",a:"Rentner",o:["Rentner","Programm","Produkt","Tipp"]},
   {s:"Das ___ ist um zwei.",a:"Mittagessen",o:["Mittagessen","Programm","Plakat","Passwort"]},
   {s:"Wir wohnen in der ___ vom Bahnhof.",a:"Nähe",o:["Nähe","Orange","Pizza","Reinigung"]},
@@ -2568,13 +2568,13 @@ const UNITS = [
  phrases:[["Er spielt Tennis.","هو بيلعب تنس."],["Wir gehen ins Theater.","احنا رايحين المسرح."],["Das Training beginnt um sechs.","التمرين بيبدأ الساعة ستة."],["Sie trainiert jeden Tag.","هي بتتدرّب كل يوم."],["Volleyball ist mein Lieblingssport.","الكرة الطايرة رياضتي المفضلة."],["Er erzählt einen Witz.","هو بيحكي نكتة."],["Ich mache einen Workshop mit.","بشارك في ورشة."],["Sie zeichnet ein Haus.","هي بترسم بيت."],["Mein Zahn tut weh.","ضرسي بيوجعني."],["Ich übe jeden Tag Deutsch.","بتمرّن على الألماني كل يوم."],["Ich habe überall gesucht.","دورت في كل مكان."],["Das ist typisch für ihn.","ده معتاد منه."],["Die Wäsche ist trocken.","الغسيل ناشف."],["Tschüs, bis morgen!","سلام، لبكرة!"],["Der Titel ist gut.","العنوان حلو."],["Das ist total falsch.","ده غلط تمامًا."]],
  gaps:[
   {s:"Er spielt ___.",a:"Tennis",o:["Tennis","Theater","Witz","Zahn"]},
-  {s:"Wir gehen ins ___.",a:"Theater",o:["Theater","Training","Titel","Tennis"]},
+  {s:"Wir gehen heute Abend ins ___.",a:"Theater",o:["Theater","Training","Titel","Tennis"]},
   {s:"Das ___ beginnt um sechs.",a:"Training",o:["Training","Theater","Witz","Zahn"]},
   {s:"Sie ___ jeden Tag.",a:"trainiert",o:["trainiert","trainiere","trainieren","trainiertet"]},
   {s:"___ ist mein Lieblingssport.",a:"Volleyball",o:["Volleyball","Theater","Titel","Witz"]},
   {s:"Er erzählt einen ___.",a:"Witz",o:["Witz","Zahn","Titel","Workshop"]},
   {s:"Sie ___ ein Haus.",a:"zeichnet",o:["zeichnet","zeichne","zeichnen","gezeichnet"]},
-  {s:"Mein ___ tut weh.",a:"Zahn",o:["Zahn","Witz","Titel","Tennis"]},
+  {s:"Mein ___ tut beim Essen weh.",a:"Zahn",o:["Zahn","Witz","Titel","Tennis"]},
   {s:"Die Wäsche ist ___.",a:"trocken",o:["trocken","typisch","total","überall"]},
   {s:"Das ist ___ falsch.",a:"total",o:["total","trocken","typisch","überall"]}
  ],
@@ -2601,7 +2601,7 @@ const UNITS = [
   {s:"Die Antwort muss ___ sein.",a:"schriftlich",o:["schriftlich","weich","vorher","total"]},
   {s:"Ich mache das ___.",a:"selbst",o:["selbst","vorher","vorwärts","überall"]},
   {s:"Wir ___ uns über die Schule.",a:"unterhalten",o:["unterhalten","unterhalte","unterhältst","unterhaltenet"]},
-  {s:"Ich bin ___.",a:"unterwegs",o:["unterwegs","vorwärts","selbst","weich"]},
+  {s:"Ich bin gerade ___.",a:"unterwegs",o:["unterwegs","vorwärts","selbst","weich"]},
   {s:"Ich ___ das Essen vor.",a:"bereite",o:["bereite","bereitest","bereiten","vorbereitet"]},
   {s:"Geh zwei Schritte ___.",a:"vorwärts",o:["vorwärts","vorher","selbst","weich"]},
   {s:"Du kannst selbst ___.",a:"wählen",o:["wählen","wähle","wählt","gewählt"]},
@@ -2939,7 +2939,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 34 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 35 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3194,7 +3194,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 34 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 35 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
@@ -3271,6 +3271,10 @@ function selfTest(){
   const qLeak=[];
   UNITS.forEach(u=>u.qs.forEach((q,i)=>{const at=toks(q.o[q.a]||""); const pt=toks(q.q); if(at.length&&at.every(t=>pt.includes(t))) qLeak.push(u.id+"#"+i)}));
   T("no multiple-choice question shows its answer in the question ("+qLeak.length+" leaking)"+(qLeak.length?" "+qLeak.slice(0,10).join(","):""),qLeak.length===0);
+  // مفيش جملة فراغ متكررة حرفيًا في وحدتين
+  const gapSeen={}, gapDup=[];
+  UNITS.forEach(u=>u.gaps.forEach((g,i)=>{const k=g.s.trim().toLowerCase(); if(gapSeen[k]) gapDup.push(u.id+"#"+i+" = "+gapSeen[k]); else gapSeen[k]=u.id+"#"+i;}));
+  T("no two gaps repeat the same sentence ("+gapDup.length+" duplicated)"+(gapDup.length?" "+gapDup.slice(0,8).join(","):""),gapDup.length===0);
   PLACE.forEach((p,i)=>T("place"+i,p[2].length===4&&new Set(p[2]).size===4));
   // SRS
   S=blank(); cardUpdate("x",true); const c1=S.cards.x.box; cardUpdate("x",true); const c2=S.cards.x.box; cardUpdate("x",false);
