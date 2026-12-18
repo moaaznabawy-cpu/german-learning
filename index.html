@@ -1796,6 +1796,44 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-26", lvl:"B1", t:"man وjemand وjeder (الكلام عن الناس بشكل عام)", de:"man, jemand, jeder",
+ intro:`<p>لما بتتكلم عن ناس بشكل عام من غير ما تسمّي حد، الألماني عنده كلمات مخصوصة:</p>
+ <p><span class="de">man</span> (الواحد / الناس) — فعلها دايمًا زي هو/هي: <span class="de">In Deutschland trinkt man viel Kaffee.</span> · <span class="de">Hier darf man nicht rauchen.</span></p>
+ <p><span class="de">jemand</span> (حد) و<span class="de">niemand</span> (محدش) — زي الأسماء العادية، وبياخدوا <span class="de">-en</span> في الـAkkusativ: <span class="de">Ich habe jemanden gefragt.</span></p>
+ <p><span class="de">jeder</span> (كل واحد) بيتصرّف زي أداة التعريف: <span class="de">jeder Mann</span> · <span class="de">jede Frau</span> · <span class="de">jedes Kind</span> · <span class="de">alle Leute</span>.</p>
+ <p>و<span class="de">manche</span> (بعض) و<span class="de">einige</span> (شوية) و<span class="de">andere</span> (ناس تانية) للجمع: <span class="de">Manche Leute sind dagegen.</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> <span class="de">man</span> = الواحد (فعل مفرد)، <span class="de">jemand / niemand</span> = حد / محدش، <span class="de">jeder</span> = كل واحد (بيتصرف زي der)، والجمع بـ<span class="de">manche / einige / andere</span>.</div>`,
+ ex:{de:"In Deutschland trinkt man viel Kaffee.",ar:"في ألمانيا الناس بتشرب قهوة كتير."},
+ words:[W("Passant","المارّ","der","Passanten"),W("Anwohner","ساكن في المنطقة","der","Anwohner"),W("Zeuge","الشاهد","der","Zeugen"),W("Fremde","الغريب","der","Fremden"),W("jeder","كل واحد"),W("manche","بعض (ناس)"),W("einige","شوية (ناس)"),W("andere","ناس تانية"),W("anschließend","وبعد كده على طول"),W("selten","نادرًا"),W("häufig","كتير (بشكل متكرر)"),W("Verhalten","السلوك","das"),W("Benehmen","الأدب في التعامل","das"),W("Höflichkeit","الأدب (اللباقة)","die"),W("öffentlich","عام (قدام الناس)"),W("gegenseitig","من الطرفين (بالمثل)")],
+ phrases:[["In Deutschland trinkt man viel Kaffee.","في ألمانيا الناس بتشرب قهوة كتير."],["Hier darf man nicht rauchen.","هنا ممنوع التدخين."],["Ich habe jemanden gefragt, aber niemand wusste es.","سألت حد، بس محدش كان عارف."],["Jeder muss sein Verhalten ändern.","كل واحد لازم يغيّر سلوكه."],["Manche Leute sind dagegen, andere sind dafür.","فيه ناس ضد، وناس مع."],["In der Öffentlichkeit braucht man Höflichkeit.","قدام الناس محتاج لباقة."]],
+ gaps:[
+  {s:"In Deutschland trinkt ___ viel Kaffee.",a:"man",o:["man","Mann","jemand","Leute"]},
+  {s:"Hier darf ___ nicht rauchen.",a:"man",o:["man","Mann","jeder","alle"]},
+  {s:"Ich habe ___ gefragt, aber keiner wusste es.",a:"jemanden",o:["jemanden","jemand","jemandem","jemandes"]},
+  {s:"___ muss sein Verhalten ändern.",a:"Jeder",o:["Jeder","Jede","Jedes","Alle"]},
+  {s:"___ Leute sind dagegen, andere sind dafür.",a:"Manche",o:["Manche","Manch","Mancher","Manchen"]},
+  {s:"___ Kind braucht klare Regeln.",a:"Jedes",o:["Jedes","Jeder","Jede","Jeden"]},
+  {s:"Auf der Straße fragt ___ oft nach dem Weg.",a:"man",o:["man","Mann","jemand","niemand"]}
+ ],
+ tiles:[["In Deutschland trinkt man viel Kaffee","في ألمانيا الناس بتشرب قهوة كتير"],["Hier darf man nicht rauchen","هنا ممنوع التدخين"],["Jeder muss sein Verhalten ändern","كل واحد لازم يغيّر سلوكه"],["Manche Leute sind dagegen","فيه ناس ضد"]],
+ qs:[
+  {q:"man معناها إيه؟",o:["الواحد / الناس بشكل عام","راجل","حد معيّن","محدش"],a:0},
+  {q:"الفعل مع man بيبقى إزاي؟",o:["زي هو / هي (مفرد)","زي إحنا","زي أنت","زي هم"],a:0},
+  {q:"«سألت حد» بالألماني؟",o:["Ich habe jemanden gefragt.","Ich habe jemand gefragt.","Ich habe jemandem gefragt.","Ich habe jemandes gefragt."],a:0},
+  {q:"«كل طفل» بالألماني؟",o:["jedes Kind","jeder Kind","jede Kind","jeden Kind"],a:0},
+  {q:"«محدش» بالألماني؟",o:["niemand","jemand","man","nichts"],a:0},
+  {q:"إيه معنى <span class='de'>das Benehmen</span>؟",o:["الأدب في التعامل","السلوك الغلط","اللباقة الرسمية","الموقف"],a:0},
+  {q:"كلمة «نادرًا» بالألماني؟",o:["selten","häufig","anschließend","gegenseitig"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن العادات",turns:[
+  {o:"Wie ist das eigentlich in Deutschland?",oa:"الحكاية في ألمانيا إزاي؟",me:["Bei uns grüßt man die Nachbarn immer.","Bei uns grüßt Mann die Nachbarn immer.","Bei uns man grüßt die Nachbarn immer.","Bei uns grüßen man die Nachbarn immer."]},
+  {o:"Und was macht man abends?",oa:"وبتعملوا إيه بالليل؟",me:["Meistens trifft man Freunde oder man bleibt zu Hause.","Meistens trifft man Freunde oder man zu Hause bleibt.","Meistens man trifft Freunde oder man bleibt zu Hause.","Meistens trifft Mann Freunde oder man bleibt zu Hause."]},
+  {o:"Ist das überall gleich?",oa:"ده نفس الحكاية في كل مكان؟",me:["Nein, manche Leute machen es anders.","Nein, manch Leute machen es anders.","Nein, mancher Leute machen es anders.","Nein, manchen Leute machen es anders."]},
+  {o:"Und wenn jemand neu in der Nachbarschaft ist?",oa:"ولو حد جديد في الحي؟",me:["Dann bringt man meistens etwas mit und sagt Hallo.","Dann bringt Mann meistens etwas mit und sagt Hallo.","Dann man bringt meistens etwas mit und sagt Hallo.","Dann bringt man meistens etwas mit und sagt man Hallo."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -3090,7 +3128,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 39 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 40 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3345,7 +3383,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 39 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 40 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
