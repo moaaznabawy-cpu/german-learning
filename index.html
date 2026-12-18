@@ -1757,6 +1757,45 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-25", lvl:"B1", t:"الشرط غير الحقيقي في الحاضر (لو كنت غني)", de:"Konjunktiv II: irreale Bedingung",
+ intro:`<p>في b1-17 اتعلمت الماضي المتخيل (لو كنت عرفت). ده الشرط غير الحقيقي في <b>الحاضر</b>: حاجة نفسي فيها بس مش واقع.</p>
+ <p>الطريقة: <span class="de">wenn</span> + <span class="de">wäre / hätte</span> … و<span class="de">würde</span> + المصدر في الجزء التاني:</p>
+ <p><span class="de">Wenn ich reich wäre, würde ich eine Weltreise machen.</span> (لو كنت غني كنت عملت رحلة حوالين العالم.)</p>
+ <p><span class="de">Wenn ich mehr Zeit hätte, würde ich mehr lesen.</span></p>
+ <p>وكمان <span class="de">würde</span> لوحدها للأمنيات المؤدبة: <span class="de">Ich würde gerne im Ausland arbeiten.</span> وكمان <span class="de">An deiner Stelle würde ich das Angebot annehmen.</span></p>
+ <p>خد بالك من الفرق: <span class="de">Wenn ich Zeit habe, …</span> (ممكن تحصل) مقابل <span class="de">Wenn ich Zeit hätte, …</span> (تخيّل، مش واقع).</p>
+ <div class="note"><b>القاعدة في سطر:</b> الشرط غير الحقيقي = <span class="de">wenn</span> + <span class="de">wäre / hätte</span>، والجزء التاني <span class="de">würde</span> + المصدر.</div>`,
+ ex:{de:"Wenn ich reich wäre, würde ich eine Weltreise machen.",ar:"لو كنت غني كنت عملت رحلة حوالين العالم."},
+ words:[W("Reichtum","الغنى","der"),W("Armut","الفقر","die"),W("Vorstellung","التصوّر","die","Vorstellungen"),W("Fantasie","الخيال","die","Fantasien"),W("ideal","مثالي"),W("perfekt","ممتاز (مفيش أحسن)"),W("Weltreise","رحلة حوالين العالم","die","Weltreisen"),W("Abenteuer","المغامرة","das","Abenteuer"),W("Freiheit","الحرية","die"),W("Gesundheit","الصحة","die"),W("Frieden","السلام","der"),W("Zukunft","المستقبل","die"),W("Zufall","الصدفة","der","Zufälle"),W("Karriere","المسار المهني","die","Karrieren"),W("Bildung","التعليم","die"),W("Traumziel","الهدف اللي بتحلم بيه","das","Traumziele")],
+ phrases:[["Wenn ich reich wäre, würde ich eine Weltreise machen.","لو كنت غني كنت عملت رحلة حوالين العالم."],["Ich würde gerne im Ausland arbeiten.","كنت أتمنى أشتغل برّه."],["An deiner Stelle würde ich das Angebot annehmen.","في مكانك كنت قبلت العرض."],["Wenn ich mehr Zeit hätte, würde ich mehr lesen.","لو كان عندي وقت أكتر كنت قريت أكتر."],["Gesundheit und Frieden sind wichtiger als Reichtum.","الصحة والسلام أهم من الغنى."],["Es war reiner Zufall, dass wir uns getroffen haben.","كان صدفة بحتة إننا اتقابلنا."]],
+ gaps:[
+  {s:"Wenn ich reich ___, würde ich um die Welt reisen.",a:"wäre",o:["wäre","bin","war","werde"]},
+  {s:"Wenn ich mehr Zeit ___, würde ich mehr lesen.",a:"hätte",o:["hätte","habe","hatte","werde"]},
+  {s:"Ich ___ gern nach Japan fliegen.",a:"würde",o:["würde","werde","wurde","wäre"]},
+  {s:"An deiner Stelle ___ ich das Angebot annehmen.",a:"würde",o:["würde","werde","wurde","wäre"]},
+  {s:"Könntest du mir helfen, wenn du Zeit ___?",a:"hättest",o:["hättest","hast","hattest","wirst"]},
+  {s:"Wenn ich du ___, würde ich mit dem Chef reden.",a:"wäre",o:["wäre","bin","war","werde"]},
+  {s:"Wir ___ gerne ein Haus kaufen, aber wir haben kein Geld.",a:"würden",o:["würden","werden","wurden","wären"]}
+ ],
+ tiles:[["Wenn ich reich wäre würde ich eine Weltreise machen","لو كنت غني كنت عملت رحلة حوالين العالم"],["Ich würde gerne im Ausland arbeiten","كنت أتمنى أشتغل برّه"],["An deiner Stelle würde ich das Angebot annehmen","في مكانك كنت قبلت العرض"],["Wenn ich mehr Zeit hätte würde ich mehr lesen","لو كان عندي وقت أكتر كنت قريت أكتر"]],
+ qs:[
+  {q:"الشرط غير الحقيقي في الحاضر بيتكوّن إزاي؟",o:["wenn + wäre / hätte، والجزء التاني würde + المصدر","wenn + ist / hat، والجزء التاني Präsens","wenn + war / hatte، والجزء التاني Perfekt","wenn + wird، والجزء التاني Futur"],a:0},
+  {q:"«لو كنت غني كنت سافرت» بالألماني؟",o:["Wenn ich reich wäre, würde ich reisen.","Wenn ich reich bin, würde ich reisen.","Wenn ich reich wäre, werde ich reisen.","Wenn ich reich war, würde ich reisen."],a:0},
+  {q:"«كنت هساعدك لو كان عندي وقت» بالألماني؟",o:["Ich würde dir helfen, wenn ich Zeit hätte.","Ich helfe dir, wenn ich Zeit hätte.","Ich würde dir helfen, wenn ich Zeit habe.","Ich würde dir helfen, wenn ich Zeit hatte."],a:0},
+  {q:"الفرق بين «wenn ich Zeit habe» و«wenn ich Zeit hätte»؟",o:["الأولى حقيقية (ممكن تحصل)، والتانية تخيّل","الاتنين نفس المعنى","الأولى تخيّل والتانية حقيقة","التانية ماضي"],a:0},
+  {q:"إيه معنى <span class='de'>die Freiheit</span>؟",o:["الحرية","الصحة","السعادة","المستقبل"],a:0},
+  {q:"كلمة «المستقبل» بالألماني؟",o:["die Zukunft","die Vorstellung","die Fantasie","das Abenteuer"],a:0},
+  {q:"«لو كنت مكانك» بالألماني؟",o:["An deiner Stelle","An deinem Platz","In deiner Stelle","Auf deiner Stelle"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن أحلامنا",turns:[
+  {o:"Was würdest du machen, wenn du viel Geld hättest?",oa:"هتعمل إيه لو كان معاك فلوس كتير؟",me:["Wenn ich viel Geld hätte, würde ich eine Weltreise machen.","Wenn ich viel Geld habe, würde ich eine Weltreise machen.","Wenn ich viel Geld hätte, werde ich eine Weltreise machen.","Wenn ich viel Geld hätte, würde ich eine Weltreise gemacht."]},
+  {o:"Und was wäre dein Traumziel?",oa:"وإيه هدفك اللي بتحلم بيه؟",me:["Ich würde gerne nach Japan fliegen.","Ich werde gerne nach Japan fliegen.","Ich würde gerne nach Japan geflogen.","Ich würde gerne nach Japan fliege."]},
+  {o:"Würdest du dort auch arbeiten?",oa:"هتشتغل هناك كمان؟",me:["Ja, wenn ich die Sprache könnte, würde ich dort arbeiten.","Ja, wenn ich die Sprache kann, würde ich dort arbeiten.","Ja, wenn ich die Sprache könnte, werde ich dort arbeiten.","Ja, wenn ich die Sprache könnte, würde ich dort gearbeitet."]},
+  {o:"Das klingt nach einem guten Plan!",oa:"ده شكله خطة كويسة!",me:["Finde ich auch, aber zuerst muss ich Deutsch lernen.","Finde ich auch, aber zuerst ich muss Deutsch lernen.","Finde ich auch, aber zuerst muss ich Deutsch gelernt.","Finde ich auch, aber zuerst muss lernen ich Deutsch."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -3051,7 +3090,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 38 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 39 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3306,7 +3345,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 38 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 39 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
