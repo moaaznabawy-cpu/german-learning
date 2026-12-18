@@ -66,6 +66,13 @@ for (const m of content.matchAll(/[A-Za-zÄÖÜäöüß]{3,}/g)) appWords.add(fo
 const appExact = appWords;
 const appKeys = new Set([...appWords].map(key));
 
+// A headword can be a phrase ("auf jeden Fall"). Those can never match a single
+// token, so they are looked for as a phrase in the same DATA text, with
+// punctuation flattened to spaces so a sentence still counts.
+const foldText = (t) =>
+  t.normalize('NFC').toLowerCase().replace(/[.,;:!?"'()]/g, ' ').replace(/\s+/g, ' ');
+const DATA_TEXT = ' ' + foldText(content) + ' ';
+
 const covered = [];
 const missing = [];
 for (const entry of LIST.words) {
@@ -73,7 +80,8 @@ for (const entry of LIST.words) {
   const k = key(entry);
   const byStem = k.length >= 3 && appKeys.has(k);
   const byCompound = [...appExact].some((w) => w.endsWith(' ' + fold(entry)) || w.endsWith(fold(entry)) && w.length > fold(entry).length + 2);
-  (exact || byStem || byCompound ? covered : missing).push(entry);
+  const byPhrase = fold(entry).includes(' ') && DATA_TEXT.includes(' ' + fold(entry) + ' ');
+  (exact || byStem || byCompound || byPhrase ? covered : missing).push(entry);
 }
 
 const pct = ((covered.length / LIST.words.length) * 100).toFixed(1);
