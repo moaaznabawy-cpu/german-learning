@@ -1531,6 +1531,44 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-19", lvl:"B1", t:"المصدر مع zu (ناوي يعمل / وعد يعمل)", de:"Infinitiv mit zu",
+ intro:`<p>أفعال زي <span class="de">vorhaben</span> (ناوي)، <span class="de">versprechen</span> (يوعد)، <span class="de">vergessen</span> (ينسى)، <span class="de">hoffen</span> (يأمل)، <span class="de">bitten</span> (يطلب من حد) و<span class="de">vorschlagen</span> (يقترح) بياخدوا فعل تاني معاهم. الفعل التاني بييجي في الآخر بـ<span class="de">zu</span>:</p>
+ <p><span class="de">Ich habe vor, im Sommer die Prüfung zu machen.</span> (ناوي أعمل الامتحان في الصيف.)</p>
+ <p>ونفس الحكاية بعد الصفات والأسماء: <span class="de">Es ist wichtig, jeden Tag zu üben.</span> و<span class="de">Ich habe keine Lust, heute zu lernen.</span></p>
+ <p>الفعل المنفصل بيدخل <span class="de">zu</span> في النص: <span class="de">anfangen → an<b>zu</b>fangen</span>، <span class="de">mitnehmen → mit<b>zu</b>nehmen</span>.</p>
+ <p>ومع الأفعال المساعدة (müssen / können / wollen) مابنحطش <span class="de">zu</span> خالص: <span class="de">Ich muss heute lernen.</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> بعد أفعال زي vorhaben / versprechen / vergessen / bitten بنحط <span class="de">zu</span> + المصدر في آخر الجملة، والفعل المنفصل بيتقسم حوالين <span class="de">zu</span>.</div>`,
+ ex:{de:"Ich habe vor, im Sommer die B1-Prüfung zu machen.",ar:"ناوي أعمل امتحان B1 في الصيف."},
+ words:[W("versprechen","يوعد"),W("bitten","يطلب من حد"),W("freuen","يفرح (يبقى مبسوط)"),W("nötig","ضروري (محتاج)"),W("sinnvoll","منطقي ومفيد"),W("unnötig","مش ضروري"),W("schaffen","يقدر يخلّص"),W("Ziel","الهدف","das","Ziele"),W("Vorsatz","القرار اللي ناوي تعمله","der","Vorsätze"),W("Anfang","البداية","der","Anfänge"),W("Ende","آخر حاجة (الختام)","das","Enden"),W("Liste","الليستة","die","Listen"),W("Schritt","الخطوة","der","Schritte"),W("Reihenfolge","الترتيب","die","Reihenfolgen"),W("Mühe","المجهود","die"),W("bemühen","يتعب نفسه (يحاول بجد)")],
+ phrases:[["Ich habe vor, im Sommer die Prüfung zu machen.","ناوي أعمل الامتحان في الصيف."],["Er hat versprochen, mir beim Umzug zu helfen.","هو وعدني يساعدني في النقلة."],["Es ist sinnvoll, jeden Tag zehn Minuten zu üben.","منطقي إنك تمرّن عشر دقايق كل يوم."],["Ich bitte dich, die Liste mitzubringen.","بطلب منك تجيب الليستة معاك."],["Wir haben vergessen, den Termin zu verschieben.","نسينا نأجّل الميعاد."],["Sie hat keine Lust, heute noch etwas zu schaffen.","ملهاش نفس تخلّص حاجة كمان النهاردة."]],
+ gaps:[
+  {s:"Ich habe vor, nächste Woche mit dem Kurs ___.",a:"anzufangen",o:["anzufangen","anfangen","zu anfangen","angefangen"]},
+  {s:"Er hat versprochen, mir zu ___.",a:"helfen",o:["helfen","hilft","geholfen","half"]},
+  {s:"Es ist wichtig, jeden Tag zu ___.",a:"üben",o:["üben","übt","geübt","übte"]},
+  {s:"Ich bitte dich, pünktlich zu ___.",a:"kommen",o:["kommen","kommt","gekommen","kam"]},
+  {s:"Wir haben vergessen, die Liste ___.",a:"mitzunehmen",o:["mitzunehmen","mitnehmen","zu mitnehmen","mitgenommen"]},
+  {s:"Sie hat keine Lust, heute ___.",a:"zu lernen",o:["zu lernen","lernen","gelernt","lernt"]},
+  {s:"Ich hoffe, den Termin nicht zu ___.",a:"verpassen",o:["verpassen","verpasst","verpasse","verpasste"]}
+ ],
+ tiles:[["Ich habe vor im Sommer die Prüfung zu machen","ناوي أعمل الامتحان في الصيف"],["Er hat versprochen mir zu helfen","هو وعد إنه يساعدني"],["Es ist sinnvoll jeden Tag zu üben","منطقي إنك تمرّن كل يوم"],["Ich bitte dich die Liste mitzubringen","بطلب منك تجيب الليستة"]],
+ qs:[
+  {q:"بعد أي أفعال بنستخدم zu + المصدر؟",o:["vorhaben، versprechen، vergessen، hoffen","müssen، können، wollen","bin، bist، ist","habe، hast، hat"],a:0},
+  {q:"«ناوي أبدأ» بالألماني؟",o:["Ich habe vor, anzufangen.","Ich habe vor, anfangen.","Ich habe vor zu anfangen.","Ich habe vor, angefangen."],a:0},
+  {q:"الفعل المنفصل بيتحط معاه zu إزاي؟",o:["zu بين المقطع والفعل (an-zu-fangen)","zu قبل الفعل كله","zu بعد الفعل","مابيتحطش zu خالص"],a:0},
+  {q:"«مهم إنك تمرّن كل يوم» بالألماني؟",o:["Es ist wichtig, jeden Tag zu üben.","Es ist wichtig, jeden Tag üben.","Es ist wichtig zu jeden Tag üben.","Es ist wichtig, jeden Tag geübt."],a:0},
+  {q:"مع الأفعال المساعدة (müssen / können) بنحط zu؟",o:["لأ، مابنحطش zu","أيوه دايمًا","بس في الماضي","بس مع أنا"],a:0},
+  {q:"إيه معنى <span class='de'>der Vorsatz</span>؟",o:["القرار اللي ناوي تعمله","النتيجة","العادة","الترتيب"],a:0},
+  {q:"كلمة «المجهود» بالألماني؟",o:["die Mühe","der Schritt","die Reihenfolge","die Liste"],a:0}
+ ],
+ dlg:{title:"بنتفق على خطة",turns:[
+  {o:"Hast du schon einen Plan für den Kurs?",oa:"عندك خطة للكورس؟",me:["Ja, ich habe vor, jeden Tag eine Stunde zu lernen.","Ja, ich habe vor, jeden Tag eine Stunde lernen.","Ja, ich habe vor zu jeden Tag eine Stunde lernen.","Ja, ich vorhabe, jeden Tag eine Stunde zu lernen."]},
+  {o:"Das ist viel. Schaffst du das wirklich?",oa:"ده كتير. هتقدر عليه فعلًا؟",me:["Ich hoffe, es durchzuhalten.","Ich hoffe, es durchhalten.","Ich hoffe zu es durchzuhalten.","Ich hoffe, es durchgehalten."]},
+  {o:"Und was machst du, wenn du keine Zeit hast?",oa:"وهتعمل إيه لو ماعندكش وقت؟",me:["Dann versuche ich, wenigstens zehn Minuten zu üben.","Dann versuche ich, wenigstens zehn Minuten üben.","Dann versuche ich zu wenigstens zehn Minuten üben.","Dann versuche ich, wenigstens zehn Minuten geübt."]},
+  {o:"Gute Idee. Fangen wir morgen an!",oa:"فكرة كويسة. نبدأ بكرة!",me:["Abgemacht. Ich verspreche, pünktlich anzufangen.","Abgemacht. Ich verspreche, pünktlich anfangen.","Abgemacht. Ich verspreche zu pünktlich anfangen.","Abgemacht. Ich verspreche, pünktlich angefangen."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2825,7 +2863,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 31 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 32 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3080,7 +3118,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 31 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 32 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
