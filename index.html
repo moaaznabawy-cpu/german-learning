@@ -1455,6 +1455,44 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-17", lvl:"B1", t:"الماضي المتخيل: لو كان ... كان", de:"Konjunktiv II: Vergangenheit",
+ intro:`<p>في B1 بتتكلم عن حاجة <b>فاتت</b> وماحصلتش، أو حصلت غلط. الطريقة: <span class="de">hätte</span> أو <span class="de">wäre</span> + التصريف التالت (Partizip II).</p>
+ <p><span class="de">Wenn ich das gewusst hätte, wäre ich früher gekommen.</span> (لو كنت عرفت، كنت جيت بدري.)</p>
+ <p>الفعل اللي بياخد <span class="de">sein</span> في الماضي (الحركة والتغيير) بياخد <span class="de">wäre</span>: <span class="de">Ich wäre zu Hause geblieben.</span> والباقي بياخد <span class="de">hätte</span>.</p>
+ <p>مع الأفعال المساعدة بيتحط في الآخر: <span class="de">Du hättest mich anrufen sollen.</span> (كان المفروض تتصل بيا.)</p>
+ <p>ولو عايز تتمنى حاجة فاتت: <span class="de">Hätte ich doch besser aufgepasst!</span> (يا ريتني كنت خليت بالي!)</p>
+ <div class="note"><b>القاعدة في سطر:</b> الماضي المتخيل = <span class="de">hätte / wäre</span> + التصريف التالت، والفعل المساعد (sollen / können / müssen) بيروح آخر الجملة في المصدر.</div>`,
+ ex:{de:"Wenn ich das gewusst hätte, wäre ich früher gekommen.",ar:"لو كنت عرفت، كنت جيت بدري."},
+ words:[W("bereuen","يندم على"),W("Chance","الفرصة السانحة","die","Chancen"),W("Enttäuschung","خيبة الأمل","die","Enttäuschungen"),W("enttäuscht","مخيَّب"),W("Vorwurf","العتاب","der","Vorwürfe"),W("vorwerfen","يعاتب"),W("Ärger","الزعل (الغيظ)","der"),W("immerhin","برضه (بيخفف الحكم)"),W("Pech","الحظ الوحش","das"),W("Schaden","الضرر","der","Schäden"),W("Versprechen","الوعد","das","Versprechen"),W("verzeihen","يسامح"),W("Bedauern","الأسف","das"),W("Ursache","السبب اللي ورّا حاجة","die","Ursachen"),W("Folge","النتيجة المترتبة","die","Folgen"),W("Missverständnis","سوء الفهم","das","Missverständnisse")],
+ phrases:[["Wenn ich das gewusst hätte, wäre ich früher gekommen.","لو كنت عرفت، كنت جيت بدري."],["Du hättest mich wenigstens anrufen können.","كان على الأقل اتصلت بيا."],["An deiner Stelle wäre ich vorsichtiger gewesen.","في مكانك كنت بقيت أحرص."],["Ich bereue, dass ich die Chance nicht genutzt habe.","أنا نادم إني ماغتنمتش الفرصة."],["Es tut mir leid, das war nicht meine Absicht.","أنا آسف، ده ماكانش قصدي."],["Hätte ich doch besser aufgepasst!","يا ريتني كنت خليت بالي أحسن!"]],
+ gaps:[
+  {s:"Wenn ich das gewusst ___, wäre ich gekommen.",a:"hätte",o:["hätte","würde","werde","bin"]},
+  {s:"Ich ___ dir geholfen, wenn du gefragt hättest.",a:"hätte",o:["hätte","würde","habe","wäre"]},
+  {s:"Wenn wir früher losgefahren ___, hätten wir den Zug bekommen.",a:"wären",o:["wären","würden","werden","sein"]},
+  {s:"Du ___ mich anrufen sollen!",a:"hättest",o:["hättest","würdest","wirst","bist"]},
+  {s:"An deiner Stelle ___ ich zu Hause geblieben.",a:"wäre",o:["wäre","hätte","würde","bin"]},
+  {s:"___ ich doch besser aufgepasst!",a:"Hätte",o:["Hätte","Würde","Wäre","Werde"]},
+  {s:"Es ___ schön gewesen, wenn du gekommen wärst.",a:"wäre",o:["wäre","hätte","würde","ist"]}
+ ],
+ tiles:[["Wenn ich das gewusst hätte wäre ich gekommen","لو كنت عرفت كنت جيت بدري"],["Du hättest mich anrufen sollen","كان المفروض تتصل بيا"],["An deiner Stelle wäre ich zu Hause geblieben","في مكانك كنت قعدت في البيت"],["Hätte ich doch besser aufgepasst","يا ريتني كنت خليت بالي أحسن"]],
+ qs:[
+  {q:"الماضي المتخيل بيتكوّن من إيه؟",o:["hätte / wäre + التصريف التالت","würde + المصدر","haben + المصدر","sein + التصريف التالت"],a:0},
+  {q:"«لو كنت عرفت، كنت جيت» بالألماني؟",o:["Wenn ich das gewusst hätte, wäre ich gekommen.","Wenn ich das wusste, bin ich gekommen.","Wenn ich das gewusst habe, werde ich kommen.","Wenn ich das gewusst hätte, hätte ich gekommen."],a:0},
+  {q:"أي جملة فيها عتاب على حاجة فاتت؟",o:["Du hättest mich anrufen sollen.","Du sollst mich anrufen.","Du hast mich angerufen.","Du rufst mich an."],a:0},
+  {q:"«في مكانك كنت قعدت في البيت» بالألماني؟",o:["An deiner Stelle wäre ich zu Hause geblieben.","An deiner Stelle bin ich zu Hause geblieben.","An deiner Stelle hätte ich zu Hause geblieben.","An deiner Stelle würde ich zu Hause geblieben."],a:0},
+  {q:"إمتى بنستخدم wäre مش hätte؟",o:["مع الأفعال اللي بتاخد sein في الماضي (الحركة والتغيير)","مع كل الأفعال","مع الأفعال اللي بتاخد haben","مع الأفعال المنفصلة بس"],a:0},
+  {q:"إيه معنى <span class='de'>verpassen</span>؟",o:["يفوّت (يضيّع)","يندم على","يعاتب","يوازن"],a:0},
+  {q:"كلمة «خيبة الأمل» بالألماني؟",o:["die Enttäuschung","die Gelegenheit","der Vorwurf","die Verspätung"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن حاجة فاتت",turns:[
+  {o:"Du siehst müde aus. Alles okay?",oa:"شكلك تعبان. كله تمام؟",me:["Ja, ich hätte gestern früher ins Bett gehen sollen.","Ja, ich hätte gehen sollen gestern früher ins Bett.","Ja, ich sollte gestern früher ins Bett gehen hätte.","Ja, ich wäre gestern früher ins Bett gehen sollen."]},
+  {o:"Hast du den Termin verpasst?",oa:"فوّتت الميعاد؟",me:["Nein, aber ich wäre fast zu spät gekommen.","Nein, aber ich hätte fast zu spät gekommen.","Nein, aber ich wäre fast zu spät kommen.","Nein, aber ich bin fast zu spät gekommen wäre."]},
+  {o:"Und was machst du jetzt?",oa:"وهتعمل إيه دلوقتي؟",me:["Ich ärgere mich, aber ich kann es nicht mehr ändern.","Ich ärgere mich, aber ich kann es nicht mehr ändern hätte.","Ich ärgere mich, aber ich nicht ändern kann es mehr.","Ich ärgere mich, aber ich kann nicht mehr ändern es."]},
+  {o:"Das passiert jedem mal. Kopf hoch!",oa:"ده بيحصل لأي حد. متزعلش!",me:["Danke, beim nächsten Mal passe ich besser auf.","Danke, beim nächsten Mal ich passe besser auf.","Danke, beim nächsten Mal passe besser ich auf.","Danke, beim nächsten passe ich Mal besser auf."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2749,7 +2787,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 28 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 29 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3004,7 +3042,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 28 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 29 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
