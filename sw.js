@@ -1,8 +1,14 @@
-var CACHE = 'german-learning-v40';
+var CACHE = 'german-learning-v41';
+// كل ملف بيحمّله التطبيق لازم يكون هنا، عشان أوفلاين يشتغل من أول مرة.
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', function(e){
-  e.waitUntil(caches.open(CACHE).then(function(c){ return c.addAll(FILES); }));
-  self.skipWaiting();
+  e.waitUntil(caches.open(CACHE).then(function(c){
+    return Promise.all(FILES.map(function(f){ return c.add(new Request(f, {cache:'reload'})); }));
+  }));
+  // مابنعملش skipWaiting هنا: التحديث بيستنى المستخدم يضغط «تحديث».
+});
+self.addEventListener('message', function(e){
+  if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
 self.addEventListener('activate', function(e){
   e.waitUntil(caches.keys().then(function(keys){

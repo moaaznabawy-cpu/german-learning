@@ -3128,7 +3128,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 40 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 41 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3379,13 +3379,36 @@ function viewMe(){
   app.innerHTML=head("أنا")+`<main>
   <div class="card"><h3>اسمك</h3><div class="mut">بيتسأل مرة واحدة وبيتحفظ على الجهاز بس، ومش بيتبعت لأي حتة.</div><input id="nm" value="${esc(S.name||"Alex")}" maxlength="24" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccd;font:inherit;margin:8px 0"><button class="btn alt" id="nmsave">حفظ الاسم</button></div>
   <div class="card"><h3>الصوت</h3><div class="mut">${TTS.ok?(TTS.loaded?(TTS.hasDe?"صوت ألماني متاح ✓":"مفيش صوت ألماني متثبّت"):"لسه بيحمّل الأصوات... جرّب الزرار"):"الصوت مش مدعوم"}</div><div class="row"><button class="btn alt" onclick="speak('Guten Tag! Wie geht es dir?')">جرّب 🔊</button><button class="btn alt" onclick="speak('Guten Tag! Wie geht es dir?',true)">🐢 بطيء</button></div></div>
-  <div class="card"><h3>نسخة احتياطية</h3><div class="mut">انسخ النص ده واحتفظ بيه. ولو التقدم ضاع، الصقه في الخانة تحت.</div>
+  <div class="card"><h3>نسخة احتياطية</h3><div class="mut">${PERSIST.supported?(PERSIST.granted?"التخزين دائم على الجهاز ✓":"التخزين مش دائم — المتصفح ممكن يمسح التقدم لو المساحة زحمت"):"المتصفح ده مابيدعمش التخزين الدائم"}</div><div class="mut">نزّل ملف واحتفظ بيه، أو انسخ النص ده. ولو التقدم ضاع، استرجع من الملف أو الصق النص تحت.</div>
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
-  <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
+  <button class="btn" id="expfile">نزّل ملف النسخة الاحتياطية</button>
+  <label class="btn alt" for="impfile" style="display:block;text-align:center;margin-top:10px">استرجع من ملف</label>
+  <input id="impfile" type="file" accept="application/json,.json" style="display:none">
+  <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 40 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 41 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
+  $("#expfile").onclick=()=>{
+    try{
+      const data=JSON.stringify(S,null,1);
+      const b=new Blob([data],{type:"application/json"});
+      const a=document.createElement("a");
+      const d=new Date(); const pad=n=>String(n).padStart(2,"0");
+      a.href=URL.createObjectURL(b);
+      a.download="german-progress-"+d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())+".json";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+      toast("تم تنزيل الملف");
+    }catch(e){toast("مقدرتش أنزّل الملف")}
+  };
+  $("#impfile").onchange=e=>{
+    const f=e.target.files&&e.target.files[0]; if(!f) return;
+    const r=new FileReader();
+    r.onload=()=>{try{const o=JSON.parse(String(r.result));S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(err){toast("الملف مش صحيح")}};
+    r.onerror=()=>toast("مقدرتش أقرا الملف");
+    r.readAsText(f);
+  };
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
 }
 
@@ -3627,6 +3650,16 @@ function viewDash(){
   app.innerHTML=h;
 }
 
+// تخزين دائم: المتصفح مايمسحش التقدم لو المساحة زحمت.
+var PERSIST = {supported:false, granted:false};
+(function(){
+  try{
+    if(navigator.storage && navigator.storage.persist){
+      PERSIST.supported = true;
+      navigator.storage.persist().then(function(g){ PERSIST.granted = !!g; }).catch(function(){});
+    }
+  }catch(e){}
+})();
 (function(){
   load();
   if(location.search.indexOf("selftest")>=0){
@@ -3637,7 +3670,34 @@ function viewDash(){
 })();
 </script>
 <script>
-if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+// تحديث النسخة: لما service worker جديد يخلص تحميل، بنقول للمستخدم بدل ما نسكّت.
+function showUpdateBar(worker){
+  if(document.getElementById('updbar')) return;
+  var d=document.createElement('div');
+  d.id='updbar';
+  d.style.cssText='position:fixed;bottom:70px;left:12px;right:12px;background:#1f3f7a;color:#fff;padding:12px 14px;border-radius:14px;z-index:30;display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:15px;box-shadow:0 6px 18px rgba(0,0,0,.25)';
+  d.innerHTML='<span>فيه تحديث جديد للتطبيق</span><button id="updgo" style="background:#f39c12;color:#1a1a1a;border:0;border-radius:10px;padding:8px 14px;font-size:15px;font-weight:700">تحديث</button>';
+  document.body.appendChild(d);
+  document.getElementById('updgo').onclick=function(){
+    d.remove();
+    try{ worker.postMessage({type:'SKIP_WAITING'}); }catch(e){}
+    setTimeout(function(){ location.reload(); }, 400);
+  };
+}
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){
+    navigator.serviceWorker.register('sw.js').then(function(reg){
+      if(reg.waiting && navigator.serviceWorker.controller) showUpdateBar(reg.waiting);
+      reg.addEventListener('updatefound',function(){
+        var nw=reg.installing;
+        if(!nw) return;
+        nw.addEventListener('statechange',function(){
+          if(nw.state==='installed' && navigator.serviceWorker.controller) showUpdateBar(nw);
+        });
+      });
+    }).catch(function(){});
+  });
+}
 </script>
 </body>
 </html>
