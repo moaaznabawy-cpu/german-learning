@@ -1569,6 +1569,44 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-20", lvl:"B1", t:"الصفة قبل الاسم (نهاية الصفة)", de:"Adjektivdeklination",
+ intro:`<p>لما الصفة تيجي <b>قبل</b> الاسم، بتاخد نهاية بتتغير على حسب أداة التعريف والحالة والجنس: <span class="de">der freundliche Mann</span> مش <span class="de">der freundlich Mann</span>.</p>
+ <p>مع أداة التعريف (der / die / das): المفرد الرفع بياخد <span class="de">-e</span>، والباقي كله <span class="de">-en</span>.</p>
+ <p><span class="de">Der freundliche Mann kommt.</span> · <span class="de">Ich sehe den kleinen Hund.</span> · <span class="de">Mit dem schnellen Zug fahre ich.</span> · <span class="de">Die neuen Wohnungen sind teuer.</span></p>
+ <p>مع <span class="de">ein / eine</span> الصفة بتحمل علامة التعريف اللي الأداة مش بتقولها: <span class="de">ein neues Auto</span> · <span class="de">ein guter Tag</span> · <span class="de">eine ruhige Wohnung</span>.</p>
+ <p>وفي الـDativ المؤنث: <span class="de">in einer ruhigen Wohnung</span>.</p>
+ <div class="note"><b>القاعدة في سطر:</b> بعد أداة التعريف: <span class="de">-e</span> في المفرد الرفع و<span class="de">-en</span> في الباقي. بعد ein/eine: الصفة بتاخد النهاية اللي بتوريك الجنس والحالة.</div>`,
+ ex:{de:"Ich habe ein neues Auto gekauft.",ar:"اشتريت عربية جديدة."},
+ words:[W("altmodisch","قديم الطراز"),W("zuverlässig","بيتعتمد عليه"),W("ordentlich","منظّم"),W("unordentlich","مكرّكب"),W("schüchtern","خجول"),W("neugierig","فضولي"),W("gemütlich","دافي ومريح (جو لطيف)"),W("lustig","بيضحّك (دمه خفيف)"),W("ernst","جاد"),W("locker","مرتاح (مش متشدد)"),W("kompliziert","معقّد"),W("hilfsbereit","بيساعد على طول"),W("ehrgeizig","طمّوح"),W("kreativ","عنده أفكار جديدة"),W("sparsam","بيوفّر (مش مسرف)"),W("großzügig","كريم")],
+ phrases:[["Ich habe ein neues Auto gekauft.","اشتريت عربية جديدة."],["Der freundliche Mann an der Kasse hat mir geholfen.","الراجل الدمث اللي على الكاشير ساعدني."],["Wir wohnen in einer ruhigen Wohnung.","إحنا ساكنين في شقة هادية."],["Mit dem schnellen Zug bin ich in zwei Stunden da.","بالقطر السريع أوصل في ساعتين."],["Das ist ein gutes Buch für Anfänger.","ده كتاب كويس للمبتدئين."],["Die neuen Wohnungen sind leider sehr teuer.","الشقق الجديدة للأسف غالية جدًا."]],
+ gaps:[
+  {s:"Ich habe ein ___ Auto.",a:"neues",o:["neues","neue","neuen","neu"]},
+  {s:"Der ___ Mann wartet draußen.",a:"freundliche",o:["freundliche","freundlicher","freundlichen","freundliches"]},
+  {s:"Ich sehe den ___ Hund.",a:"kleinen",o:["kleinen","kleine","kleiner","kleines"]},
+  {s:"Wir wohnen in einer ___ Wohnung.",a:"ruhigen",o:["ruhigen","ruhige","ruhiger","ruhiges"]},
+  {s:"Das ist ein ___ Buch.",a:"gutes",o:["gutes","gute","guten","gut"]},
+  {s:"Mit dem ___ Zug fahre ich nach Berlin.",a:"schnellen",o:["schnellen","schnelle","schneller","schnelles"]},
+  {s:"Die ___ Wohnungen sind teuer.",a:"neuen",o:["neuen","neue","neuer","neues"]}
+ ],
+ tiles:[["Ich habe ein neues Auto gekauft","اشتريت عربية جديدة"],["Wir wohnen in einer ruhigen Wohnung","إحنا ساكنين في شقة هادية"],["Das ist ein gutes Buch für Anfänger","ده كتاب كويس للمبتدئين"],["Mit dem schnellen Zug bin ich schnell da","بالقطر السريع بوصل بسرعة"]],
+ qs:[
+  {q:"الصفة بعد أداة التعريف في الرفع المفرد المذكر؟",o:["-e (der freundliche Mann)","-en","-er","-es"],a:0},
+  {q:"الصفة بعد ein مع اسم محايد في الرفع؟",o:["-es (ein gutes Buch)","-e","-en","-er"],a:0},
+  {q:"الصفة في الـDativ بعد dem؟",o:["-en (mit dem schnellen Zug)","-e","-es","-er"],a:0},
+  {q:"«عربية جديدة» بالألماني؟",o:["ein neues Auto","ein neue Auto","ein neuen Auto","ein neuer Auto"],a:0},
+  {q:"الصفة مع الجمع بعد die؟",o:["-en (die neuen Wohnungen)","-e","-er","-es"],a:0},
+  {q:"إيه معنى <span class='de'>zuverlässig</span>؟",o:["بيتعتمد عليه","سريع","رخيص","مشغول"],a:0},
+  {q:"كلمة «مريح» بالألماني؟",o:["bequem","gefährlich","höflich","ruhig"],a:0}
+ ],
+ dlg:{title:"بندور على شقة",turns:[
+  {o:"Guten Tag, Sie suchen eine Wohnung?",oa:"يوم سعيد، بتدور على شقة؟",me:["Ja, ich suche eine ruhige Wohnung mit Balkon.","Ja, ich suche eine ruhig Wohnung mit Balkon.","Ja, ich suche eine ruhigen Wohnung mit Balkon.","Ja, ich suche ein ruhige Wohnung mit Balkon."]},
+  {o:"Wir haben hier eine helle Wohnung im dritten Stock.",oa:"عندنا شقة منوّرة في الدور التالت.",me:["Das klingt gut. Ist die Wohnung auch gemütlich?","Das klingt gut. Ist die Wohnung auch gemütlich ist?","Das klingt gut. Ist die gemütliche Wohnung auch?","Das klingt gut. Die Wohnung ist auch gemütlich?"]},
+  {o:"Sehr gemütlich, und die Nachbarn sind freundlich.",oa:"مريحة جدًا، والجيران دمثين.",me:["Und wie hoch ist die Miete für die neue Wohnung?","Und wie hoch ist die Miete für die neuen Wohnung?","Und wie hoch ist die Miete für der neue Wohnung?","Und wie hoch die Miete für die neue Wohnung ist?"]},
+  {o:"Achthundert Euro warm. Ein fairer Preis für diese Lage.",oa:"٨٠٠ يورو شامل، سعر عادل للمنطقة دي.",me:["Das ist ein guter Preis. Ich nehme die Wohnung.","Das ist ein gute Preis. Ich nehme die Wohnung.","Das ist ein guten Preis. Ich nehme die Wohnung.","Das ist ein gutes Preis. Ich nehme die Wohnung."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2863,7 +2901,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 32 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 33 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3118,7 +3156,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 32 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 33 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
