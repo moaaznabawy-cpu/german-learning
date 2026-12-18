@@ -1376,6 +1376,46 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-15", lvl:"B1", t:"الأسئلة غير المباشرة (بأدب)", de:"Indirekte Fragen",
+ intro:`<p>لما تسأل بأدب — في الاستعلامات أو مع حد مش تعرفه — مابنسألش السؤال على طول، بنحط قبله جملة زي <span class="de">Könnten Sie mir sagen</span> (ممكن تقولي) أو <span class="de">Wissen Sie</span> (تعرف).</p>
+ <p>وقتها الفعل بيروح <b>آخر</b> السؤال: <span class="de">Wo ist der Bahnhof?</span> بقت <span class="de">Könnten Sie mir sagen, wo der Bahnhof <b>ist</b>?</span></p>
+ <p>ولو السؤال أصله نعم/لا (مفيش فيه أداة سؤال)، بندخل <span class="de">ob</span> (هل): <span class="de">Kommt der Zug pünktlich?</span> بقت <span class="de">Wissen Sie, <b>ob</b> der Zug pünktlich <b>kommt</b>?</span></p>
+ <p><span class="de">Könnten Sie mir sagen, wo der Bahnhof ist?</span></p>
+ <p><span class="de">Wissen Sie, ob der Zug pünktlich kommt?</span></p>
+ <p><span class="de">Ich möchte fragen, wann der Kurs beginnt.</span></p>
+ <p><span class="de">Darf ich fragen, wo Sie wohnen?</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> أداة السؤال بتفضل في مكانها، والفعل بيروح الآخر، والفاعل بييجي بعد الأداة على طول. ولو مفيش أداة سؤال، بنحط <span class="de">ob</span>.</div>`,
+ ex:{de:"Entschuldigung, könnten Sie mir sagen, wie ich zum Bahnhof komme?",ar:"لو سمحت، ممكن تقولي أوصل للمحطة إزاي؟"},
+ words:[W("Fahrplan","جدول المواعيد","der"),W("Umleitung","التحويلة","die"),W("Fahrkarte","تذكرة السفر","die"),W("Bescheid","الرد (إبلاغ)","der"),W("Wegbeschreibung","وصف الطريق","die"),W("Richtung","الاتجاه","die"),W("abbiegen","يلف (يمين/شمال)"),W("fragen","يسأل"),W("Nachfrage","استفسار","die"),W("Zugverbindung","وصلة القطر","die"),W("Anschlusszug","قطر الربط","der"),W("Wartezeit","وقت الانتظار","die"),W("Fahrgast","راكب","der"),W("Schaffner","الكمسري","der"),W("Sitzplatz","مكان القعدة","der"),W("Halt","الوقفة","der")],
+ phrases:[["Könnten Sie mir sagen, wo der Bahnhof ist?","ممكن تقولي المحطة فين؟"],["Wissen Sie, ob der Zug pünktlich kommt?","تعرف القطر بييجي في الميعاد ولا لا؟"],["Ich möchte fragen, wann der Kurs beginnt.","عايز أسأل الكورس بيبدأ امتى."],["Darf ich fragen, wo Sie wohnen?","ممكن أسأل حضرتك ساكن فين؟"],["Entschuldigung, wie komme ich zum Bahnhof?","لو سمحت، أوصل للمحطة إزاي؟"],["Ich bekomme Bescheid, ob der Zug fährt.","هيبلغوني إذا كان القطر بيقوم ولا لا."]],
+ gaps:[
+  {s:"Könnten Sie mir sagen, wo der Bahnhof ___?",a:"ist",o:["ist","sind","sein","gewesen"]},
+  {s:"Wissen Sie, ___ der Zug pünktlich kommt?",a:"ob",o:["ob","obwohl","trotz","deshalb"]},
+  {s:"Ich möchte fragen, ___ der Kurs beginnt.",a:"wann",o:["wann","obwohl","trotzdem","trotz"]},
+  {s:"Darf ich fragen, wo Sie ___?",a:"wohnen",o:["wohnen","wohnt","wohne","wohnst"]},
+  {s:"Könnten Sie mir sagen, wie ich zum Bahnhof ___?",a:"komme",o:["komme","kommt","kommen","kam"]},
+  {s:"Wissen Sie, ob der Zug ___?",a:"fährt",o:["fährt","fahren","fährst","gefahren"]},
+  {s:"Ich weiß nicht, ___ er kommt oder nicht.",a:"ob",o:["ob","obwohl","deshalb","trotzdem"]}
+ ],
+ tiles:[["Könnten Sie mir sagen wo der Bahnhof ist","ممكن تقولي المحطة فين"],["Wissen Sie ob der Zug pünktlich kommt","تعرف القطر بييجي في الميعاد"],["Ich möchte fragen wann der Kurs beginnt","عايز أسأل الكورس بيبدأ امتى"],["Darf ich fragen wo Sie wohnen","ممكن أسأل حضرتك ساكن فين"]],
+ qs:[
+  {q:"في السؤال غير المباشر الفعل بيروح فين؟",o:["آخر الجملة","أول الجملة","المكان التاني","قبل الفاعل"],a:0},
+  {q:"سؤال نعم/لا غير مباشر بندخل عليه إيه؟",o:["ob","wenn","dass","weil"],a:0},
+  {q:"«ممكن تقولي المحطة فين؟» بالألماني؟",o:["Könnten Sie mir sagen, wo der Bahnhof ist?","Könnten Sie mir sagen, wo ist der Bahnhof?","Könnten Sie mir sagen, wo der Bahnhof?","Könnten Sie sagen mir, wo der Bahnhof ist?"],a:0},
+  {q:"أي جملة صح؟",o:["Wissen Sie, ob der Zug pünktlich kommt?","Wissen Sie, ob der Zug pünktlich kommen?","Wissen Sie, ob kommt der Zug pünktlich?","Wissen Sie, dass ob der Zug kommt?"],a:0},
+  {q:"إيه معنى <span class='de'>der Fahrplan</span>؟",o:["جدول المواعيد","التذكرة","الاتجاه","الوقفة"],a:0},
+  {q:"كلمة «تذكرة السفر» بالألماني؟",o:["die Fahrkarte","der Fahrgast","der Schaffner","die Wartezeit"],a:0},
+  {q:"أي جملة غلط؟",o:["Könnten Sie mir sagen, wo ist der Bahnhof?","Könnten Sie mir sagen, wo der Bahnhof ist?","Wissen Sie, ob der Zug kommt?","Ich möchte fragen, wann der Kurs beginnt."],a:0}
+ ],
+ dlg:{title:"في الاستعلامات",turns:[
+  {o:"Guten Tag, kann ich Ihnen helfen?",oa:"يوم سعيد، أقدر أساعدك؟",me:["Ja, könnten Sie mir sagen, wann der nächste Zug fährt?","Ja, könnten Sie mir sagen, wann fährt der nächste Zug?","Ja, sagen Sie mir wann fährt Zug nächste?","Ja, könnten Sie sagen wann der Zug fährt nächste?"]},
+  {o:"Um 14:20 von Gleis 3.",oa:"الساعة ٢:٢٠ من رصيف ٣.",me:["Wissen Sie, ob ich umsteigen muss?","Wissen Sie, ob muss ich umsteigen?","Wissen Sie, ob ich umsteigen muss nicht?","Wissen ob Sie, ich umsteigen muss?"]},
+  {o:"Nein, der Zug fährt direkt.",oa:"لأ، القطر رايح على طول.",me:["Darf ich fragen, wo ich eine Fahrkarte kaufen kann?","Darf ich fragen, wo kann ich eine Fahrkarte kaufen?","Darf fragen ich, wo ich kaufen eine Fahrkarte?","Darf ich fragen, wo ich eine Fahrkarte kaufen?"]},
+  {o:"Am Schalter dort drüben. Gute Reise!",oa:"من الشباك اللي هناك. رحلة سعيدة!",me:["Vielen Dank. Könnten Sie mir noch sagen, wie lange die Fahrt dauert?","Vielen Dank. Könnten Sie mir sagen noch, wie lange dauert die Fahrt?","Vielen Dank. Wie lange die Fahrt dauert sagen Sie?","Vielen Dank. Könnten Sie sagen mir, wie lange die Fahrt dauert?"]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2670,7 +2710,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${esc(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 25 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 26 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -2925,7 +2965,7 @@ function viewMe(){
   <textarea id="bk" readonly>${esc(JSON.stringify(S))}</textarea>
   <textarea id="rs" placeholder="الصق هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 25 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 26 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#rst").onclick=()=>{if(confirm("تمسح كل التقدم؟")){S=blank();save();location.hash="#/"}};
