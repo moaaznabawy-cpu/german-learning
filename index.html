@@ -1892,6 +1892,44 @@ const UNITS = [
 
 ,
 {
+ id:"b1-28", lvl:"B1", t:"أسئلة وحروف الجر: worauf / darauf", de:"Pronominaladverbien: wo(r)- & da(r)-",
+ intro:`<p>لما السؤال بيرتبط بحرف جر، الألماني مابيسألش «عن إيه» بكلمة واحدة، بيحط حرف الجر مع <span class="de">wo-</span> في الأول: <span class="de">Worauf wartest du?</span> (بتستنى إيه؟) · <span class="de">Worüber freust du dich?</span> · <span class="de">Womit fährst du?</span></p>
+ <p>والرد بيبقى بنفس الحرف مع <span class="de">da-</span>: <span class="de">Ich warte darauf.</span> · <span class="de">Ich freue mich darüber.</span> · <span class="de">Ich fahre damit.</span></p>
+ <p>القاعدة: لو حرف الجر بيبدأ بحرف متحرك، بنحط <b>r</b> في النص: <span class="de">wo + r + auf = worauf</span> · <span class="de">wo + r + über = worüber</span> · <span class="de">da + r + an = daran</span>. ولو بيبدأ بحرف ساكن، مفيش r: <span class="de">womit</span> · <span class="de">wofür</span> · <span class="de">damit</span>.</p>
+ <p>لكن لو اللي بنسأل عنه <b>شخص</b>، مابنستعملش worauf/da-، بنحط حرف الجر وبعده <span class="de">wen</span> أو <span class="de">wem</span>: <span class="de">Auf wen wartest du?</span> — <span class="de">Ich warte auf ihn.</span> · <span class="de">Mit wem sprichst du?</span></p>
+ <p>خد بالك: الفعل هو اللي بيحدد حرف الجر، مش إحنا: <span class="de">warten auf</span> · <span class="de">sich freuen über</span> (على حاجة حصلت) · <span class="de">sich freuen auf</span> (على حاجة جاية) · <span class="de">denken an</span> · <span class="de">sich interessieren für</span>.</p>
+ <div class="note"><b>القاعدة في سطر:</b> حاجة → <span class="de">wo(r)- / da(r)-</span> + حرف الجر. شخص → حرف الجر + <span class="de">wen / wem</span>.</div>`,
+ ex:{de:"Worauf wartest du? — Ich warte auf den Bus.",ar:"بتستنى إيه؟ — مستني الأتوبيس."},
+ words:[W("Vorfreude","الفرحة اللي قبل الحدث","die"),W("Hinweis","التنبيه (ملاحظة تنبّهك)","der","Hinweise"),W("Anlass","المناسبة اللي خلّت الحاجة تحصل","der","Anlässe"),W("Zusammenhang","الارتباط بين حاجتين","der","Zusammenhänge"),W("Bedeutung","المعنى","die","Bedeutungen"),W("Vermutung","التخمين","die","Vermutungen"),W("Neugier","حب الاستطلاع","die"),W("Bedingung","الشرط","die","Bedingungen"),W("Bezug","الصلة (العلاقة)","der"),W("Mitteilung","الإخطار الرسمي","die","Mitteilungen"),W("Tatsache","الحقيقة الواقعة","die","Tatsachen"),W("Sicherheit","الأمان","die"),W("Aufmerksamkeit","الانتباه","die"),W("Verständnis","التفهّم","das"),W("Bereitschaft","الجهوزية للعمل","die"),W("Erlaubnis","الإذن","die")],
+ phrases:[["Worauf wartest du? — Ich warte auf den Bus.","بتستنى إيه؟ — مستني الأتوبيس."],["Worüber freust du dich? — Über die Nachricht.","بتفرح بإيه؟ — بالخبر."],["Womit fährst du zur Arbeit? — Mit dem Fahrrad.","بتروح الشغل بإيه؟ — بالعجلة."],["Woran denkst du gerade? — An den Urlaub.","بتفكر في إيه دلوقتي؟ — في العطلة."],["Wofür interessierst du dich? — Für Musik.","مهتم بإيه؟ — بالمزيكا."],["Auf wen wartest du? — Auf meinen Bruder.","بتستنى مين؟ — أخويا."]],
+ gaps:[
+  {s:"___ wartest du? — Auf den Bus.",a:"Worauf",o:["Worauf","Wofür","Woran","Womit"]},
+  {s:"___ freust du dich? — Über das Geschenk.",a:"Worüber",o:["Worüber","Wofür","Worauf","Womit"]},
+  {s:"___ fährst du in den Urlaub? — Mit dem Auto.",a:"Womit",o:["Womit","Wofür","Woran","Worauf"]},
+  {s:"Wir haben ___ schon oft gesprochen.",a:"darüber",o:["darüber","davon","damit","dafür"]},
+  {s:"Ich freue mich ___ , dass du kommst.",a:"darauf",o:["darauf","dafür","damit","davon"]},
+  {s:"___ interessierst du dich? — Für Musik.",a:"Wofür",o:["Wofür","Worauf","Woran","Womit"]},
+  {s:"___ hilfst du? — Meinem Bruder.",a:"Wem",o:["Wem","Wen","Wer","Was"]}
+ ],
+ tiles:[["Worauf wartest du Ich warte auf den Bus","بتستنى إيه؟ مستني الأتوبيس"],["Worüber freust du dich Über die Nachricht","بتفرح بإيه؟ بالخبر"],["Womit fährst du zur Arbeit Mit dem Fahrrad","بتروح الشغل بإيه؟ بالعجلة"],["Woran denkst du An den Urlaub","بتفكر في إيه؟ في العطلة"]],
+ qs:[
+  {q:"إمتى بنضيف حرف r في السؤال؟",o:["لما حرف الجر يبدأ بحرف متحرك","لما حرف الجر يبدأ بحرف ساكن","مع الأشخاص بس","في الماضي بس"],a:0},
+  {q:"«بتستنى إيه؟» بالألماني؟",o:["Worauf wartest du?","Wofür wartest du?","Woran wartest du?","Womit wartest du?"],a:0},
+  {q:"«أنا فرحان بالخبر» بالألماني؟",o:["Ich freue mich über die Nachricht.","Ich freue mich für die Nachricht.","Ich freue mich an der Nachricht.","Ich freue mich von der Nachricht."],a:0},
+  {q:"إمتى بنسأل بـ«Auf wen …؟» مش «Worauf»؟",o:["لما اللي بنسأل عنه شخص","لما اللي بنسأل عنه حاجة","في الماضي","مع الأفعال الانعكاسية"],a:0},
+  {q:"«بتروح الشغل بإيه؟» بالألماني؟",o:["Womit fährst du zur Arbeit?","Wofür fährst du zur Arbeit?","Woran fährst du zur Arbeit?","Worauf fährst du zur Arbeit?"],a:0},
+  {q:"إيه معنى <span class='de'>der Anlass</span>؟",o:["المناسبة اللي خلّت الحاجة تحصل","النية","الشرط","الأمان"],a:0},
+  {q:"كلمة «التخمين» بالألماني؟",o:["die Vermutung","der Zusammenhang","der Hinweis","die Bedingung"],a:0}
+ ],
+ dlg:{title:"بنسأل عن الأخبار",turns:[
+  {o:"Worauf freust du dich am meisten?",oa:"مستني إيه أكتر حاجة بفرحة؟",me:["Ich freue mich auf den Urlaub.","Ich freue mich für den Urlaub.","Ich freue mich an den Urlaub.","Ich freue mich auf den Urlaub mich."]},
+  {o:"Und worüber hast du dich zuletzt geärgert?",oa:"وآخر حاجة زعلت منها كانت إيه؟",me:["Ich habe mich über den Verkehr geärgert.","Ich habe mich für den Verkehr geärgert.","Ich habe mich an den Verkehr geärgert.","Ich habe über den Verkehr geärgert."]},
+  {o:"Woran denkst du oft?",oa:"بتفكر في إيه كتير؟",me:["Ich denke oft an meine Familie.","Ich denke oft zu meine Familie.","Ich denke oft meine Familie an.","Ich denke oft für meine Familie."]},
+  {o:"Womit fährst du dorthin?",oa:"بتروح هناك بإيه؟",me:["Ich fahre mit dem Zug dorthin.","Ich fahre mit dem Zug dahin fahre.","Ich fahre für den Zug dorthin.","Ich fahre an dem Zug dorthin."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -3256,7 +3294,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":ar(i+1)}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+ar(st.best)+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة ٤٥ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة ٤٦ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3514,7 +3552,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة ٤٥ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة ٤٦ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
