@@ -1,4 +1,4 @@
-var CACHE = 'german-learning-v43';
+var CACHE = 'german-learning-v44';
 // كل ملف بيحمّله التطبيق لازم يكون هنا، عشان أوفلاين يشتغل من أول مرة.
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', function(e){
