@@ -3445,7 +3445,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":ar(i+1)}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+ar(st.best)+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة ٥٠ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة ٥١ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3487,7 +3487,7 @@ function showQ(){
     $("#ans").onclick=ev=>{const b=ev.target.closest(".tile");if(!b)return;ans.splice(+b.dataset.k,1);render()};
     $("#chk").onclick=()=>{ if(Q.locked){nextQ();return} const val=ans.map(i=>e.tiles[i]).join(" "); finish(e,val===e.answer,val); };
   } else {
-    h+=`<div class="prompt">${e.prompt}</div><div id="opts">${e.options.map((o,i)=>`<button class="opt ${e.deOpts?"de":""}" data-i="${i}" style="${e.deOpts?"display:block;width:100%":""}">${e.deOpts?esc(o):o}</button>`).join("")}</div><div id="fb"></div><button class="btn" id="chk" style="display:none">التالي</button></main>`;
+    h+=`<div class="prompt">${e.prompt}</div><div id="opts">${e.options.map((o,i)=>`<button class="opt ${e.deOpts?"de":""}" data-i="${i}" style="${e.deOpts?"display:block;width:100%":""}">${e.deOpts?`<span dir="ltr" class="de">${esc(o)}</span>`:o}</button>`).join("")}</div><div id="fb"></div><button class="btn" id="chk" style="display:none">التالي</button></main>`;
     app.innerHTML=h;
     $("#opts").onclick=ev=>{const b=ev.target.closest(".opt");if(!b||Q.locked)return;const o=e.options[+b.dataset.i];
       document.querySelectorAll(".opt").forEach(x=>{const v=e.options[+x.dataset.i]; if(v===e.answer)x.classList.add("ok"); else if(x===b)x.classList.add("bad")});
@@ -3703,7 +3703,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة ٥٠ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة ٥١ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
@@ -3930,7 +3930,7 @@ function viewExamPart(k,which){
         h+=`<div class="card" style="background:#f6f8ff"><b style="direction:ltr;display:block;text-align:left">${esc(it.t)}</b></div>`;
       }
       h+=`<h3>${esc(it.q)}</h3>`;
-      idx.forEach((n,pos)=>{h+=`<button class="btn alt opt" data-n="${n}" style="width:100%;margin:6px 0">${esc(it.o[n])}</button>`;});
+      idx.forEach((n,pos)=>{h+=`<button class="btn alt opt" data-n="${n}" style="width:100%;margin:6px 0">${/[A-Za-zÄÖÜäöüß]/.test(it.o[n])?`<span dir="ltr" class="de">${esc(it.o[n])}</span>`:esc(it.o[n])}</button>`;});
       h+='</div></main>';
       app.innerHTML=h;
       if(k==="horen"){
