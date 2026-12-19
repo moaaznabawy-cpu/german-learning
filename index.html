@@ -1970,6 +1970,44 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-30", lvl:"B1", t:"من إمتى: seit و seitdem", de:"seit & seitdem + Präsens",
+ intro:`<p><span class="de">seit</span> معناها «من» في الزمن (من إمتى)، وبعدها اسم أو وقت في الـDativ: <span class="de">Seit einem Jahr lerne ich Deutsch.</span> · <span class="de">Seit 2020 wohne ich in Kairo.</span> · <span class="de">Seit wann arbeitest du hier?</span></p>
+ <p><span class="de">seitdem</span> بتربط جملتين، والفعل بيروح آخر الجملة اللي بعدها: <span class="de">Seitdem ich in Berlin wohne, fahre ich Fahrrad.</span> · <span class="de">Seitdem er verheiratet ist, kocht er regelmäßig.</span></p>
+ <p><b>أهم حاجة:</b> الزمن بعد الاتنين <b>مضارع</b>، مش ماضي — لأن الحكاية لسه مستمرة: <span class="de">Ich lerne seit drei Monaten Deutsch.</span> (لسه بتعلم).</p>
+ <p>الفرق في الاستخدام: <span class="de">seit</span> + اسم/وقت · <span class="de">seitdem</span> + جملة كاملة (فاعل + فعل في الآخر).</p>
+ <p>خد بالك من الفرق مع <span class="de">vor</span>: <span class="de">Vor einem Jahr habe ich angefangen.</span> (بدأت من سنة وخلصت الحكاية) مقابل <span class="de">Seit einem Jahr lerne ich.</span> (بدأت من سنة ولسه بكمل).</p>
+ <div class="note"><b>القاعدة في سطر:</b> <span class="de">seit</span> + وقت (Dativ) و<span class="de">seitdem</span> + جملة، والزمن مضارع في الحالتين.</div>`,
+ ex:{de:"Seit einem Jahr lerne ich Deutsch.",ar:"بقالي سنة بتعلم ألماني."},
+ words:[W("Dauer","المدة","die"),W("Zeitraum","الفترة الزمنية","der","Zeiträume"),W("Beginn","البداية (أول حاجة)","der"),W("regelmäßig","بانتظام"),W("täglich","يوميًا"),W("wöchentlich","أسبوعيًا"),W("monatlich","شهريًا"),W("jährlich","سنويًا"),W("Veränderung","التغيير","die","Veränderungen"),W("Entwicklung","التطور","die","Entwicklungen"),W("Stufe","المستوى (المرحلة)","die","Stufen"),W("Weiterbildung","تعليم مستمر بعد الشغل","die"),W("Weile","فترة قصيرة","die"),W("Jahrzehnt","عشر سنين","das","Jahrzehnte"),W("Generation","الجيل","die","Generationen"),W("Gegenwart","الحاضر","die")],
+ phrases:[["Seit einem Jahr lerne ich Deutsch.","بقالي سنة بتعلم ألماني."],["Seit 2020 wohne ich in Kairo.","من ٢٠٢٠ وأنا ساكن في القاهرة."],["Seitdem ich in Berlin wohne, fahre ich Fahrrad.","من ساعة ما سكنت في برلين وأنا بركب عجلة."],["Seit wann arbeitest du hier?","من إمتى وإنت بتشتغل هنا؟"],["Ich lerne seit drei Monaten jeden Tag zwanzig Wörter.","بتعلم من تلات شهور عشرين كلمة كل يوم."],["Seitdem er verheiratet ist, kocht er regelmäßig.","من ساعة ما اتجوز وهو بيطبخ بانتظام."]],
+ gaps:[
+  {s:"___ einem Jahr lerne ich Deutsch.",a:"Seit",o:["Seit","Vor","Für","In"]},
+  {s:"___ 2020 wohne ich in Kairo.",a:"Seit",o:["Seit","Vor","Bis","Ohne"]},
+  {s:"Seitdem ich in Berlin ___, fahre ich Fahrrad.",a:"wohne",o:["wohne","wohnte","gewohnt","wohnen"]},
+  {s:"Ich lerne ___ drei Monaten Deutsch.",a:"seit",o:["seit","vor","für","in"]},
+  {s:"___ wann arbeitest du hier?",a:"Seit",o:["Seit","Vor","Ab","Bis"]},
+  {s:"Seitdem er verheiratet ___, kocht er regelmäßig.",a:"ist",o:["ist","war","wird","sein"]},
+  {s:"Er wohnt ___ zehn Jahren in derselben Wohnung.",a:"seit",o:["seit","vor","für","über"]}
+ ],
+ tiles:[["Seit einem Jahr lerne ich Deutsch","بقالي سنة بتعلم ألماني"],["Seitdem ich in Berlin wohne fahre ich Fahrrad","من ساعة ما سكنت في برلين وأنا بركب عجلة"],["Seit wann arbeitest du hier","من إمتى وإنت بتشتغل هنا"],["Ich lerne seit drei Monaten jeden Tag zwanzig Wörter","بتعلم من تلات شهور عشرين كلمة كل يوم"]],
+ qs:[
+  {q:"الزمن بعد seit وseitdem بيبقى إيه؟",o:["المضارع لأن الحكاية مستمرة","الماضي دايمًا","المستقبل","الماضي التام"],a:0},
+  {q:"«بقالي سنة بتعلم ألماني» بالألماني؟",o:["Seit einem Jahr lerne ich Deutsch.","Vor einem Jahr lerne ich Deutsch.","Für einem Jahr lerne ich Deutsch.","In einem Jahr lerne ich Deutsch."],a:0},
+  {q:"seitdem بتفرق عن seit إزاي؟",o:["seitdem بتيجي قبل جملة كاملة، وseit قبل اسم أو وقت","مفيش فرق خالص","seitdem للماضي بس","seitdem للأشخاص بس"],a:0},
+  {q:"«من إمتى؟» بالألماني؟",o:["Seit wann?","Vor wenn?","Aus wann?","Bei wann?"],a:0},
+  {q:"«ساكن في نفس الشقة من عشر سنين» بالألماني؟",o:["Er wohnt seit zehn Jahren in derselben Wohnung.","Er wohnt vor zehn Jahren in derselben Wohnung.","Er wohnt für zehn Jahren in derselben Wohnung.","Er wohnt seit zehn Jahre in derselben Wohnung."],a:0},
+  {q:"إيه معنى <span class='de'>die Dauer</span>؟",o:["المدة","البداية","المستوى","الجيل"],a:0},
+  {q:"كلمة «التطور» بالألماني؟",o:["die Entwicklung","die Veränderung","die Weiterbildung","die Gegenwart"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن التعلم",turns:[
+  {o:"Wie lange lernst du schon Deutsch?",oa:"بتتعلم ألماني من إمتى؟",me:["Ich lerne seit einem Jahr Deutsch.","Ich lerne vor einem Jahr Deutsch.","Ich lerne seit einem Jahr Deutsch lerne.","Ich lerne für einem Jahr Deutsch."]},
+  {o:"Und wie oft übst du?",oa:"وبتتمرن قد إيه؟",me:["Ich übe jeden Tag eine halbe Stunde.","Ich übe jeden Tag eine halbe Stunde üben.","Ich übe jeden Tag in eine halbe Stunde.","Ich übe jeden Tag auf eine halbe Stunde."]},
+  {o:"Seit wann wohnst du in Berlin?",oa:"ساكن في برلين من إمتى؟",me:["Seit drei Jahren wohne ich hier.","Vor drei Jahren wohne ich hier.","Seit drei Jahren ich wohne hier.","Seit drei Jahren wohne hier ich."]},
+  {o:"Hat sich seitdem viel verändert?",oa:"اتغير كتير من ساعتها؟",me:["Ja, seitdem ist viel passiert.","Ja, seitdem viel ist passiert.","Ja, seitdem hat viel passiert ist.","Ja, seitdem viel passiert hat."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -3334,7 +3372,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":ar(i+1)}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+ar(st.best)+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة ٤٧ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة ٤٨ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3592,7 +3630,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة ٤٧ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة ٤٨ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
