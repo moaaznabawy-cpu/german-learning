@@ -1930,6 +1930,46 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-29", lvl:"B1", t:"جمل الوصل بحرف جر (الراجل اللي بشتغل معاه)", de:"Relativsätze mit Präposition",
+ intro:`<p>في b1-4 وb1-22 اتعلمت جمل الوصل. دلوقتي بنزوّد حرف جر: الفعل بيحتاج حرف جر، فالحرف بيقف <b>أول الجملة الواصلة</b> والضمير بياخد حالته من الحرف.</p>
+ <p><span class="de">Der Mann, mit dem ich arbeite, ist mein Chef.</span> — <span class="de">mit</span> + Dativ → <span class="de">dem</span>.</p>
+ <p><span class="de">Die Frau, für die ich arbeite, ist Ärztin.</span> — <span class="de">für</span> + Akkusativ → <span class="de">die</span>.</p>
+ <p><span class="de">Das Buch, über das alle reden, ist neu.</span> · <span class="de">Die Wohnung, in der wir wohnen, ist klein.</span></p>
+ <p>الجدول: مذكر → <span class="de">dem</span> (Dativ) / <span class="de">den</span> (Akkusativ) · مؤنث → <span class="de">der</span> (Dativ) / <span class="de">die</span> (Akkusativ) · محايد → <span class="de">dem</span> / <span class="de">das</span> · جمع → <span class="de">denen</span> (Dativ) / <span class="de">die</span> (Akkusativ).</p>
+ <p>ولو الحرف من غير ضمير (زي <span class="de">mit denen</span>)، في الجمع بنقول <span class="de">denen</span>: <span class="de">Die Aufgaben, mit denen ich mich beschäftige, sind schwer.</span></p>
+ <p>وفي الكلام العادي، للأماكن بنستعمل <span class="de">wo</span> بدل <span class="de">in dem / auf dem</span>: <span class="de">Das ist der Ort, wo ich geboren bin.</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> حرف الجر الأول، وبعده الضمير بحالة الحرف: <span class="de">mit dem / für die / über das / in der / mit denen</span>.</div>`,
+ ex:{de:"Der Mann, mit dem ich arbeite, ist mein Chef.",ar:"الراجل اللي بشتغل معاه هو مديري."},
+ words:[W("Vorgesetzter","المدير المسؤول عنك","der","Vorgesetzten"),W("Arbeitgeber","جهة العمل (صاحب الشغل)","der","Arbeitgeber"),W("Vorstellungsgespräch","مقابلة العمل (الوظيفة)","das","Vorstellungsgespräche"),W("Kollegin","الزميلة في الشغل","die","Kolleginnen"),W("Probezeit","فترة التجربة","die","Probezeiten"),W("Teamleitung","قيادة الفريق","die"),W("Betrieb","المنشأة (مكان الشغل)","der","Betriebe"),W("Branche","المجال (القطاع)","die","Branchen"),W("Fortbildung","كورس تطوير مهني","die","Fortbildungen"),W("Arbeitszeit","ساعات الشغل","die","Arbeitszeiten"),W("Besprechung","الاجتماع في الشغل","die","Besprechungen"),W("Protokoll","محضر الاجتماع","das","Protokolle"),W("Projekt","المشروع","das","Projekte"),W("Lob","الثناء (الكلام الحلو)","das"),W("Schicht","الوردية","die","Schichten"),W("Zeichen","العلامة (الإشارة)","das","Zeichen")],
+ phrases:[["Der Mann, mit dem ich arbeite, ist sehr freundlich.","الراجل اللي بشتغل معاه لطيف جدًا."],["Die Firma, bei der ich arbeite, ist in München.","الشركة اللي بشتغل فيها في ميونخ."],["Das Buch, über das alle reden, habe ich nicht gelesen.","الكتاب اللي كل الناس بتتكلم عنه معرفتش أقراه."],["Die Wohnung, in der wir wohnen, ist klein.","الشقة اللي إحنا ساكنين فيها صغيرة."],["Der Kollege, dem ich geholfen habe, hat sich bedankt.","الزميل اللي ساعدته شكرني."],["Die Aufgaben, mit denen ich mich beschäftige, sind schwer.","المهام اللي بشتغل عليها صعبة."]],
+ gaps:[
+  {s:"Der Mann, mit ___ ich arbeite, ist mein Chef.",a:"dem",o:["dem","den","der","die"]},
+  {s:"Die Firma, bei ___ ich arbeite, ist groß.",a:"der",o:["der","dem","den","die"]},
+  {s:"Ich habe ein Buch gelesen, über ___ alle reden.",a:"das",o:["das","dem","den","der"]},
+  {s:"Die Wohnung, in ___ wir wohnen, ist klein.",a:"der",o:["der","dem","den","die"]},
+  {s:"Der Kollege, ___ ich geholfen habe, hat sich bedankt.",a:"dem",o:["dem","den","der","die"]},
+  {s:"Die Aufgaben, mit ___ ich mich beschäftige, sind schwer.",a:"denen",o:["denen","den","der","dem"]},
+  {s:"Das ist der Ort, ___ ich geboren bin.",a:"wo",o:["wo","den","dem","der"]}
+ ],
+ tiles:[["Der Mann mit dem ich arbeite ist mein Chef","الراجل اللي بشتغل معاه هو مديري"],["Die Firma bei der ich arbeite ist in München","الشركة اللي بشتغل فيها في ميونخ"],["Die Wohnung in der wir wohnen ist klein","الشقة اللي إحنا ساكنين فيها صغيرة"],["Das Buch über das alle reden ist neu","الكتاب اللي كل الناس بتتكلم عنه جديد"]],
+ qs:[
+  {q:"في جملة الوصل بحرف جر، حرف الجر بيقف فين؟",o:["في أول الجملة الواصلة، قبل الضمير","في آخر الجملة","قبل الاسم الموصول","مابيتستعملش خالص"],a:0},
+  {q:"«الراجل اللي بشتغل معاه» بالألماني؟",o:["Der Mann, mit dem ich arbeite","Der Mann, mit den ich arbeite","Der Mann, mit der ich arbeite","Der Mann, mit die ich arbeite"],a:0},
+  {q:"«الشقة اللي إحنا ساكنين فيها» بالألماني؟",o:["Die Wohnung, in der wir wohnen","Die Wohnung, in dem wir wohnen","Die Wohnung, in den wir wohnen","Die Wohnung, in die wir wohnen"],a:0},
+  {q:"الضمير في جملة الوصل بحرف جر بياخد حالته من إيه؟",o:["من حرف الجر","من الفاعل في الجملة الرئيسية","من الفعل دايمًا","من الاسم اللي قبله"],a:0},
+  {q:"«الزميل اللي ساعدته» بالألماني؟",o:["Der Kollege, dem ich geholfen habe","Der Kollege, den ich geholfen habe","Der Kollege, der ich geholfen habe","Der Kollege, die ich geholfen habe"],a:0},
+  {q:"إيه معنى <span class='de'>der Betrieb</span>؟",o:["المنشأة (مكان الشغل)","المجال","محضر الاجتماع","الوردية"],a:0},
+  {q:"كلمة «فترة التجربة» بالألماني؟",o:["die Probezeit","die Fortbildung","die Besprechung","die Schicht"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن الشغل",turns:[
+  {o:"Was machst du beruflich?",oa:"بتشتغل إيه؟",me:["Ich arbeite bei einer Firma, die in München ist.","Ich arbeite bei einer Firma, der in München ist.","Ich arbeite bei einer Firma, die in München sein.","Ich arbeite bei einer Firma, den in München ist."]},
+  {o:"Und was sind deine Aufgaben?",oa:"ومهامك إيه؟",me:["Ich kümmere mich um Aufgaben, die viel Geduld brauchen.","Ich kümmere mich um Aufgaben, die viel Geduld braucht.","Ich kümmere mich um Aufgaben, dem viel Geduld brauchen.","Ich kümmere mich um Aufgaben, die viel Geduld brauchen habe."]},
+  {o:"Mit welchen Kollegen arbeitest du zusammen?",oa:"بتشتغل مع أنهي زمايل؟",me:["Mit Kollegen, denen ich vertraue.","Mit Kollegen, die ich vertraue.","Mit Kollegen, den ich vertraue.","Mit Kollegen, denen ich vertrauen bin."]},
+  {o:"Und die Wohnung, in der du wohnst?",oa:"والشقة اللي ساكن فيها؟",me:["Die Wohnung, in der ich wohne, ist klein aber ruhig.","Die Wohnung, in dem ich wohne, ist klein aber ruhig.","Die Wohnung, in der ich wohne ist, klein aber ruhig.","Die Wohnung, in die ich wohne, ist klein aber ruhig."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -3294,7 +3334,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":ar(i+1)}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+ar(st.best)+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة ٤٦ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة ٤٧ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3552,7 +3592,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة ٤٦ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة ٤٧ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
