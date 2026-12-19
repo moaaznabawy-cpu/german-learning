@@ -1852,6 +1852,46 @@ const UNITS = [
 }
 ,
 {
+ id:"b1-27", lvl:"B1", t:"الأفعال الانعكاسية (sich) في الكلام اليومي", de:"Reflexive Verben",
+ intro:`<p>الفعل الانعكاسي فعله بيرجع على الفاعل نفسه، وبياخد معاه <b>ضمير انعكاسي</b> بيتغيّر مع الفاعل.</p>
+ <p>في الـAkkusativ: <span class="de">mich, dich, sich, uns, euch, sich</span> — <span class="de">Ich freue mich auf den Urlaub.</span> · <span class="de">Wir beeilen uns.</span> · <span class="de">Die Kinder freuen sich.</span></p>
+ <p>وفي الـDativ (لما يبقى فيه مفعول تاني في الـAkkusativ): <span class="de">mir, dir, sich, uns, euch, sich</span> — <span class="de">Ich putze mir die Zähne.</span> · <span class="de">Er wäscht sich die Hände.</span></p>
+ <p>الضمير الانعكاسي بييجي بعد الفعل المصرّف على طول. ولو فيه فعل مساعد، بييجي بعد الفعل المساعد: <span class="de">Ich muss mich noch anmelden.</span> · <span class="de">Er hat sich beim Fußball verletzt.</span></p>
+ <p>أفعال شائعة: <span class="de">sich anmelden</span> (يسجّل نفسه)، <span class="de">sich abmelden</span> (يلغي تسجيله)، <span class="de">sich kümmern um</span> (يتولّى)، <span class="de">sich gewöhnen an</span> (يتعوّد على)، <span class="de">sich verletzen</span> (يتصاب)، <span class="de">sich ausruhen</span> (يرتاح).</p>
+ <p>خد بالك: فيه أفعال شكلها انعكاسي بس معناها مش على النفس، زي <span class="de">sich treffen</span> (يتقابلوا) و<span class="de">sich vorstellen</span> (يعرّف نفسه) — دي بتتحفظ بالاستعمال.</p>
+ <div class="note"><b>القاعدة في سطر:</b> الفاعل بياخد ضمير انعكاسي معاه: <span class="de">ich mich / du dich / er sich / wir uns / ihr euch / sie sich</span>، وفي الـDativ <span class="de">mir / dir / sich / uns / euch / sich</span>.</div>`,
+ ex:{de:"Ich freue mich auf den Urlaub.",ar:"أنا متحمس للعطلة (مستنيها بفرحة)."},
+ words:[W("sich anmelden","يسجّل نفسه"),W("sich abmelden","يلغي تسجيله"),W("sich kümmern","يتولّى الأمر"),W("sich gewöhnen","يتعوّد"),W("sich verletzen","يتصاب"),W("Sportverein","النادي الرياضي","der","Sportvereine"),W("Mitgliedschaft","العضوية","die","Mitgliedschaften"),W("Mitgliedsbeitrag","اشتراك العضوية","der","Mitgliedsbeiträge"),W("Anmeldeformular","استمارة التسجيل","das","Anmeldeformulare"),W("Teilnahme","المشاركة","die"),W("Verletzung","الإصابة","die","Verletzungen"),W("Bestätigung","التأكيد","die","Bestätigungen"),W("Ansprechpartner","الشخص المسؤول","der","Ansprechpartner"),W("Ausdauer","التحمّل","die"),W("Gelassenheit","الهدوء النفسي","die"),W("Wettkampf","المباراة (منافسة)","der","Wettkämpfe")],
+ phrases:[["Ich melde mich heute für den Kurs an.","أنا هسجّل نفسي في الكورس النهارده."],["Beeil dich, sonst verpassen wir den Bus.","استعجل، وإلا هيفوتنا الأتوبيس."],["Wir treffen uns um acht vor dem Kino.","هنتقابل الساعة تمانية قدام السينما."],["Er hat sich beim Fußball verletzt.","هو اتصاب وهو بيلعب كورة."],["Ich muss mich um die Anmeldung kümmern.","لازم أتولّى موضوع التسجيل."],["Sie hat sich schnell an das Wetter gewöhnt.","هي اتعوّدت على الجو بسرعة."]],
+ gaps:[
+  {s:"Ich freue ___ schon auf den Urlaub.",a:"mich",o:["mich","dich","sich","uns"]},
+  {s:"Beeil ___, der Bus kommt gleich!",a:"dich",o:["dich","mich","sich","euch"]},
+  {s:"Wir müssen ___ beeilen, sonst wird es spät.",a:"uns",o:["uns","mich","dich","sich"]},
+  {s:"Er interessiert ___ für Technik.",a:"sich",o:["sich","mich","dich","uns"]},
+  {s:"Ich putze ___ die Zähne.",a:"mir",o:["mir","mich","dir","sich"]},
+  {s:"Hast du ___ für den Kurs angemeldet?",a:"dich",o:["dich","mich","sich","euch"]},
+  {s:"Die Kinder haben ___ beim Spielen verletzt.",a:"sich",o:["sich","uns","mich","euch"]}
+ ],
+ tiles:[["Ich melde mich heute für den Kurs an","أنا هسجّل نفسي في الكورس النهارده"],["Beeil dich sonst verpassen wir den Bus","استعجل وإلا هيفوتنا الأتوبيس"],["Er hat sich beim Fußball verletzt","هو اتصاب وهو بيلعب كورة"],["Wir treffen uns um acht vor dem Kino","هنتقابل الساعة تمانية قدام السينما"]],
+ qs:[
+  {q:"الضمير الانعكاسي مع ich في الـAkkusativ إيه؟",o:["mich","mir","dich","sich"],a:0},
+  {q:"«هو مهتم بالتقنية» بالألماني؟",o:["Er interessiert sich für Technik.","Er interessiert Technik.","Er interessiert ihn für Technik.","Er interessiert sich an Technik."],a:0},
+  {q:"إمتى نستخدم mir بدل mich؟",o:["لما يكون فيه مفعول تاني في الـAkkusativ","مع الفاعل ich دايمًا","في الماضي بس","مع حروف الجر بس"],a:0},
+  {q:"«استعجل!» بالألماني؟",o:["Beeil dich!","Beeil mich!","Beeil sich!","Beeile dir!"],a:0},
+  {q:"«أنا متحمس للعطلة» بالألماني؟",o:["Ich freue mich auf den Urlaub.","Ich freue mich für den Urlaub.","Ich freue auf den Urlaub.","Ich freue mir auf den Urlaub."],a:0},
+  {q:"إيه معنى <span class='de'>die Mitgliedschaft</span>؟",o:["العضوية","المشاركة","الإصابة","التأكيد"],a:0},
+  {q:"كلمة «الإصابة» بالألماني؟",o:["die Verletzung","die Bestätigung","die Teilnahme","die Ausdauer"],a:0}
+ ],
+ dlg:{title:"بنسأل عن النادي الرياضي",turns:[
+  {o:"Möchtest du im Sportverein mitmachen?",oa:"عايز تشارك في النادي الرياضي؟",me:["Ja, ich muss mich noch anmelden.","Ja, ich muss noch anmelden.","Ja, ich muss mir noch anmelden.","Ja, ich muss mich noch anmelden mich."]},
+  {o:"Und was kostet das?",oa:"وبيكلف كام؟",me:["Der Mitgliedsbeitrag steht im Anmeldeformular.","Der Mitgliedsbeitrag steht auf dem Anmelden.","Der Mitgliedsbeitrag steht im Anmeldeformular stehen.","Der Mitgliedsbeitrag steht bei dem Anmeldeformular."]},
+  {o:"Brauchst du Hilfe dabei?",oa:"محتاج مساعدة في ده؟",me:["Ja, ich muss mich um die Bestätigung kümmern.","Ja, ich muss mich um die Bestätigung kümmern werde.","Ja, ich muss mir um die Bestätigung kümmern.","Ja, ich muss kümmern mich um die Bestätigung."]},
+  {o:"Und hast du schon trainiert?",oa:"اتمرنت خلاص؟",me:["Ja, aber ich habe mich dabei leicht verletzt.","Ja, aber ich habe dabei leicht verletzt.","Ja, aber ich habe mich dabei leicht verletzen.","Ja, aber ich mich habe dabei leicht verletzt."]}
+ ]}
+}
+
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -3214,7 +3254,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 43 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة 44 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3472,7 +3512,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 43 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة 44 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{

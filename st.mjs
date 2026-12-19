@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ executablePath:'/usr/bin/google-chrome', args:['--no-sandbox'] });
+const p = await b.newPage({ viewport:{width:390,height:844} });
+await p.goto('file:///tmp/de/index.html?selftest');
+await p.waitForSelector('#selftest', { state:'visible', timeout: 20000 });
+const txt = await p.locator('#selftest').innerText();
+console.log(txt.split('\n').slice(0,6).join('\n'));
+console.log('--- lines:', txt.split('\n').length);
+const units = (txt.match(/units?[^\n]*/i)||[])[0]; console.log('units line:', units);
+await b.close();
