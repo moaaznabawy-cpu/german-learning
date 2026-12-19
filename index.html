@@ -17,7 +17,7 @@ body{max-width:560px;margin:0 auto;padding:0 0 90px}
 header.top{background:var(--g);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
 header.top h1{font-size:19px;margin:0;flex:1}
 header.top button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;padding:6px 12px;font-size:16px}
-main{padding:14px}
+main{padding:20px 14px 14px}
 /* ☰ والقايمة الجانبية وحجم الخط */
 .menu-btn{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;padding:4px 12px;font-size:22px;line-height:1.1;min-width:44px;min-height:40px}
 #drawer{position:fixed;inset:0;z-index:40;display:none}
@@ -3093,6 +3093,43 @@ const UNITS = [
   {o:"Was ist dir im Team wichtig?",oa:"إيه المهم عندك في الفريق؟",me:["Zuverlässigkeit und Ehrlichkeit sind mir wichtig.","Zuverlässigkeit und Ehrlichkeit ist mir wichtig.","Zuverlässigkeit und Ehrlichkeit sind mich wichtig.","Zuverlässigkeit und Ehrlichkeit bin mir wichtig."]},
   {o:"Und was macht ein gutes Vorbild aus?",oa:"وإيه اللي بيعمل قدوة كويسة؟",me:["Ein gutes Vorbild hilft anderen und bleibt freundlich.","Ein gutes Vorbild hilft anderen und bleibt freundlich ist.","Ein gutes Vorbild helfen anderen und bleibt freundlich.","Ein gutes Vorbild hilft anderen und freundlich bleibt."]}
  ]}
+},
+{
+ id:"b1-32", lvl:"B1", t:"الفعل lassen: بسيب حد يعمل حاجة", de:"das Verb lassen",
+ intro:`<p><span class="de">lassen</span> معناها «يسيب / يخلّي» — وحاجاتها كتير في الكلام اليومي:</p>
+ <p><b>١) تسيب حد يعمل حاجة:</b> <span class="de">Ich lasse mein Auto reparieren.</span> (بسيب حد يصلّح عربيتي) — الفعل التاني بيجي في صيغة المصدر في آخر الجملة.</p>
+ <p><b>٢) تطلب من حد بهدوء:</b> <span class="de">Lass mich bitte in Ruhe!</span> · <span class="de">Lass uns ins Kino gehen.</span> (تعالَ نروح السينما)</p>
+ <p><b>٣) حاجة بتتعمل لوحدها:</b> <span class="de">Das lässt sich machen.</span> (ده ينفع يتعمل) · <span class="de">Das Fenster lässt sich nicht öffnen.</span></p>
+ <p>وفي الماضي: <span class="de">Ich habe mein Handy reparieren lassen.</span> — الفعل التاني بيفضل مصدر، و<span class="de">lassen</span> هي اللي بتتحوّل لـ<span class="de">gelassen</span>.</p>
+ <div class="note"><b>القاعدة في سطر:</b> <span class="de">lassen</span> + مفعول + الفعل التاني في صيغة المصدر في آخر الجملة: <span class="de">Ich lasse das Fenster reparieren.</span></div>`,
+ ex:{de:"Ich lasse mein Auto reparieren.",ar:"بسيب حد يصلّح عربيتي."},
+ words:[W("reparieren","يصلّح"),W("schneiden","يقطع"),W("frisieren","يظبّط الشعر"),W("reinigen","ينضّف"),W("liefern","يوصّل"),W("erledigen","يخلّص (ينجز)"),W("verschieben","يأجّل"),W("kontrollieren","يراجع (يتأكد)"),W("erlauben","يسمح"),W("verbieten","يمنع"),W("Ruhe","الهدوء","die"),W("Auftrag","الطلب (تكليف شغل)","der","Aufträge"),W("Werkstatt","الورشة","die","Werkstätten"),W("Termin","ميعاد","der","Termine"),W("Geduld","الصبر","die"),W("Vertrauen","الثقة","das")],
+ phrases:[["Ich lasse mein Auto reparieren.","بسيب حد يصلّح عربيتي."],["Lass mich bitte in Ruhe!","سيبني في حالي لو سمحت!"],["Lass uns ins Kino gehen.","تعالَ نروح السينما."],["Das lässt sich machen.","ده ينفع يتعمل."],["Ich habe mein Handy reparieren lassen.","سيبت حد يصلّح موبايلي."],["Er lässt seine Haare jede Woche schneiden.","هو بيقصّ شعره كل أسبوع."]],
+ gaps:[
+  {s:"Ich lasse mein Auto ___.",a:"reparieren",o:["reparieren","repariert","zu reparieren","repariere"]},
+  {s:"Lass mich bitte ___!",a:"in Ruhe",o:["in Ruhe","in der Ruhe","zur Ruhe","auf Ruhe"]},
+  {s:"Er lässt seine Haare ___.",a:"schneiden",o:["schneiden","geschnitten","zu schneiden","schneidet"]},
+  {s:"Das lässt sich gut ___.",a:"machen",o:["machen","gemacht","zu machen","macht"]},
+  {s:"Ich habe mein Handy reparieren ___.",a:"lassen",o:["lassen","gelassen","lässt","zu lassen"]},
+  {s:"Lass uns ins Kino ___.",a:"gehen",o:["gehen","zu gehen","gegangen","geht"]},
+  {s:"Sie lässt ihn nicht ___.",a:"schlafen",o:["schlafen","geschlafen","zu schlafen","schläft"]}
+ ],
+ tiles:[["Ich lasse mein Auto reparieren","بسيب حد يصلّح عربيتي"],["Lass mich bitte in Ruhe","سيبني في حالي لو سمحت"],["Lass uns ins Kino gehen","تعالَ نروح السينما"],["Das lässt sich machen","ده ينفع يتعمل"]],
+ qs:[
+  {q:"«lassen» في الجملة دي معناها إيه: <span class='de'>Ich lasse mein Auto reparieren.</span>؟",o:["بسيب حد يصلّحها","أنا اللي بصلّحها","أنا ببيعها","أنا بغسلها"],a:0},
+  {q:"الفعل التاني بعد lassen بيبقى إزاي؟",o:["مصدر في آخر الجملة","تصريف عادي بعد lassen","ماضي","مع zu"],a:0},
+  {q:"«تعالَ نروح السينما» بالألماني؟",o:["Lass uns ins Kino gehen.","Lass uns ins Kino zu gehen.","Lass wir ins Kino gehen.","Lässt uns ins Kino gehen."],a:0},
+  {q:"الماضي: «سيبت حد يصلّح موبايلي» بالألماني؟",o:["Ich habe mein Handy reparieren lassen.","Ich habe mein Handy reparieren gelassen.","Ich habe mein Handy repariert lassen.","Ich habe mein Handy reparieren gelasst."],a:0},
+  {q:"«ده ينفع يتعمل» بالألماني؟",o:["Das lässt sich machen.","Das lässt sich gemacht.","Das lässt sich zu machen.","Das lasst sich machen."],a:0},
+  {q:"إيه معنى <span class='de'>die Werkstatt</span>؟",o:["الورشة","المهمة","الميعاد","الهدوء"],a:0},
+  {q:"كلمة «يأجّل» بالألماني؟",o:["verschieben","erledigen","liefern","verbieten"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن الورشة",turns:[
+  {o:"Was machst du mit deinem Auto?",oa:"هتعمل إيه في عربيتك؟",me:["Ich lasse es in der Werkstatt reparieren.","Ich lasse es in der Werkstatt repariert.","Ich lasse es in der Werkstatt zu reparieren.","Ich lasse reparieren es in der Werkstatt."]},
+  {o:"Und wie lange dauert das?",oa:"وهياخد وقت قد إيه؟",me:["Sie lassen mich zwei Tage warten.","Sie lassen mich zwei Tage warten bin.","Sie lässt mich zwei Tage warten.","Sie lassen mich zu zwei Tage warten."]},
+  {o:"Kann ich dir helfen?",oa:"أقدر أساعدك؟",me:["Danke, lass mich das zuerst allein versuchen.","Danke, lass mich das zuerst allein versuchen bin.","Danke, lass mich das zuerst allein zu versuchen.","Danke, lässt mich das zuerst allein versuchen."]},
+  {o:"Und wenn es nicht klappt?",oa:"ولو مظبطش؟",me:["Dann lasse ich es noch einmal kontrollieren.","Dann lasse ich es noch einmal kontrolliert.","Dann lasse ich es noch einmal zu kontrollieren.","Dann ich lasse es noch einmal kontrollieren."]}
+ ]}
 }
 ];
 // ترتيب الوحدات حسب المستوى: A0 ثم A1 ثم A2 ثم B1. الفرز مستقر، فالترتيب جوّه كل مستوى زي ما هو،
@@ -3408,7 +3445,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":ar(i+1)}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+ar(st.best)+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة ٤٩ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة ٥٠ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3666,7 +3703,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة ٤٩ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة ٥٠ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
