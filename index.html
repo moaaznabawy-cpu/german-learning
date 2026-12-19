@@ -3058,6 +3058,42 @@ const UNITS = [
  tiles:[["Wir sitzen vorne","احنا قاعدين قُدّام"],["Ich ziehe die Jacke an","بلبس الجاكيت"],["Ich ziehe die Schuhe aus","بقلع الجزم"],["Die Veranstaltung beginnt um sieben","الفعالية بتبدأ الساعة سبعة"]],
  dlg:null
 },
+{
+ id:"b1-31", lvl:"B1", t:"الصفة وحرف الجر بتاعها: zufrieden mit", de:"Adjektive mit Präpositionen",
+ intro:`<p>في b1-9 اتعلمت الأفعال اللي ليها حرف جر ثابت. الصفات كمان ليها حرف جر ثابت لازم يتحفظ معاها:</p>
+ <p><span class="de">zufrieden mit</span> + Dativ · <span class="de">stolz auf</span> + Akkusativ · <span class="de">bekannt für</span> + Akkusativ · <span class="de">abhängig von</span> + Dativ · <span class="de">bereit für / zu</span> · <span class="de">interessiert an</span> + Dativ.</p>
+ <p>أمثلة: <span class="de">Ich bin zufrieden mit meiner Arbeit.</span> · <span class="de">Sie ist stolz auf ihren Sohn.</span> · <span class="de">Das ist abhängig vom Wetter.</span></p>
+ <p>والسؤال بنفس طريقة b1-28: حاجة → <span class="de">Wo(r)-</span> · شخص → حرف الجر + <span class="de">wen / wem</span>: <span class="de">Womit bist du zufrieden?</span> · <span class="de">Auf wen bist du stolz?</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> الصفة + حرف جر ثابت + الحالة اللي الحرف بيطلبها: <span class="de">mit</span> و<span class="de">von</span> و<span class="de">an</span> مع Dativ، و<span class="de">auf</span> و<span class="de">für</span> مع Akkusativ.</div>`,
+ ex:{de:"Ich bin zufrieden mit meiner Arbeit.",ar:"أنا راضي عن شغلي."},
+ words:[W("Stolz","الفخر","der"),W("Zufriedenheit","الرضا","die"),W("Fähigkeit","القدرة","die","Fähigkeiten"),W("Eigenschaft","الصفة (الخصلة)","die","Eigenschaften"),W("Charakter","الطبع","der","Charaktere"),W("Laune","المزاج","die","Launen"),W("Ehrlichkeit","الأمانة","die"),W("Freundlichkeit","الود","die"),W("Hilfsbereitschaft","الاستعداد للمساعدة","die"),W("Zuverlässigkeit","الاعتماد عليه","die"),W("Ehrgeiz","الطموح","der"),W("Selbstvertrauen","الثقة في النفس","das"),W("Ausgeglichenheit","الاتزان","die"),W("Fleiß","الاجتهاد","der"),W("Anerkennung","التقدير","die"),W("Vorbild","القدوة","das","Vorbilder")],
+ phrases:[["Ich bin zufrieden mit meiner Arbeit.","أنا راضي عن شغلي."],["Sie ist stolz auf ihren Sohn.","هي فخورة بابنها."],["Er ist bekannt für seine guten Ideen.","هو معروف بأفكاره الحلوة."],["Das hängt vom Wetter ab.","ده بيعتمد على الجو."],["Wir sind bereit für die Prüfung.","إحنا جاهزين للامتحان."],["Bist du mit dem Ergebnis zufrieden?","إنت راضي عن النتيجة؟"]],
+ gaps:[
+  {s:"Ich bin zufrieden ___ meiner Arbeit.",a:"mit",o:["mit","von","auf","für"]},
+  {s:"Sie ist stolz ___ ihren Sohn.",a:"auf",o:["auf","von","mit","über"]},
+  {s:"Er ist bekannt ___ seine guten Ideen.",a:"für",o:["für","auf","mit","an"]},
+  {s:"Das ist abhängig ___ Wetter.",a:"vom",o:["vom","auf","für","mit"]},
+  {s:"Wir sind bereit ___ die Prüfung.",a:"für",o:["für","zu","auf","mit"]},
+  {s:"___ bist du stolz? — Er ist mein Vorbild.",a:"Auf wen",o:["Auf wen","Worauf","Wofür","Womit"]},
+  {s:"___ bist du zufrieden? — Mit dem Ergebnis.",a:"Womit",o:["Womit","Worauf","Wofür","Woran"]}
+ ],
+ tiles:[["Ich bin zufrieden mit meiner Arbeit","أنا راضي عن شغلي"],["Sie ist stolz auf ihren Sohn","هي فخورة بابنها"],["Er ist bekannt für seine Ideen","هو معروف بأفكاره"],["Das hängt vom Wetter ab","ده بيعتمد على الجو"]],
+ qs:[
+  {q:"إيه معنى <span class='de'>zufrieden</span>؟",o:["راضي","فخور","جاهز","معروف"],a:0},
+  {q:"«هي فخورة بابنها» بالألماني؟",o:["Sie ist stolz auf ihren Sohn.","Sie ist stolz von ihrem Sohn.","Sie ist stolz mit ihrem Sohn.","Sie ist stolz über ihren Sohn."],a:0},
+  {q:"حرف الجر بعد <span class='de'>zufrieden</span> إيه؟",o:["mit + Dativ","auf + Akkusativ","von + Dativ","für + Akkusativ"],a:0},
+  {q:"إمتى بنسأل بـ«Auf wen» مش «Worauf»؟",o:["لما اللي بنسأل عنه شخص","لما اللي بنسأل عنه حاجة","في الماضي","مع الصفات بس"],a:0},
+  {q:"«ده بيعتمد على الجو» بالألماني؟",o:["Das hängt vom Wetter ab.","Das hängt auf das Wetter ab.","Das hängt für das Wetter ab.","Das hängt mit dem Wetter ab."],a:0},
+  {q:"إيه معنى <span class='de'>die Zuverlässigkeit</span>؟",o:["الاعتماد عليه","الاجتهاد","الود","المزاج"],a:0},
+  {q:"كلمة «القدوة» بالألماني؟",o:["das Vorbild","die Anerkennung","die Fähigkeit","der Charakter"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن الشغل والرضا",turns:[
+  {o:"Bist du mit deiner Arbeit zufrieden?",oa:"إنت راضي عن شغلك؟",me:["Ja, ich bin mit meiner Arbeit zufrieden.","Ja, ich bin für meine Arbeit zufrieden.","Ja, ich bin mit meiner Arbeit zufrieden bin.","Ja, ich bin auf meine Arbeit zufrieden."]},
+  {o:"Und worauf bist du besonders stolz?",oa:"وإنت فخور بإيه بشكل خاص؟",me:["Ich bin stolz auf meine Familie.","Ich bin stolz für meine Familie.","Ich bin stolz mit meine Familie.","Ich bin stolz auf meiner Familie."]},
+  {o:"Was ist dir im Team wichtig?",oa:"إيه المهم عندك في الفريق؟",me:["Zuverlässigkeit und Ehrlichkeit sind mir wichtig.","Zuverlässigkeit und Ehrlichkeit ist mir wichtig.","Zuverlässigkeit und Ehrlichkeit sind mich wichtig.","Zuverlässigkeit und Ehrlichkeit bin mir wichtig."]},
+  {o:"Und was macht ein gutes Vorbild aus?",oa:"وإيه اللي بيعمل قدوة كويسة؟",me:["Ein gutes Vorbild hilft anderen und bleibt freundlich.","Ein gutes Vorbild hilft anderen und bleibt freundlich ist.","Ein gutes Vorbild helfen anderen und bleibt freundlich.","Ein gutes Vorbild hilft anderen und freundlich bleibt."]}
+ ]}
+}
 ];
 // ترتيب الوحدات حسب المستوى: A0 ثم A1 ثم A2 ثم B1. الفرز مستقر، فالترتيب جوّه كل مستوى زي ما هو،
 // والأرقام (ids) ثابتة عشان تقدم المستخدم وروابط المراجعة مايتلخبطوش.
@@ -3372,7 +3408,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":ar(i+1)}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+ar(st.best)+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة ٤٨ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة ٤٩ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3630,7 +3666,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة ٤٨ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة ٤٩ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
