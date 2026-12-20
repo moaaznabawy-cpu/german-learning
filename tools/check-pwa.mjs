@@ -49,8 +49,11 @@ T('service worker caches every local file the page uses', notCached.length === 0
 T('service worker caches the page itself', cached.includes('index.html'));
 T('service worker caches the manifest and all icons', ['manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'].every(f => cached.includes(f)));
 const cacheName = (sw.match(/var CACHE = '([^']+)'/) || [])[1] || '';
+// النسخة في الصفحة بتتكتب بالأرقام العربية-الهندية، والكاش باللاتينية — بنوحّدهم قبل المقارنة.
+const toLatin = (x) => String(x).replace(/[\u0660-\u0669]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));
 T('cache name carries a version number', /v\d+$/.test(cacheName), cacheName);
-T('cache version matches the page version', cacheName === 'german-learning-v' + ((html.match(/النسخة (\d+)/) || [])[1] || '0'), cacheName + ' vs page ' + ((html.match(/النسخة (\d+)/) || [])[1]));
+const pageVer = toLatin((html.match(/النسخة ([\u0660-\u0669\d]+)/) || [])[1] || '0');
+T('cache version matches the page version', cacheName === 'german-learning-v' + pageVer, cacheName + ' vs page ' + pageVer);
 
 // 3) سلوك التحديث
 const installBlock = (sw.split("addEventListener('install'")[1] || '').split("addEventListener('message'")[0];

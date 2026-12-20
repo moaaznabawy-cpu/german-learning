@@ -17,7 +17,7 @@ body{max-width:560px;margin:0 auto;padding:0 0 90px}
 header.top{background:var(--g);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
 header.top h1{font-size:19px;margin:0;flex:1}
 header.top button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;padding:6px 12px;font-size:16px}
-main{padding:14px}
+main{padding:20px 14px 14px}
 /* ☰ والقايمة الجانبية وحجم الخط */
 .menu-btn{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:10px;padding:4px 12px;font-size:22px;line-height:1.1;min-width:44px;min-height:40px}
 #drawer{position:fixed;inset:0;z-index:40;display:none}
@@ -119,7 +119,7 @@ const UNITS = [
  <tr><td><span class="de">ü</span></td><td>زي "ي" مع تدوير الشفايف (مفيش مقابل عربي)</td><td><span class="de">Tür</span></td></tr>
  <tr><td><span class="de">r</span></td><td>خفيفة من الحلق، مش راء عربية. وفي آخر الكلمة (er) قريبة من "ا"</td><td><span class="de">Vater</span></td></tr>
  </table>
- <div class="note">قاعدتان سريعتان: كل الأسماء في الألماني بتبدأ بحرف كبير (<span class="de">Haus</span>). وحرف h بعد حرف متحرك غالبًا بيطوّل الصوت ومش بيتنطق (<span class="de">sehr</span>, <span class="de">Jahr</span>).</div>`,
+ <div class="note">قاعدتان سريعتان: كل الأسماء في الألماني بتبدأ بحرف كبير (<span class="de">Haus</span>). وحرف h بعد حرف متحرك غالبًا بيطوّل الصوت ومش بيتنطق (<span class="de">sehr, Jahr</span>).</div>`,
  ex:{de:"Ich spreche Deutsch.",ar:"أنا بتكلم ألماني."},
  words:[W("Schule","مدرسة","die"),W("Zeit","وقت","die"),W("Wasser","ماء","das"),W("Straße","شارع","die"),W("Mädchen","بنت","das"),W("schön","جميل"),W("Tür","باب","die"),W("Freund","صديق","der"),W("Buch","كتاب","das"),W("Sprache","لغة","die"),W("Jahr","سنة","das"),W("Vater","أب","der")],
  phrases:[["Ich spreche Deutsch.","أنا بتكلم ألماني."],["Ich lerne Deutsch.","أنا بتعلم ألماني."]],
@@ -143,9 +143,9 @@ const UNITS = [
 },
 {
  id:"a0-2", lvl:"A0", t:"الأرقام", de:"Zahlen",
- intro:`<p>من 0 لـ 12 أرقام لازم تحفظها. من 13 لـ 19: الرقم الأصغر + <span class="de">zehn</span> (<span class="de">drei+zehn</span>). استثناء: <span class="de">sechzehn</span> (16) و<span class="de">siebzehn</span> (17) بيفقدوا حرف.</p>
- <p>العشرات بتنتهي بـ <span class="de">-zig</span>: <span class="de">zwanzig</span> (20)، وبعدها <span class="de">dreißig</span> (30) استثناء بحرف ß. وده مهم: الأرقام المركبة بتتقال <b>بالعكس</b>: 21 = <span class="de">einundzwanzig</span> يعني "واحد وعشرين" زي العربي بالظبط.</p>
- <div class="note">الأرقام الكبيرة بتتكتب كلمة واحدة طويلة: 38 = <span class="de">achtunddreißig</span>.</div>`,
+ intro:`<p>من ٠ لـ ١٢ أرقام لازم تحفظها. من ١٣ لـ ١٩: الرقم الأصغر + <span class="de">zehn</span> (<span class="de">drei+zehn</span>). استثناء: <span class="de">sechzehn</span> (١٦) و<span class="de">siebzehn</span> (١٧) بيفقدوا حرف.</p>
+ <p>العشرات بتنتهي بـ <span class="de">-zig</span>: <span class="de">zwanzig</span> (٢٠)، وبعدها <span class="de">dreißig</span> (٣٠) استثناء بحرف ß. وده مهم: الأرقام المركبة بتتقال <b>بالعكس</b>: ٢١ = <span class="de">einundzwanzig</span> يعني "واحد وعشرين" زي العربي بالظبط.</p>
+ <div class="note">الأرقام الكبيرة بتتكتب كلمة واحدة طويلة: ٣٨ = <span class="de">achtunddreißig</span>.</div>`,
  ex:{de:"Ich habe drei Bücher.",ar:"عندي ثلاثة كتب."},
  words:[W("null","0"),W("eins","1"),W("zwei","2"),W("drei","3"),W("vier","4"),W("fünf","5"),W("sechs","6"),W("sieben","7"),W("acht","8"),W("neun","9"),W("zehn","10"),W("elf","11"),W("zwölf","12"),W("dreizehn","13"),W("sechzehn","16"),W("siebzehn","17"),W("zwanzig","20"),W("einundzwanzig","21"),W("dreißig","30"),W("hundert","100")],
  phrases:[["Ich bin achtunddreißig Jahre alt.","عمري ثمانية وثلاثين سنة."]],
@@ -307,7 +307,7 @@ const UNITS = [
 },
 {
  id:"a1-6", lvl:"A1", t:"الأسئلة وترتيب الجملة والنفي", de:"Fragen & Satzbau",
- intro:`<p><b>القاعدة الذهبية:</b> الفعل في الجملة الخبرية دايمًا في المكان رقم 2. لو بدأت بكلمة تانية غير الفاعل، الفاعل بيتأخر: <span class="de">Ich lerne heute Deutsch</span> = <span class="de">Heute lerne ich Deutsch</span>.</p>
+ intro:`<p><b>القاعدة الذهبية:</b> الفعل في الجملة الخبرية دايمًا في المكان رقم ٢. لو بدأت بكلمة تانية غير الفاعل، الفاعل بيتأخر: <span class="de">Ich lerne heute Deutsch</span> = <span class="de">Heute lerne ich Deutsch</span>.</p>
  <p>أسئلة الـ W بتبدأ بكلمة السؤال، وبعدها الفعل: <span class="de">Wo wohnst du?</span>. وأسئلة نعم/لا بتبدأ بالفعل: <span class="de">Wohnst du in Kairo?</span></p>
  <p>النفي: <span class="de">nicht</span> مع الأفعال والصفات (<span class="de">Ich komme nicht</span>)، و<span class="de">kein/keine</span> قبل الأسماء (<span class="de">Ich habe kein Auto</span>).</p>`,
  ex:{de:"Wo wohnst du? Wohnst du in Kairo?",ar:"إنت بتسكن فين؟ هل بتسكن في القاهرة؟"},
@@ -372,7 +372,7 @@ const UNITS = [
  <tr><td>+ (e)n (الأسماء المؤنثة غالبًا)</td><td><span class="de">Frau → Frauen</span><br><span class="de">Tür → Türen</span><br><span class="de">Schule → Schulen</span></td></tr>
  <tr><td>+ s (كلمات أجنبية)</td><td><span class="de">Auto → Autos</span><br><span class="de">Kaffee → Kaffees</span></td></tr>
  <tr><td>من غير تغيير (أو <span class="de">umlaut</span> بس)</td><td><span class="de">Fenster → Fenster</span><br><span class="de">Lehrer → Lehrer</span><br><span class="de">Apfel → Äpfel</span><br><span class="de">Bruder → Brüder</span></td></tr></table>
- <div class="note">نصيحة: احفظ كل اسم مع الجمع بتاعه، زي ما بتحفظه مع <span class="de">der/die/das</span>. الاسم المؤنث الأغلبية بتاخد -(e)n. وفي الكلمات المنتهية بـ -er و-el (<span class="de">Lehrer</span>, <span class="de">Fenster</span>) غالبًا الجمع زي المفرد.</div>`,
+ <div class="note">نصيحة: احفظ كل اسم مع الجمع بتاعه، زي ما بتحفظه مع <span class="de">der/die/das</span>. الاسم المؤنث الأغلبية بتاخد -(e)n. وفي الكلمات المنتهية بـ -er و-el (<span class="de">Lehrer, Fenster</span>) غالبًا الجمع زي المفرد.</div>`,
  ex:{de:"Die Kinder sind müde. Wir haben zwei Autos.",ar:"الأطفال تعبانين. عندنا عربيتين."},
  words:[W("Tisch","طاولة","der","Tische"),W("Stuhl","كرسي","der","Stühle"),W("Buch","كتاب","das","Bücher"),W("Haus","بيت","das","Häuser"),W("Kind","طفل","das","Kinder"),W("Auto","سيارة","das","Autos"),W("Frau","امرأة / سيدة","die","Frauen"),W("Katze","قطة","die","Katzen"),W("Hund","كلب","der","Hunde"),W("Mann","رجل","der","Männer"),W("Tür","باب","die","Türen"),W("Schule","مدرسة","die","Schulen"),W("Bruder","أخ","der","Brüder"),W("Schwester","أخت","die","Schwestern"),W("Mutter","أم","die","Mütter"),W("Apfel","تفاحة","der","Äpfel"),W("Fenster","شباك","das","Fenster"),W("Lehrer","معلم","der","Lehrer"),W("Stadt","مدينة","die","Städte"),W("Familie","عائلة","die","Familien"),W("Freund","صديق","der","Freunde"),W("Kaffee","قهوة","der","Kaffees")],
  phrases:[["Ich habe zwei Brüder und eine Schwester.","عندي أخين وأخت."],["Die Kinder sind müde.","الأطفال تعبانين."],["Wir haben zwei Autos.","عندنا عربيتين."]],
@@ -434,7 +434,7 @@ const UNITS = [
 },
 {
  id:"a1-10", lvl:"A1", t:"الأفعال المساعدة (können, müssen, wollen, dürfen)", de:"Modalverben",
- intro:`<p>الأفعال المساعدة (<span class="de">Modalverben</span>) بتقول لو أنت <b>تقدر</b> أو <b>لازم</b> أو <b>عايز</b> أو <b>مسموح لك</b>. أهم قاعدة: الفعل المساعد في المكان رقم 2، والفعل الأساسي (المصدر) <b>في آخر الجملة</b>.</p>
+ intro:`<p>الأفعال المساعدة (<span class="de">Modalverben</span>) بتقول لو أنت <b>تقدر</b> أو <b>لازم</b> أو <b>عايز</b> أو <b>مسموح لك</b>. أهم قاعدة: الفعل المساعد في المكان رقم ٢، والفعل الأساسي (المصدر) <b>في آخر الجملة</b>.</p>
  <p><span class="de">Ich kann Deutsch sprechen.</span><br><span class="de">Ich muss jetzt gehen.</span></p>
  <div class="mut" style="direction:ltr;text-align:right;margin-bottom:4px">können · müssen · wollen · dürfen · möchten</div>
  <div class="konj">
@@ -461,7 +461,7 @@ const UNITS = [
  ],
  tiles:[["Ich kann Deutsch sprechen","أنا أقدر أتكلم ألماني"],["Ich muss jetzt gehen","لازم أمشي دلوقتي"],["Sprechen Sie Englisch","حضرتك بتتكلم إنجليزي؟"],["Kannst du das wiederholen","تقدر تعيد ده؟"],["Wir wollen heute lernen","احنا عايزين نتعلم النهاردة"]],
  qs:[
-  {q:"في الجملة مع فعل مساعد، الفعل الأساسي (المصدر) بيكون؟",o:["في آخر الجملة","في المكان رقم 2","في أول الجملة","بعد الفاعل مباشرة"],a:0},
+  {q:"في الجملة مع فعل مساعد، الفعل الأساسي (المصدر) بيكون؟",o:["في آخر الجملة","في المكان رقم ٢","في أول الجملة","بعد الفاعل مباشرة"],a:0},
   {q:"أي جملة صح؟",o:["Ich kann Deutsch sprechen.","Ich kann sprechen Deutsch.","Ich sprechen kann Deutsch.","Kann ich Deutsch sprechen."],a:0},
   {q:"<span class='de'>Ich muss gehen</span> يعني؟",o:["لازم أمشي","أقدر أمشي","عايز أمشي","ممنوع أمشي"],a:0},
   {q:"<span class='de'>er (können)</span> يبقى؟",o:["er kann","er kannt","er könnt","er kannst"],a:0},
@@ -651,12 +651,12 @@ const UNITS = [
 },
 {
  id:"a2-1", lvl:"A2", t:"الأفعال المنفصلة (an, auf, mit ...)", de:"Trennbare Verben",
- intro:`<p>أفعال كتير في الألماني ليها جزء أولاني (زي <span class="de">an</span>, <span class="de">auf</span>, <span class="de">mit</span>) بيتقطع منها في الجملة وبيروح الآخر خالص:</p>
+ intro:`<p>أفعال كتير في الألماني ليها جزء أولاني (زي <span class="de">an, auf, mit</span>) بيتقطع منها في الجملة وبيروح الآخر خالص:</p>
  <table>
  <tr><td><span class="de">aufstehen</span></td><td>يصحى / يقوم</td><td><span class="de">Ich stehe um 6 Uhr auf.</span></td></tr>
  <tr><td><span class="de">anrufen</span></td><td>يتصل تليفونيًا</td><td><span class="de">Er ruft seine Mutter an.</span></td></tr>
  <tr><td><span class="de">anfangen</span></td><td>يبدأ</td><td><span class="de">Der Film fängt um 8 an.</span></td></tr></table>
- <p>الفعل نفسه بيتصرف عادي (z.B. <span class="de">steht</span>, <span class="de">ruft</span>, <span class="de">fängt</span>)، والجزء المنفصل بيروح آخر الجملة.</p>
+ <p>الفعل نفسه بيتصرف عادي (<span class="de">z.B.</span> <span class="de">steht, ruft, fängt</span>)، والجزء المنفصل بيروح آخر الجملة.</p>
  <div class="note">مع الأفعال المساعدة الفعل بيرجع واحد تاني في الآخر: <span class="de">Ich muss früh aufstehen.</span> (لازم أصحى بدري). وفي الماضي (الوحدة الجاية) بيبقى <span class="de">aufgestanden</span>.</div>`,
  ex:{de:"Der Kurs fängt heute an.",ar:"الكورس بيبدأ النهاردة."},
  words:[W("aufstehen","يصحى / يقوم"),W("anrufen","يتصل تليفونيًا"),W("einkaufen","يتسوّق"),W("fernsehen","يتفرج على التلفزيون"),W("mitkommen","يروح مع حد"),W("anfangen","يبدأ"),W("ausgehen","يخرج للفسحة"),W("einladen","يعزم / يدعو"),W("Termin","ميعاد","der","Termine"),W("Frühstück","الفطار","das"),W("Party","حفلة","die","Partys"),W("Kino","سينما","das","Kinos")],
@@ -805,7 +805,7 @@ const UNITS = [
  <tr><td><span class="de">Ich nehme das Brot.</span></td><td>هاخد العيش. (<span class="de">Brot</span> محايد: <span class="de">das</span>)</td></tr>
  <tr><td><span class="de">Ich nehme den Käse.</span></td><td>هاخد الجبنة. (<span class="de">Käse</span> مذكر: <span class="de">den</span>)</td></tr>
  <tr><td><span class="de">Bar oder mit Karte?</span></td><td>كاش ولا كارت؟</td></tr></table>
- <div class="note">لاحظ الفعل <span class="de">nehmen</span> شاذ: <span class="de">ich nehme</span> بس <span class="de">du nimmst</span>, <span class="de">er nimmt</span>.</div>`,
+ <div class="note">لاحظ الفعل <span class="de">nehmen</span> شاذ: <span class="de">ich nehme</span> بس <span class="de">du nimmst, er nimmt</span>.</div>`,
  ex:{de:"Ich brauche Milch und Eier.",ar:"محتاج لبن وبيض."},
  words:[W("Supermarkt","سوبر ماركت","der","Supermärkte"),W("Käse","جبنة","der"),W("Ei","بيضة","das","Eier"),W("Obst","فاكهة","das"),W("Gemüse","خضار","das"),W("Preis","سعر","der","Preise"),W("Tüte","كيس","die","Tüten"),W("Karte","كارت (بنكي)","die","Karten"),W("bar","كاش"),W("nehmen","ياخد"),W("zahlen","يدفع"),W("Euro","يورو","der","Euros")],
  phrases:[["Was kostet der Käse?","الجبنة بكام؟"],["Ich nehme eine Tüte.","هاخد كيس."],["Kann ich mit Karte zahlen?","ممكن أدفع بالكارت؟"],["Das kostet drei Euro.","ده بـ ٣ يورو."],["Brauchen Sie eine Tüte?","محتاج كيس؟"]],
@@ -839,7 +839,7 @@ const UNITS = [
  <tr><td><span class="de">Ich habe Fieber.</span></td><td>عندي سخونية.</td></tr>
  <tr><td><span class="de">Ich habe eine Erkältung.</span></td><td>عندي برد (زكام).</td></tr>
  <tr><td><span class="de">Ich brauche einen Termin.</span></td><td>محتاج ميعاد. (<span class="de">Termin</span> مذكر: <span class="de">einen</span>)</td></tr></table>
- <p>الفعل المساعد <span class="de">sollen</span> (المفروض) بيتصرف زي <span class="de">müssen</span>: <span class="de">ich soll</span>, <span class="de">du sollst</span>, <span class="de">er soll</span>, <span class="de">wir sollen</span>.</p>
+ <p>الفعل المساعد <span class="de">sollen</span> (المفروض) بيتصرف زي <span class="de">müssen</span>: <span class="de">ich soll, du sollst, er soll, wir sollen</span>.</p>
  <div class="note"><span class="de">weh tun</span> فعل منفصل: <span class="de">Der Kopf tut weh.</span> ومع حد بنقول بالـ <span class="de">Dativ</span>: <span class="de">Der Kopf tut mir weh.</span> (راسي بتوجعني أنا).</div>`,
  ex:{de:"Der Kopf tut mir weh.",ar:"راسي بتوجعني."},
  words:[W("Ärztin","دكتورة (طبيبة)","die","Ärztinnen"),W("Praxis","عيادة","die","Praxen"),W("Kopf","راس","der","Köpfe"),W("Bauch","بطن","der","Bäuche"),W("Erkältung","زكام","die","Erkältungen"),W("Fieber","سخونية","das"),W("Tablette","قرص دوا","die","Tabletten"),W("krank","عيان"),W("weh tun","يوجع"),W("sollen","المفروض (فعل مساعد)"),W("Apotheke","صيدلية","die","Apotheken"),W("Rezept","روشتة","das","Rezepte")],
@@ -1892,6 +1892,122 @@ const UNITS = [
 
 ,
 {
+ id:"b1-28", lvl:"B1", t:"أسئلة وحروف الجر: worauf / darauf", de:"Pronominaladverbien: wo(r)- & da(r)-",
+ intro:`<p>لما السؤال بيرتبط بحرف جر، الألماني مابيسألش «عن إيه» بكلمة واحدة، بيحط حرف الجر مع <span class="de">wo-</span> في الأول: <span class="de">Worauf wartest du?</span> (بتستنى إيه؟) · <span class="de">Worüber freust du dich?</span> · <span class="de">Womit fährst du?</span></p>
+ <p>والرد بيبقى بنفس الحرف مع <span class="de">da-</span>: <span class="de">Ich warte darauf.</span> · <span class="de">Ich freue mich darüber.</span> · <span class="de">Ich fahre damit.</span></p>
+ <p>القاعدة: لو حرف الجر بيبدأ بحرف متحرك، بنحط <b>r</b> في النص: <span class="de">wo + r + auf = worauf</span> · <span class="de">wo + r + über = worüber</span> · <span class="de">da + r + an = daran</span>. ولو بيبدأ بحرف ساكن، مفيش r: <span class="de">womit</span> · <span class="de">wofür</span> · <span class="de">damit</span>.</p>
+ <p>لكن لو اللي بنسأل عنه <b>شخص</b>، مابنستعملش worauf/da-، بنحط حرف الجر وبعده <span class="de">wen</span> أو <span class="de">wem</span>: <span class="de">Auf wen wartest du?</span> — <span class="de">Ich warte auf ihn.</span> · <span class="de">Mit wem sprichst du?</span></p>
+ <p>خد بالك: الفعل هو اللي بيحدد حرف الجر، مش إحنا: <span class="de">warten auf</span> · <span class="de">sich freuen über</span> (على حاجة حصلت) · <span class="de">sich freuen auf</span> (على حاجة جاية) · <span class="de">denken an</span> · <span class="de">sich interessieren für</span>.</p>
+ <div class="note"><b>القاعدة في سطر:</b> حاجة → <span class="de">wo(r)- / da(r)-</span> + حرف الجر. شخص → حرف الجر + <span class="de">wen / wem</span>.</div>`,
+ ex:{de:"Worauf wartest du? — Ich warte auf den Bus.",ar:"بتستنى إيه؟ — مستني الأتوبيس."},
+ words:[W("Vorfreude","الفرحة اللي قبل الحدث","die"),W("Hinweis","التنبيه (ملاحظة تنبّهك)","der","Hinweise"),W("Anlass","المناسبة اللي خلّت الحاجة تحصل","der","Anlässe"),W("Zusammenhang","الارتباط بين حاجتين","der","Zusammenhänge"),W("Bedeutung","المعنى","die","Bedeutungen"),W("Vermutung","التخمين","die","Vermutungen"),W("Neugier","حب الاستطلاع","die"),W("Bedingung","الشرط","die","Bedingungen"),W("Bezug","الصلة (العلاقة)","der"),W("Mitteilung","الإخطار الرسمي","die","Mitteilungen"),W("Tatsache","الحقيقة الواقعة","die","Tatsachen"),W("Sicherheit","الأمان","die"),W("Aufmerksamkeit","الانتباه","die"),W("Verständnis","التفهّم","das"),W("Bereitschaft","الجهوزية للعمل","die"),W("Erlaubnis","الإذن","die")],
+ phrases:[["Worauf wartest du? — Ich warte auf den Bus.","بتستنى إيه؟ — مستني الأتوبيس."],["Worüber freust du dich? — Über die Nachricht.","بتفرح بإيه؟ — بالخبر."],["Womit fährst du zur Arbeit? — Mit dem Fahrrad.","بتروح الشغل بإيه؟ — بالعجلة."],["Woran denkst du gerade? — An den Urlaub.","بتفكر في إيه دلوقتي؟ — في العطلة."],["Wofür interessierst du dich? — Für Musik.","مهتم بإيه؟ — بالمزيكا."],["Auf wen wartest du? — Auf meinen Bruder.","بتستنى مين؟ — أخويا."]],
+ gaps:[
+  {s:"___ wartest du? — Auf den Bus.",a:"Worauf",o:["Worauf","Wofür","Woran","Womit"]},
+  {s:"___ freust du dich? — Über das Geschenk.",a:"Worüber",o:["Worüber","Wofür","Worauf","Womit"]},
+  {s:"___ fährst du in den Urlaub? — Mit dem Auto.",a:"Womit",o:["Womit","Wofür","Woran","Worauf"]},
+  {s:"Wir haben ___ schon oft gesprochen.",a:"darüber",o:["darüber","davon","damit","dafür"]},
+  {s:"Ich freue mich ___ , dass du kommst.",a:"darauf",o:["darauf","dafür","damit","davon"]},
+  {s:"___ interessierst du dich? — Für Musik.",a:"Wofür",o:["Wofür","Worauf","Woran","Womit"]},
+  {s:"___ hilfst du? — Meinem Bruder.",a:"Wem",o:["Wem","Wen","Wer","Was"]}
+ ],
+ tiles:[["Worauf wartest du Ich warte auf den Bus","بتستنى إيه؟ مستني الأتوبيس"],["Worüber freust du dich Über die Nachricht","بتفرح بإيه؟ بالخبر"],["Womit fährst du zur Arbeit Mit dem Fahrrad","بتروح الشغل بإيه؟ بالعجلة"],["Woran denkst du An den Urlaub","بتفكر في إيه؟ في العطلة"]],
+ qs:[
+  {q:"إمتى بنضيف حرف r في السؤال؟",o:["لما حرف الجر يبدأ بحرف متحرك","لما حرف الجر يبدأ بحرف ساكن","مع الأشخاص بس","في الماضي بس"],a:0},
+  {q:"«بتستنى إيه؟» بالألماني؟",o:["Worauf wartest du?","Wofür wartest du?","Woran wartest du?","Womit wartest du?"],a:0},
+  {q:"«أنا فرحان بالخبر» بالألماني؟",o:["Ich freue mich über die Nachricht.","Ich freue mich für die Nachricht.","Ich freue mich an der Nachricht.","Ich freue mich von der Nachricht."],a:0},
+  {q:"إمتى بنسأل بـ«Auf wen …؟» مش «Worauf»؟",o:["لما اللي بنسأل عنه شخص","لما اللي بنسأل عنه حاجة","في الماضي","مع الأفعال الانعكاسية"],a:0},
+  {q:"«بتروح الشغل بإيه؟» بالألماني؟",o:["Womit fährst du zur Arbeit?","Wofür fährst du zur Arbeit?","Woran fährst du zur Arbeit?","Worauf fährst du zur Arbeit?"],a:0},
+  {q:"إيه معنى <span class='de'>der Anlass</span>؟",o:["المناسبة اللي خلّت الحاجة تحصل","النية","الشرط","الأمان"],a:0},
+  {q:"كلمة «التخمين» بالألماني؟",o:["die Vermutung","der Zusammenhang","der Hinweis","die Bedingung"],a:0}
+ ],
+ dlg:{title:"بنسأل عن الأخبار",turns:[
+  {o:"Worauf freust du dich am meisten?",oa:"مستني إيه أكتر حاجة بفرحة؟",me:["Ich freue mich auf den Urlaub.","Ich freue mich für den Urlaub.","Ich freue mich an den Urlaub.","Ich freue mich auf den Urlaub mich."]},
+  {o:"Und worüber hast du dich zuletzt geärgert?",oa:"وآخر حاجة زعلت منها كانت إيه؟",me:["Ich habe mich über den Verkehr geärgert.","Ich habe mich für den Verkehr geärgert.","Ich habe mich an den Verkehr geärgert.","Ich habe über den Verkehr geärgert."]},
+  {o:"Woran denkst du oft?",oa:"بتفكر في إيه كتير؟",me:["Ich denke oft an meine Familie.","Ich denke oft zu meine Familie.","Ich denke oft meine Familie an.","Ich denke oft für meine Familie."]},
+  {o:"Womit fährst du dorthin?",oa:"بتروح هناك بإيه؟",me:["Ich fahre mit dem Zug dorthin.","Ich fahre mit dem Zug dahin fahre.","Ich fahre für den Zug dorthin.","Ich fahre an dem Zug dorthin."]}
+ ]}
+}
+,
+{
+ id:"b1-29", lvl:"B1", t:"جمل الوصل بحرف جر (الراجل اللي بشتغل معاه)", de:"Relativsätze mit Präposition",
+ intro:`<p>في b1-4 وb1-22 اتعلمت جمل الوصل. دلوقتي بنزوّد حرف جر: الفعل بيحتاج حرف جر، فالحرف بيقف <b>أول الجملة الواصلة</b> والضمير بياخد حالته من الحرف.</p>
+ <p><span class="de">Der Mann, mit dem ich arbeite, ist mein Chef.</span> — <span class="de">mit</span> + Dativ → <span class="de">dem</span>.</p>
+ <p><span class="de">Die Frau, für die ich arbeite, ist Ärztin.</span> — <span class="de">für</span> + Akkusativ → <span class="de">die</span>.</p>
+ <p><span class="de">Das Buch, über das alle reden, ist neu.</span> · <span class="de">Die Wohnung, in der wir wohnen, ist klein.</span></p>
+ <p>الجدول: مذكر → <span class="de">dem</span> (Dativ) / <span class="de">den</span> (Akkusativ) · مؤنث → <span class="de">der</span> (Dativ) / <span class="de">die</span> (Akkusativ) · محايد → <span class="de">dem</span> / <span class="de">das</span> · جمع → <span class="de">denen</span> (Dativ) / <span class="de">die</span> (Akkusativ).</p>
+ <p>ولو الحرف من غير ضمير (زي <span class="de">mit denen</span>)، في الجمع بنقول <span class="de">denen</span>: <span class="de">Die Aufgaben, mit denen ich mich beschäftige, sind schwer.</span></p>
+ <p>وفي الكلام العادي، للأماكن بنستعمل <span class="de">wo</span> بدل <span class="de">in dem / auf dem</span>: <span class="de">Das ist der Ort, wo ich geboren bin.</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> حرف الجر الأول، وبعده الضمير بحالة الحرف: <span class="de">mit dem / für die / über das / in der / mit denen</span>.</div>`,
+ ex:{de:"Der Mann, mit dem ich arbeite, ist mein Chef.",ar:"الراجل اللي بشتغل معاه هو مديري."},
+ words:[W("Vorgesetzter","المدير المسؤول عنك","der","Vorgesetzten"),W("Arbeitgeber","جهة العمل (صاحب الشغل)","der","Arbeitgeber"),W("Vorstellungsgespräch","مقابلة العمل (الوظيفة)","das","Vorstellungsgespräche"),W("Kollegin","الزميلة في الشغل","die","Kolleginnen"),W("Probezeit","فترة التجربة","die","Probezeiten"),W("Teamleitung","قيادة الفريق","die"),W("Betrieb","المنشأة (مكان الشغل)","der","Betriebe"),W("Branche","المجال (القطاع)","die","Branchen"),W("Fortbildung","كورس تطوير مهني","die","Fortbildungen"),W("Arbeitszeit","ساعات الشغل","die","Arbeitszeiten"),W("Besprechung","الاجتماع في الشغل","die","Besprechungen"),W("Protokoll","محضر الاجتماع","das","Protokolle"),W("Projekt","المشروع","das","Projekte"),W("Lob","الثناء (الكلام الحلو)","das"),W("Schicht","الوردية","die","Schichten"),W("Zeichen","العلامة (الإشارة)","das","Zeichen")],
+ phrases:[["Der Mann, mit dem ich arbeite, ist sehr freundlich.","الراجل اللي بشتغل معاه لطيف جدًا."],["Die Firma, bei der ich arbeite, ist in München.","الشركة اللي بشتغل فيها في ميونخ."],["Das Buch, über das alle reden, habe ich nicht gelesen.","الكتاب اللي كل الناس بتتكلم عنه معرفتش أقراه."],["Die Wohnung, in der wir wohnen, ist klein.","الشقة اللي إحنا ساكنين فيها صغيرة."],["Der Kollege, dem ich geholfen habe, hat sich bedankt.","الزميل اللي ساعدته شكرني."],["Die Aufgaben, mit denen ich mich beschäftige, sind schwer.","المهام اللي بشتغل عليها صعبة."]],
+ gaps:[
+  {s:"Der Mann, mit ___ ich arbeite, ist mein Chef.",a:"dem",o:["dem","den","der","die"]},
+  {s:"Die Firma, bei ___ ich arbeite, ist groß.",a:"der",o:["der","dem","den","die"]},
+  {s:"Ich habe ein Buch gelesen, über ___ alle reden.",a:"das",o:["das","dem","den","der"]},
+  {s:"Die Wohnung, in ___ wir wohnen, ist klein.",a:"der",o:["der","dem","den","die"]},
+  {s:"Der Kollege, ___ ich geholfen habe, hat sich bedankt.",a:"dem",o:["dem","den","der","die"]},
+  {s:"Die Aufgaben, mit ___ ich mich beschäftige, sind schwer.",a:"denen",o:["denen","den","der","dem"]},
+  {s:"Das ist der Ort, ___ ich geboren bin.",a:"wo",o:["wo","den","dem","der"]}
+ ],
+ tiles:[["Der Mann mit dem ich arbeite ist mein Chef","الراجل اللي بشتغل معاه هو مديري"],["Die Firma bei der ich arbeite ist in München","الشركة اللي بشتغل فيها في ميونخ"],["Die Wohnung in der wir wohnen ist klein","الشقة اللي إحنا ساكنين فيها صغيرة"],["Das Buch über das alle reden ist neu","الكتاب اللي كل الناس بتتكلم عنه جديد"]],
+ qs:[
+  {q:"في جملة الوصل بحرف جر، حرف الجر بيقف فين؟",o:["في أول الجملة الواصلة، قبل الضمير","في آخر الجملة","قبل الاسم الموصول","مابيتستعملش خالص"],a:0},
+  {q:"«الراجل اللي بشتغل معاه» بالألماني؟",o:["Der Mann, mit dem ich arbeite","Der Mann, mit den ich arbeite","Der Mann, mit der ich arbeite","Der Mann, mit die ich arbeite"],a:0},
+  {q:"«الشقة اللي إحنا ساكنين فيها» بالألماني؟",o:["Die Wohnung, in der wir wohnen","Die Wohnung, in dem wir wohnen","Die Wohnung, in den wir wohnen","Die Wohnung, in die wir wohnen"],a:0},
+  {q:"الضمير في جملة الوصل بحرف جر بياخد حالته من إيه؟",o:["من حرف الجر","من الفاعل في الجملة الرئيسية","من الفعل دايمًا","من الاسم اللي قبله"],a:0},
+  {q:"«الزميل اللي ساعدته» بالألماني؟",o:["Der Kollege, dem ich geholfen habe","Der Kollege, den ich geholfen habe","Der Kollege, der ich geholfen habe","Der Kollege, die ich geholfen habe"],a:0},
+  {q:"إيه معنى <span class='de'>der Betrieb</span>؟",o:["المنشأة (مكان الشغل)","المجال","محضر الاجتماع","الوردية"],a:0},
+  {q:"كلمة «فترة التجربة» بالألماني؟",o:["die Probezeit","die Fortbildung","die Besprechung","die Schicht"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن الشغل",turns:[
+  {o:"Was machst du beruflich?",oa:"بتشتغل إيه؟",me:["Ich arbeite bei einer Firma, die in München ist.","Ich arbeite bei einer Firma, der in München ist.","Ich arbeite bei einer Firma, die in München sein.","Ich arbeite bei einer Firma, den in München ist."]},
+  {o:"Und was sind deine Aufgaben?",oa:"ومهامك إيه؟",me:["Ich kümmere mich um Aufgaben, die viel Geduld brauchen.","Ich kümmere mich um Aufgaben, die viel Geduld braucht.","Ich kümmere mich um Aufgaben, dem viel Geduld brauchen.","Ich kümmere mich um Aufgaben, die viel Geduld brauchen habe."]},
+  {o:"Mit welchen Kollegen arbeitest du zusammen?",oa:"بتشتغل مع أنهي زمايل؟",me:["Mit Kollegen, denen ich vertraue.","Mit Kollegen, die ich vertraue.","Mit Kollegen, den ich vertraue.","Mit Kollegen, denen ich vertrauen bin."]},
+  {o:"Und die Wohnung, in der du wohnst?",oa:"والشقة اللي ساكن فيها؟",me:["Die Wohnung, in der ich wohne, ist klein aber ruhig.","Die Wohnung, in dem ich wohne, ist klein aber ruhig.","Die Wohnung, in der ich wohne ist, klein aber ruhig.","Die Wohnung, in die ich wohne, ist klein aber ruhig."]}
+ ]}
+}
+,
+{
+ id:"b1-30", lvl:"B1", t:"من إمتى: seit و seitdem", de:"seit & seitdem + Präsens",
+ intro:`<p><span class="de">seit</span> معناها «من» في الزمن (من إمتى)، وبعدها اسم أو وقت في الـDativ: <span class="de">Seit einem Jahr lerne ich Deutsch.</span> · <span class="de">Seit 2020 wohne ich in Kairo.</span> · <span class="de">Seit wann arbeitest du hier?</span></p>
+ <p><span class="de">seitdem</span> بتربط جملتين، والفعل بيروح آخر الجملة اللي بعدها: <span class="de">Seitdem ich in Berlin wohne, fahre ich Fahrrad.</span> · <span class="de">Seitdem er verheiratet ist, kocht er regelmäßig.</span></p>
+ <p><b>أهم حاجة:</b> الزمن بعد الاتنين <b>مضارع</b>، مش ماضي — لأن الحكاية لسه مستمرة: <span class="de">Ich lerne seit drei Monaten Deutsch.</span> (لسه بتعلم).</p>
+ <p>الفرق في الاستخدام: <span class="de">seit</span> + اسم/وقت · <span class="de">seitdem</span> + جملة كاملة (فاعل + فعل في الآخر).</p>
+ <p>خد بالك من الفرق مع <span class="de">vor</span>: <span class="de">Vor einem Jahr habe ich angefangen.</span> (بدأت من سنة وخلصت الحكاية) مقابل <span class="de">Seit einem Jahr lerne ich.</span> (بدأت من سنة ولسه بكمل).</p>
+ <div class="note"><b>القاعدة في سطر:</b> <span class="de">seit</span> + وقت (Dativ) و<span class="de">seitdem</span> + جملة، والزمن مضارع في الحالتين.</div>`,
+ ex:{de:"Seit einem Jahr lerne ich Deutsch.",ar:"بقالي سنة بتعلم ألماني."},
+ words:[W("Dauer","المدة","die"),W("Zeitraum","الفترة الزمنية","der","Zeiträume"),W("Beginn","البداية (أول حاجة)","der"),W("regelmäßig","بانتظام"),W("täglich","يوميًا"),W("wöchentlich","أسبوعيًا"),W("monatlich","شهريًا"),W("jährlich","سنويًا"),W("Veränderung","التغيير","die","Veränderungen"),W("Entwicklung","التطور","die","Entwicklungen"),W("Stufe","المستوى (المرحلة)","die","Stufen"),W("Weiterbildung","تعليم مستمر بعد الشغل","die"),W("Weile","فترة قصيرة","die"),W("Jahrzehnt","عشر سنين","das","Jahrzehnte"),W("Generation","الجيل","die","Generationen"),W("Gegenwart","الحاضر","die")],
+ phrases:[["Seit einem Jahr lerne ich Deutsch.","بقالي سنة بتعلم ألماني."],["Seit 2020 wohne ich in Kairo.","من ٢٠٢٠ وأنا ساكن في القاهرة."],["Seitdem ich in Berlin wohne, fahre ich Fahrrad.","من ساعة ما سكنت في برلين وأنا بركب عجلة."],["Seit wann arbeitest du hier?","من إمتى وإنت بتشتغل هنا؟"],["Ich lerne seit drei Monaten jeden Tag zwanzig Wörter.","بتعلم من تلات شهور عشرين كلمة كل يوم."],["Seitdem er verheiratet ist, kocht er regelmäßig.","من ساعة ما اتجوز وهو بيطبخ بانتظام."]],
+ gaps:[
+  {s:"___ einem Jahr lerne ich Deutsch.",a:"Seit",o:["Seit","Vor","Für","In"]},
+  {s:"___ 2020 wohne ich in Kairo.",a:"Seit",o:["Seit","Vor","Bis","Ohne"]},
+  {s:"Seitdem ich in Berlin ___, fahre ich Fahrrad.",a:"wohne",o:["wohne","wohnte","gewohnt","wohnen"]},
+  {s:"Ich lerne ___ drei Monaten Deutsch.",a:"seit",o:["seit","vor","für","in"]},
+  {s:"___ wann arbeitest du hier?",a:"Seit",o:["Seit","Vor","Ab","Bis"]},
+  {s:"Seitdem er verheiratet ___, kocht er regelmäßig.",a:"ist",o:["ist","war","wird","sein"]},
+  {s:"Er wohnt ___ zehn Jahren in derselben Wohnung.",a:"seit",o:["seit","vor","für","über"]}
+ ],
+ tiles:[["Seit einem Jahr lerne ich Deutsch","بقالي سنة بتعلم ألماني"],["Seitdem ich in Berlin wohne fahre ich Fahrrad","من ساعة ما سكنت في برلين وأنا بركب عجلة"],["Seit wann arbeitest du hier","من إمتى وإنت بتشتغل هنا"],["Ich lerne seit drei Monaten jeden Tag zwanzig Wörter","بتعلم من تلات شهور عشرين كلمة كل يوم"]],
+ qs:[
+  {q:"الزمن بعد seit وseitdem بيبقى إيه؟",o:["المضارع لأن الحكاية مستمرة","الماضي دايمًا","المستقبل","الماضي التام"],a:0},
+  {q:"«بقالي سنة بتعلم ألماني» بالألماني؟",o:["Seit einem Jahr lerne ich Deutsch.","Vor einem Jahr lerne ich Deutsch.","Für einem Jahr lerne ich Deutsch.","In einem Jahr lerne ich Deutsch."],a:0},
+  {q:"seitdem بتفرق عن seit إزاي؟",o:["seitdem بتيجي قبل جملة كاملة، وseit قبل اسم أو وقت","مفيش فرق خالص","seitdem للماضي بس","seitdem للأشخاص بس"],a:0},
+  {q:"«من إمتى؟» بالألماني؟",o:["Seit wann?","Vor wenn?","Aus wann?","Bei wann?"],a:0},
+  {q:"«ساكن في نفس الشقة من عشر سنين» بالألماني؟",o:["Er wohnt seit zehn Jahren in derselben Wohnung.","Er wohnt vor zehn Jahren in derselben Wohnung.","Er wohnt für zehn Jahren in derselben Wohnung.","Er wohnt seit zehn Jahre in derselben Wohnung."],a:0},
+  {q:"إيه معنى <span class='de'>die Dauer</span>؟",o:["المدة","البداية","المستوى","الجيل"],a:0},
+  {q:"كلمة «التطور» بالألماني؟",o:["die Entwicklung","die Veränderung","die Weiterbildung","die Gegenwart"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن التعلم",turns:[
+  {o:"Wie lange lernst du schon Deutsch?",oa:"بتتعلم ألماني من إمتى؟",me:["Ich lerne seit einem Jahr Deutsch.","Ich lerne vor einem Jahr Deutsch.","Ich lerne seit einem Jahr Deutsch lerne.","Ich lerne für einem Jahr Deutsch."]},
+  {o:"Und wie oft übst du?",oa:"وبتتمرن قد إيه؟",me:["Ich übe jeden Tag eine halbe Stunde.","Ich übe jeden Tag eine halbe Stunde üben.","Ich übe jeden Tag in eine halbe Stunde.","Ich übe jeden Tag auf eine halbe Stunde."]},
+  {o:"Seit wann wohnst du in Berlin?",oa:"ساكن في برلين من إمتى؟",me:["Seit drei Jahren wohne ich hier.","Vor drei Jahren wohne ich hier.","Seit drei Jahren ich wohne hier.","Seit drei Jahren wohne hier ich."]},
+  {o:"Hat sich seitdem viel verändert?",oa:"اتغير كتير من ساعتها؟",me:["Ja, seitdem ist viel passiert.","Ja, seitdem viel ist passiert.","Ja, seitdem hat viel passiert ist.","Ja, seitdem viel passiert hat."]}
+ ]}
+}
+,
+{
  id:"a2-7", lvl:"A2", t:"أفعال الإرادة والوجوب", de:"Modalverben",
  intro:`<p>أفعال زي <span class="de">müssen</span> (لازم)، <span class="de">dürfen</span> (مسموح)، <span class="de">sollen</span> (المفروض)، <span class="de">wollen</span> (عايز)، <span class="de">können</span> (قادر) و<span class="de">mögen</span> (بيحب) بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.</p>
  <p>تصريفها غريب شوية: <span class="de">ich muss</span> و<span class="de">er muss</span> من غير <span class="de">-t</span>، و<span class="de">ich darf</span> و<span class="de">er darf</span> كمان.</p>
@@ -2942,6 +3058,79 @@ const UNITS = [
  tiles:[["Wir sitzen vorne","احنا قاعدين قُدّام"],["Ich ziehe die Jacke an","بلبس الجاكيت"],["Ich ziehe die Schuhe aus","بقلع الجزم"],["Die Veranstaltung beginnt um sieben","الفعالية بتبدأ الساعة سبعة"]],
  dlg:null
 },
+{
+ id:"b1-31", lvl:"B1", t:"الصفة وحرف الجر بتاعها: zufrieden mit", de:"Adjektive mit Präpositionen",
+ intro:`<p>في b1-9 اتعلمت الأفعال اللي ليها حرف جر ثابت. الصفات كمان ليها حرف جر ثابت لازم يتحفظ معاها:</p>
+ <p><span class="de">zufrieden mit + Dativ · stolz auf + Akkusativ · bekannt für + Akkusativ · abhängig von + Dativ · bereit für / zu · interessiert an + Dativ</span></p>
+ <p>أمثلة: <span class="de">Ich bin zufrieden mit meiner Arbeit.</span> · <span class="de">Sie ist stolz auf ihren Sohn.</span> · <span class="de">Das ist abhängig vom Wetter.</span></p>
+ <p>والسؤال بنفس طريقة b1-28: حاجة → <span class="de">Wo(r)-</span> · شخص → حرف الجر + <span class="de">wen / wem</span>: <span class="de">Womit bist du zufrieden?</span> · <span class="de">Auf wen bist du stolz?</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> الصفة + حرف جر ثابت + الحالة اللي الحرف بيطلبها: <span class="de">mit</span> و<span class="de">von</span> و<span class="de">an</span> مع <span class="de">Dativ</span>، و<span class="de">auf</span> و<span class="de">für</span> مع <span class="de">Akkusativ</span>.</div>`,
+ ex:{de:"Ich bin zufrieden mit meiner Arbeit.",ar:"أنا راضي عن شغلي."},
+ words:[W("Stolz","الفخر","der"),W("Zufriedenheit","الرضا","die"),W("Fähigkeit","القدرة","die","Fähigkeiten"),W("Eigenschaft","الصفة (الخصلة)","die","Eigenschaften"),W("Charakter","الطبع","der","Charaktere"),W("Laune","المزاج","die","Launen"),W("Ehrlichkeit","الأمانة","die"),W("Freundlichkeit","الود","die"),W("Hilfsbereitschaft","الاستعداد للمساعدة","die"),W("Zuverlässigkeit","الاعتماد عليه","die"),W("Ehrgeiz","الطموح","der"),W("Selbstvertrauen","الثقة في النفس","das"),W("Ausgeglichenheit","الاتزان","die"),W("Fleiß","الاجتهاد","der"),W("Anerkennung","التقدير","die"),W("Vorbild","القدوة","das","Vorbilder")],
+ phrases:[["Ich bin zufrieden mit meiner Arbeit.","أنا راضي عن شغلي."],["Sie ist stolz auf ihren Sohn.","هي فخورة بابنها."],["Er ist bekannt für seine guten Ideen.","هو معروف بأفكاره الحلوة."],["Das hängt vom Wetter ab.","ده بيعتمد على الجو."],["Wir sind bereit für die Prüfung.","إحنا جاهزين للامتحان."],["Bist du mit dem Ergebnis zufrieden?","إنت راضي عن النتيجة؟"]],
+ gaps:[
+  {s:"Ich bin zufrieden ___ meiner Arbeit.",a:"mit",o:["mit","von","auf","für"]},
+  {s:"Sie ist stolz ___ ihren Sohn.",a:"auf",o:["auf","von","mit","über"]},
+  {s:"Er ist bekannt ___ seine guten Ideen.",a:"für",o:["für","auf","mit","an"]},
+  {s:"Das ist abhängig ___ Wetter.",a:"vom",o:["vom","auf","für","mit"]},
+  {s:"Wir sind bereit ___ die Prüfung.",a:"für",o:["für","zu","auf","mit"]},
+  {s:"___ bist du stolz? — Er ist mein Vorbild.",a:"Auf wen",o:["Auf wen","Worauf","Wofür","Womit"]},
+  {s:"___ bist du zufrieden? — Mit dem Ergebnis.",a:"Womit",o:["Womit","Worauf","Wofür","Woran"]}
+ ],
+ tiles:[["Ich bin zufrieden mit meiner Arbeit","أنا راضي عن شغلي"],["Sie ist stolz auf ihren Sohn","هي فخورة بابنها"],["Er ist bekannt für seine Ideen","هو معروف بأفكاره"],["Das hängt vom Wetter ab","ده بيعتمد على الجو"]],
+ qs:[
+  {q:"إيه معنى <span class='de'>zufrieden</span>؟",o:["راضي","فخور","جاهز","معروف"],a:0},
+  {q:"«هي فخورة بابنها» بالألماني؟",o:["Sie ist stolz auf ihren Sohn.","Sie ist stolz von ihrem Sohn.","Sie ist stolz mit ihrem Sohn.","Sie ist stolz über ihren Sohn."],a:0},
+  {q:"حرف الجر بعد <span class='de'>zufrieden</span> إيه؟",o:["mit + Dativ","auf + Akkusativ","von + Dativ","für + Akkusativ"],a:0},
+  {q:"إمتى بنسأل بـ«Auf wen» مش «Worauf»؟",o:["لما اللي بنسأل عنه شخص","لما اللي بنسأل عنه حاجة","في الماضي","مع الصفات بس"],a:0},
+  {q:"«ده بيعتمد على الجو» بالألماني؟",o:["Das hängt vom Wetter ab.","Das hängt auf das Wetter ab.","Das hängt für das Wetter ab.","Das hängt mit dem Wetter ab."],a:0},
+  {q:"إيه معنى <span class='de'>die Zuverlässigkeit</span>؟",o:["الاعتماد عليه","الاجتهاد","الود","المزاج"],a:0},
+  {q:"كلمة «القدوة» بالألماني؟",o:["das Vorbild","die Anerkennung","die Fähigkeit","der Charakter"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن الشغل والرضا",turns:[
+  {o:"Bist du mit deiner Arbeit zufrieden?",oa:"إنت راضي عن شغلك؟",me:["Ja, ich bin mit meiner Arbeit zufrieden.","Ja, ich bin für meine Arbeit zufrieden.","Ja, ich bin mit meiner Arbeit zufrieden bin.","Ja, ich bin auf meine Arbeit zufrieden."]},
+  {o:"Und worauf bist du besonders stolz?",oa:"وإنت فخور بإيه بشكل خاص؟",me:["Ich bin stolz auf meine Familie.","Ich bin stolz für meine Familie.","Ich bin stolz mit meine Familie.","Ich bin stolz auf meiner Familie."]},
+  {o:"Was ist dir im Team wichtig?",oa:"إيه المهم عندك في الفريق؟",me:["Zuverlässigkeit und Ehrlichkeit sind mir wichtig.","Zuverlässigkeit und Ehrlichkeit ist mir wichtig.","Zuverlässigkeit und Ehrlichkeit sind mich wichtig.","Zuverlässigkeit und Ehrlichkeit bin mir wichtig."]},
+  {o:"Und was macht ein gutes Vorbild aus?",oa:"وإيه اللي بيعمل قدوة كويسة؟",me:["Ein gutes Vorbild hilft anderen und bleibt freundlich.","Ein gutes Vorbild hilft anderen und bleibt freundlich ist.","Ein gutes Vorbild helfen anderen und bleibt freundlich.","Ein gutes Vorbild hilft anderen und freundlich bleibt."]}
+ ]}
+},
+{
+ id:"b1-32", lvl:"B1", t:"الفعل lassen: بسيب حد يعمل حاجة", de:"das Verb lassen",
+ intro:`<p><span class="de">lassen</span> معناها «يسيب / يخلّي» — وحاجاتها كتير في الكلام اليومي:</p>
+ <p><b>١) تسيب حد يعمل حاجة:</b> <span class="de">Ich lasse mein Auto reparieren.</span> (بسيب حد يصلّح عربيتي) — الفعل التاني بيجي في صيغة المصدر في آخر الجملة.</p>
+ <p><b>٢) تطلب من حد بهدوء:</b> <span class="de">Lass mich bitte in Ruhe!</span> · <span class="de">Lass uns ins Kino gehen.</span> (تعالَ نروح السينما)</p>
+ <p><b>٣) حاجة بتتعمل لوحدها:</b> <span class="de">Das lässt sich machen.</span> (ده ينفع يتعمل) · <span class="de">Das Fenster lässt sich nicht öffnen.</span></p>
+ <p>وفي الماضي: <span class="de">Ich habe mein Handy reparieren lassen.</span> — الفعل التاني بيفضل مصدر، و<span class="de">lassen</span> هي اللي بتتحوّل لـ<span class="de">gelassen</span>.</p>
+ <div class="note"><b>القاعدة في سطر:</b> <span class="de">lassen</span> + مفعول + الفعل التاني في صيغة المصدر في آخر الجملة: <span class="de">Ich lasse das Fenster reparieren.</span></div>`,
+ ex:{de:"Ich lasse mein Auto reparieren.",ar:"بسيب حد يصلّح عربيتي."},
+ words:[W("reparieren","يصلّح"),W("schneiden","يقطع"),W("frisieren","يظبّط الشعر"),W("reinigen","ينضّف"),W("liefern","يوصّل"),W("erledigen","يخلّص (ينجز)"),W("verschieben","يأجّل"),W("kontrollieren","يراجع (يتأكد)"),W("erlauben","يسمح"),W("verbieten","يمنع"),W("Ruhe","الهدوء","die"),W("Auftrag","الطلب (تكليف شغل)","der","Aufträge"),W("Werkstatt","الورشة","die","Werkstätten"),W("Termin","ميعاد","der","Termine"),W("Geduld","الصبر","die"),W("Vertrauen","الثقة","das")],
+ phrases:[["Ich lasse mein Auto reparieren.","بسيب حد يصلّح عربيتي."],["Lass mich bitte in Ruhe!","سيبني في حالي لو سمحت!"],["Lass uns ins Kino gehen.","تعالَ نروح السينما."],["Das lässt sich machen.","ده ينفع يتعمل."],["Ich habe mein Handy reparieren lassen.","سيبت حد يصلّح موبايلي."],["Er lässt seine Haare jede Woche schneiden.","هو بيقصّ شعره كل أسبوع."]],
+ gaps:[
+  {s:"Ich lasse mein Auto ___.",a:"reparieren",o:["reparieren","repariert","zu reparieren","repariere"]},
+  {s:"Lass mich bitte ___!",a:"in Ruhe",o:["in Ruhe","in der Ruhe","zur Ruhe","auf Ruhe"]},
+  {s:"Er lässt seine Haare ___.",a:"schneiden",o:["schneiden","geschnitten","zu schneiden","schneidet"]},
+  {s:"Das lässt sich gut ___.",a:"machen",o:["machen","gemacht","zu machen","macht"]},
+  {s:"Ich habe mein Handy reparieren ___.",a:"lassen",o:["lassen","gelassen","lässt","zu lassen"]},
+  {s:"Lass uns ins Kino ___.",a:"gehen",o:["gehen","zu gehen","gegangen","geht"]},
+  {s:"Sie lässt ihn nicht ___.",a:"schlafen",o:["schlafen","geschlafen","zu schlafen","schläft"]}
+ ],
+ tiles:[["Ich lasse mein Auto reparieren","بسيب حد يصلّح عربيتي"],["Lass mich bitte in Ruhe","سيبني في حالي لو سمحت"],["Lass uns ins Kino gehen","تعالَ نروح السينما"],["Das lässt sich machen","ده ينفع يتعمل"]],
+ qs:[
+  {q:"«lassen» في الجملة دي معناها إيه: <span class='de'>Ich lasse mein Auto reparieren.</span>؟",o:["بسيب حد يصلّحها","أنا اللي بصلّحها","أنا ببيعها","أنا بغسلها"],a:0},
+  {q:"الفعل التاني بعد lassen بيبقى إزاي؟",o:["مصدر في آخر الجملة","تصريف عادي بعد lassen","ماضي","مع zu"],a:0},
+  {q:"«تعالَ نروح السينما» بالألماني؟",o:["Lass uns ins Kino gehen.","Lass uns ins Kino zu gehen.","Lass wir ins Kino gehen.","Lässt uns ins Kino gehen."],a:0},
+  {q:"الماضي: «سيبت حد يصلّح موبايلي» بالألماني؟",o:["Ich habe mein Handy reparieren lassen.","Ich habe mein Handy reparieren gelassen.","Ich habe mein Handy repariert lassen.","Ich habe mein Handy reparieren gelasst."],a:0},
+  {q:"«ده ينفع يتعمل» بالألماني؟",o:["Das lässt sich machen.","Das lässt sich gemacht.","Das lässt sich zu machen.","Das lasst sich machen."],a:0},
+  {q:"إيه معنى <span class='de'>die Werkstatt</span>؟",o:["الورشة","المهمة","الميعاد","الهدوء"],a:0},
+  {q:"كلمة «يأجّل» بالألماني؟",o:["verschieben","erledigen","liefern","verbieten"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن الورشة",turns:[
+  {o:"Was machst du mit deinem Auto?",oa:"هتعمل إيه في عربيتك؟",me:["Ich lasse es in der Werkstatt reparieren.","Ich lasse es in der Werkstatt repariert.","Ich lasse es in der Werkstatt zu reparieren.","Ich lasse reparieren es in der Werkstatt."]},
+  {o:"Und wie lange dauert das?",oa:"وهياخد وقت قد إيه؟",me:["Sie lassen mich zwei Tage warten.","Sie lassen mich zwei Tage warten bin.","Sie lässt mich zwei Tage warten.","Sie lassen mich zu zwei Tage warten."]},
+  {o:"Kann ich dir helfen?",oa:"أقدر أساعدك؟",me:["Danke, lass mich das zuerst allein versuchen.","Danke, lass mich das zuerst allein versuchen bin.","Danke, lass mich das zuerst allein zu versuchen.","Danke, lässt mich das zuerst allein versuchen."]},
+  {o:"Und wenn es nicht klappt?",oa:"ولو مظبطش؟",me:["Dann lasse ich es noch einmal kontrollieren.","Dann lasse ich es noch einmal kontrolliert.","Dann lasse ich es noch einmal zu kontrollieren.","Dann ich lasse es noch einmal kontrollieren."]}
+ ]}
+}
 ];
 // ترتيب الوحدات حسب المستوى: A0 ثم A1 ثم A2 ثم B1. الفرز مستقر، فالترتيب جوّه كل مستوى زي ما هو،
 // والأرقام (ids) ثابتة عشان تقدم المستخدم وروابط المراجعة مايتلخبطوش.
@@ -3061,7 +3250,7 @@ function viewDict(id){
       const st=S.dict||(S.dict={}); const prev=st[id]||{best:0};
       st[id]={best:Math.max(prev.best||0,right),last:right,of:items.length,day:dayStr(new Date())};
       save();
-      app.innerHTML=head("إملاء الكلمات","#/unit/"+id)+`<main><div class="card"><h3>خلصت</h3><div class="big">${right} من ${items.length}</div><div class="mut">كل كلمة سمعتها وكتبتها، والتصحيح كان فوري.</div></div><div class="card"><button class="btn" id="again">جرّب تاني</button></div></main>`;
+      app.innerHTML=head("إملاء الكلمات","#/unit/"+id)+`<main><div class="card"><h3>خلصت</h3><div class="big">${ar(right)} من ${ar(items.length)}</div><div class="mut">كل كلمة سمعتها وكتبتها، والتصحيح كان فوري.</div></div><div class="card"><button class="btn" id="again">جرّب تاني</button></div></main>`;
       $("#again").onclick=()=>viewDict(id);
       return;
     }
@@ -3087,11 +3276,15 @@ function viewDict(id){
   };
   paint();
 }
+function ar(x){return String(x).replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[+d]})}
 function toast(m){const t=document.createElement("div");t.textContent=m;t.style.cssText="position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:12px;z-index:20;max-width:90%;font-size:16px";document.body.appendChild(t);setTimeout(()=>t.remove(),3200)}
 
 /* ================= HELPERS ================= */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+/* أي اختيار فيه حروف لاتينية بيتلفف في span باتجاه ltr عشان علامات الترقيم تفضل في آخر الجملة.
+   الاختيارات اللي فيها HTML بتتفلت زي ما هي. */
+const deOpt=s=>{s=String(s); if(/<[a-zA-Z][^>]*>/.test(s)) return s; return /[A-Za-zÄÖÜäöüß]/.test(s)?`<span dir="ltr" class="de">${esc(s)}</span>`:s;};
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 const uniq=a=>[...new Set(a)];
 const unitById=id=>UNITS.find(u=>u.id===id);
@@ -3192,7 +3385,7 @@ function closeMenu(){const d=$("#drawer"); if(d) d.classList.remove("open")}
 function setZoom(delta){
   const cur=Number(S.zoom)||1;
   S.zoom=Math.min(1.4,Math.max(1,Math.round((cur+delta)*100)/100));
-  save(); applyZoom(); const z=$("#zv"); if(z) z.textContent=Math.round(S.zoom*100)+"%";
+  save(); applyZoom(); const z=$("#zv"); if(z) z.textContent=ar(Math.round(S.zoom*100))+"%";
 }
 function applyZoom(){ try{ document.body.style.zoom=String(Number(S.zoom)||1) }catch(e){} }
 function menuHtml(){
@@ -3203,11 +3396,12 @@ function menuHtml(){
    <a href="#/speak" onclick="closeMenu()">كلام (نطق)</a>
    <a href="#/dash" onclick="closeMenu()">لوحة المتابعة</a>
    <a href="#/exam" onclick="closeMenu()">امتحان A1 تجريبي</a>
+   <a href="#/exam2" onclick="closeMenu()">امتحان A2 تجريبي</a>
    <a href="#/place" onclick="closeMenu()">اختبار تحديد المستوى</a>
    <a href="#/me" onclick="closeMenu()">أنا والإعدادات</a>
    <div class="card" style="margin-top:10px"><h3>حجم الخط</h3>
      <div class="zoom"><button onclick="setZoom(-0.1)">أ −</button><button onclick="setZoom(0.1)">أ +</button></div>
-     <div class="mut" id="zv">${Math.round((Number(S.zoom)||1)*100)}%</div></div>
+     <div class="mut" id="zv">${ar(Math.round((Number(S.zoom)||1)*100))}%</div></div>
    <button class="btn alt" onclick="closeMenu()">اقفل القايمة</button>
   </div></div>`;
 }
@@ -3228,7 +3422,7 @@ function menuHtml(){
 })();
 function ttl(t){return esc(String(t)).replace(/\(([^()]*[A-Za-zÄÖÜäöüß][^()]*)\)/g,'<span dir="ltr">($1)</span>')}
 function head(title,back){const T=(typeof title==="string"&&title.indexOf("<")<0)?ttl(title):title; return `<header class="top"><button class="menu-btn" onclick="openMenu()" aria-label="القايمة">☰</button><h1>${T}</h1>${back?`<button onclick="location.hash='${back}'">→</button>`:""}</header>`}
-function updRing(el){const p=Math.min(1,todaySec()/GOAL);el.style.background=`conic-gradient(var(--gold) ${p*360}deg,#dde3f0 0)`;el.firstElementChild.textContent=Math.floor(todaySec()/60)+"/15"}
+function updRing(el){const p=Math.min(1,todaySec()/GOAL);el.style.background=`conic-gradient(var(--gold) ${p*360}deg,#dde3f0 0)`;el.firstElementChild.textContent=ar(Math.floor(todaySec()/60))+"/١٥"}
 
 function viewHome(){
   setNav("#/");
@@ -3237,24 +3431,24 @@ function viewHome(){
   let h=head("تعلّم الألماني"+FLAG_DE);
   h+=`<main>
   <div class="card row"><div class="ring" id="ring"><span></span></div>
-  <div><a href="#/dash" style="color:inherit;text-decoration:none"><b>هدف النهاردة: 15 دقيقة ›</b></a><div class="mut">سلسلة الأيام: <b>${streak()}</b> ${IC.flame} · نجوم: ${S.stars} ${IC.star}</div></div></div>`;
+  <div><a href="#/dash" style="color:inherit;text-decoration:none"><b>هدف النهاردة: ١٥ دقيقة ›</b></a><div class="mut">سلسلة الأيام: <b>${ar(streak())}</b> ${IC.flame} · نجوم: ${ar(S.stars)} ${IC.star}</div></div></div>`;
   const fresh=!Object.keys(S.units).length && !Object.keys(S.cards).length && !S.placed;
-  if(fresh) h+=`<div class="card start-here"><h3>ابدأ هنا</h3><div class="mut">لسه مابدأتش. اختار: اختبر مستواك الأول (25 سؤال، 5 دقايق) أو ابدأ من أول وحدة على طول.</div>
+  if(fresh) h+=`<div class="card start-here"><h3>ابدأ هنا</h3><div class="mut">لسه مابدأتش. اختار: اختبر مستواك الأول (٢٥ سؤال، ٥ دقايق) أو ابدأ من أول وحدة على طول.</div>
    <button class="btn" onclick="location.hash='#/place'">اختبر مستواي (٢٥ سؤال)</button>
    <button class="btn alt" onclick="location.hash='#/unit/${UNITS[0].id}'">ابدأ من أول وحدة</button></div>`;
   if(TTS.ok&&TTS.loaded&&TTS.hasDe===false) h+=`<div class="warn">مش لاقي صوت ألماني على الموبايل. فعّله من: الإعدادات ← إدارة عامة ← اللغة ← تحويل النص إلى كلام ← محرك Google ← تثبيت بيانات الصوت ← ألماني. بعدها اقفل Chrome وافتحه تاني.</div>`;
   if(!TTS.ok) h+=`<div class="warn">المتصفح ده مش بيدعم الصوت. افتح الملف في Chrome على الموبايل.</div>`;
   if(memFallback) h+=`<div class="warn">المتصفح مش سامح بحفظ التقدّم هنا، فالتقدم هيضيع لما تقفل. افتح الملف من Chrome مباشرة.</div>`;
-  if(!S.placed && !fresh) h+=`<div class="card"><h3>اختبار تحديد المستوى</h3><div class="mut">25 سؤال بيحددوا تبدأ منين، لأنك أخدت ألماني زمان.</div><button class="btn gold" onclick="location.hash='#/place'">ابدأ الاختبار</button></div>`;
-  if(nextU) h+=`<div class="card"><div class="mut">الوحدة الجاية</div><h3>${ttl(nextU.t)}</h3><button class="btn" onclick="location.hash='#/unit/${nextU.id}'">كمّل ←</button></div>`;   h+=`<div class="card"><h3>امتحان A1 تجريبي</h3><div class="mut">سماع وقراءة وكتابة وكلام، ونتيجة لكل قسم.</div><button class="btn alt" onclick="location.hash='#/exam'">افتح الامتحان</button></div>`;
-  h+=`<div class="card row" style="gap:10px"><div><h3>مراجعة</h3><div class="mut">${due} كلمة مستحقة</div></div><button class="btn alt" ${due?"":"disabled"} onclick="location.hash='#/review'">راجع</button></div>`;
+  if(!S.placed && !fresh) h+=`<div class="card"><h3>اختبار تحديد المستوى</h3><div class="mut">٢٥ سؤال بيحددوا تبدأ منين، لأنك أخدت ألماني زمان.</div><button class="btn gold" onclick="location.hash='#/place'">ابدأ الاختبار</button></div>`;
+  if(nextU) h+=`<div class="card"><div class="mut">الوحدة الجاية</div><h3>${ttl(nextU.t)}</h3><button class="btn" onclick="location.hash='#/unit/${nextU.id}'">كمّل ←</button></div>`;   h+=`<div class="card"><h3>امتحان A1 تجريبي</h3><div class="mut">سماع وقراءة وكتابة وكلام، ونتيجة لكل قسم.</div><button class="btn alt" onclick="location.hash='#/exam'">افتح الامتحان</button></div>`; h+=`<div class="card"><h3>امتحان A2 تجريبي</h3><div class="mut">نفس الأقسام الأربعة بمستوى A2، ونتيجة لكل قسم.</div><button class="btn alt" onclick="location.hash='#/exam2'">افتح امتحان A2</button></div>`;
+  h+=`<div class="card row" style="gap:10px"><div><h3>مراجعة</h3><div class="mut">${ar(due)} كلمة مستحقة</div></div><button class="btn alt" ${due?"":"disabled"} onclick="location.hash='#/review'">راجع</button></div>`;
   let lv="";
   UNITS.forEach((u,i)=>{
     if(u.lvl!==lv){lv=u.lvl;h+=`<div class="lvl">مستوى ${lv}${lv==="A0"?" (البداية)":""}</div>`}
     const st=S.units[u.id]||{}; const done=st.done;
-    h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":i+1}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+st.best+"%":""}</div></span></button>`;
+    h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":ar(i+1)}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+ar(st.best)+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة 44 فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة ٥٢ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3266,7 +3460,7 @@ function viewUnit(id){
   <div class="card"><h3>سماع وإملاء</h3><div class="mut">تسمع الجملة وتختار معناها، وبعدها تكتبها من السمع. وفيه سرعة أبطأ.</div><a class="btn" href="#/listen/${u.id}" style="display:inline-block;margin-top:8px">ابدأ تمرين السماع</a></div>
   <div class="mut" style="margin-top:10px">إملاء الكلمات: تسمع الكلمة لوحدها وتكتبها، والتصحيح فوري.</div><a class="btn alt" href="#/dict/${u.id}" style="display:inline-block;margin-top:8px">ابدأ إملاء الكلمات</a></div>
   <div class="card"><h3>مثال</h3><div class="row"><div class="de" style="font-size:20px">${esc(u.ex.de)}</div>${sayBtn(u.ex.de)}</div><div class="mut">${esc(u.ex.ar)}</div></div>
-  <div class="card"><h3>الكلمات (${u.words.length})</h3><table>`+u.words.map(w=>`<tr><td style="width:44px">${sayBtn(full(w))}</td><td><span class="de">${esc(full(w))}</span>${w.pl?`<div class="mut de" style="font-weight:400">Pl: die ${esc(w.pl)}</div>`:""}</td><td>${esc(w.ar)}</td></tr>`).join("")+`</table></div>`;
+  <div class="card"><h3>الكلمات (${ar(u.words.length)})</h3><table>`+u.words.map(w=>`<tr><td style="width:44px">${sayBtn(full(w))}</td><td><span class="de">${esc(full(w))}</span>${w.pl?`<div class="mut de" style="font-weight:400">Pl: die ${esc(w.pl)}</div>`:""}</td><td>${esc(w.ar)}</td></tr>`).join("")+`</table></div>`;
   if(u.phrases.length) h+=`<div class="card"><h3>جمل</h3>`+u.phrases.map(p=>`<div class="row" style="margin:6px 0"><div style="flex:1"><span class="de">${esc(p[0])}</span><div class="mut">${esc(p[1])}</div></div>${sayBtn(p[0])}</div>`).join("")+`</div>`;
   h+=`<div class="card" id="und">`+
    (st.understood?`<div class="fb ok">✓ قلت إنك فهمت. تقدر ترجع تقرا الشرح أي وقت.</div>`:`<div class="mut">اقرا الشرح والأمثلة والكلمات. لما تحس إنك فاهم، اضغط:</div><button class="btn gold" id="iu">فهمت الشرح ✓</button>`)+
@@ -3296,7 +3490,7 @@ function showQ(){
     $("#ans").onclick=ev=>{const b=ev.target.closest(".tile");if(!b)return;ans.splice(+b.dataset.k,1);render()};
     $("#chk").onclick=()=>{ if(Q.locked){nextQ();return} const val=ans.map(i=>e.tiles[i]).join(" "); finish(e,val===e.answer,val); };
   } else {
-    h+=`<div class="prompt">${e.prompt}</div><div id="opts">${e.options.map((o,i)=>`<button class="opt ${e.deOpts?"de":""}" data-i="${i}" style="${e.deOpts?"display:block;width:100%":""}">${e.deOpts?esc(o):o}</button>`).join("")}</div><div id="fb"></div><button class="btn" id="chk" style="display:none">التالي</button></main>`;
+    h+=`<div class="prompt">${e.prompt}</div><div id="opts">${e.options.map((o,i)=>`<button class="opt ${e.deOpts?"de":""}" data-i="${i}" style="${e.deOpts?"display:block;width:100%":""}">${deOpt(o)}</button>`).join("")}</div><div id="fb"></div><button class="btn" id="chk" style="display:none">التالي</button></main>`;
     app.innerHTML=h;
     $("#opts").onclick=ev=>{const b=ev.target.closest(".opt");if(!b||Q.locked)return;const o=e.options[+b.dataset.i];
       document.querySelectorAll(".opt").forEach(x=>{const v=e.options[+x.dataset.i]; if(v===e.answer)x.classList.add("ok"); else if(x===b)x.classList.add("bad")});
@@ -3319,14 +3513,14 @@ function nextQ(){Q.i++;showQ()}
 function endQuiz(){
   const pct=Q.answeredFirst?Math.round(Q.firstTry/Q.answeredFirst*100):0;
   const stars=pct>=90?3:pct>=70?2:pct>=40?1:0; S.stars+=stars; save();
-  app.innerHTML=head(Q.title,Q.back)+`<main><div class="card"><div class="big">${stars?IC.starBig.repeat(stars):IC.starBig}</div><h2 style="text-align:center">${pct}% من أول محاولة</h2><div class="mut" style="text-align:center">${Q.firstTry} من ${Q.answeredFirst}</div></div><div id="endx"></div></main>`;
+  app.innerHTML=head(Q.title,Q.back)+`<main><div class="card"><div class="big">${stars?IC.starBig.repeat(stars):IC.starBig}</div><h2 style="text-align:center">${ar(pct)}% من أول محاولة</h2><div class="mut" style="text-align:center">${Q.firstTry} من ${Q.answeredFirst}</div></div><div id="endx"></div></main>`;
   const d=Q.done; if(d)d(pct); Q=null;
 }
 function viewPractice(id){
   const u=unitById(id); const list=buildSession(u);
   runQuiz("تدريب: "+u.t,"#/unit/"+id,list,pct=>{
     const st=S.units[id]||(S.units[id]={}); st.best=Math.max(st.best||0,pct); if(pct>=70)st.done=true; save();
-    $("#endx").innerHTML=(pct>=70?`<div class="fb ok">الوحدة اتحسبت مكتملة ✓</div>`:`<div class="fb bad">محتاج 70% عشان الوحدة تتحسب مكتملة. جرب تاني.</div>`)+
+    $("#endx").innerHTML=(pct>=70?`<div class="fb ok">الوحدة اتحسبت مكتملة ✓</div>`:`<div class="fb bad">محتاج ٧٠٪ عشان الوحدة تتحسب مكتملة. جرب تاني.</div>`)+
       `<button class="btn" onclick="location.hash='#/practice/${id}'">تدريب تاني</button><button class="btn alt" onclick="location.hash='#/'">الرئيسية</button>`;
   });
 }
@@ -3349,7 +3543,7 @@ function viewPlace2(){
       app.innerHTML=head("نتيجة الاختبار","#/")+`<main><div class="card"><h3>${first?"ابدأ من: "+ttl(first.t):"محتوى النسخة الحالية أسهل من مستواك"}</h3><div class="mut">الوحدات اللي جاوبت عليها صح اتعلّمت "عرفتها في الاختبار". تقدر تفتح أي وحدة وقت ما تحب.${extra&&!first?" جاوبت صح على كل أسئلة الاختبار، حتى أسئلة B1. هنزود وحدات ومحادثات أكتر في النسخة الجاية.":""}</div>${first?`<button class="btn" onclick="location.hash='#/unit/${first.id}'">ابدأ</button>`:""}<button class="btn alt" onclick="location.hash='#/'">الرئيسية</button></div></main>`;
       return;
     }
-    const it=items[k]; app.innerHTML=head("اختبار تحديد المستوى ("+(k+1)+"/"+items.length+")","#/")+`<main><div class="prog"><i style="width:${Math.round(k/items.length*100)}%"></i></div><div class="prompt">${it.q}</div>`+it.o.map((o,i)=>`<button class="opt ${/^[A-Za-zÄÖÜäöüß]/.test(o)?"de":""}" data-i="${i}" style="display:block;width:100%">${esc(o)}</button>`).join("")+`<button class="btn alt" id="dk">مش عارف</button></main>`;
+    const it=items[k]; app.innerHTML=head("اختبار تحديد المستوى ("+ar(k+1)+"/"+ar(items.length)+")","#/")+`<main><div class="prog"><i style="width:${Math.round(k/items.length*100)}%"></i></div><div class="prompt">${it.q}</div>`+it.o.map((o,i)=>`<button class="opt ${/^[A-Za-zÄÖÜäöüß]/.test(o)?"de":""}" data-i="${i}" style="display:block;width:100%">${esc(o)}</button>`).join("")+`<button class="btn alt" id="dk">مش عارف</button></main>`;
     document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{ if(it.o[+b.dataset.i]!==it.a)bad[it.u]=true; k++;step()});
     $("#dk").onclick=()=>{bad[it.u]=true;k++;step()};
   };
@@ -3358,7 +3552,13 @@ function viewPlace2(){
 
 /* dialogue */
 function viewDialog(id){
-  const u=unitById(id); setNav(null); let t=0; let log="";
+  const u=unitById(id);
+  if(!u||!u.dlg||!u.dlg.turns||!u.dlg.turns.length){
+    setNav("#/unit/"+id);
+    app.innerHTML=head("محادثة","#/unit/"+id)+`<main><div class="card"><h3>الوحدة دي مفيش فيها محادثة</h3><div class="mut">المحادثة التمثيلية بتتضاف مع وحدات معينة. تقدر تكمل شرح وتمارين الوحدة عادي.</div><button class="btn" onclick="location.hash='#/unit/${id}'">رجوع للوحدة</button></div></main>`;
+    return;
+  }
+  setNav(null); let t=0; let log="";
   const step=()=>{
     const T=u.dlg.turns;
     let h=head(esc(u.dlg.title),"#/unit/"+id)+`<main>`+log;
@@ -3421,7 +3621,7 @@ function viewListen(id) {
     st[id] = { best: Math.max(prev.best || 0, right), last: right, of: items.length, day: dayStr(new Date()) };
     save();
     app.innerHTML = head("تمرين سماع", "#/unit/" + id) + `<main>
-      <div class="card"><h3>خلصت</h3><div class="big">${right} من ${items.length}</div>
+      <div class="card"><h3>خلصت</h3><div class="big">${ar(right)} من ${ar(items.length)}</div>
       <div class="mut">كل جملة سمعتها واخترت معناها، وبعدها كتبتها من السمع.</div></div>
       <div class="card"><button class="btn" id="again">جرّب تاني</button></div></main>`;
     $("#again").onclick = () => viewListen(id);
@@ -3512,7 +3712,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة 44 · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة ٥٢ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
@@ -3551,7 +3751,8 @@ function route(){
    case "speak":return viewSpeak(p[1]);
     case "listen":return viewListen(p[1]);
    case "dict":return viewDict(p[1]);
-   case "me":return viewMe();    case "exam":return p[1]?viewExamPart(p[1]):viewExam();    case "dash":return viewDash();
+   case "me":return viewMe();    case "exam":return p[1]?viewExamPart(p[1],"a1"):viewExam();
+   case "exam2":return p[1]?viewExamPart(p[1],"a2"):viewExam2();    case "dash":return viewDash();
    default:return viewHome();
   }
 }
@@ -3628,6 +3829,10 @@ function selfTest(){
   NOW=real; S=blank();
   T("exam sections present", EXAM.horen.length===5&&EXAM.lesen.length===5&&EXAM.schreiben.length===2&&EXAM.sprechen.length===3);
   T("exam answer indexes valid", EXAM.horen.every(x=>x.a>=0&&x.a<x.o.length)&&EXAM.lesen.every(x=>x.a>=0&&x.a<x.o.length));
+  T("A2 exam sections present", EXAM2.horen.length===5&&EXAM2.lesen.length===5&&EXAM2.schreiben.length===2&&EXAM2.sprechen.length===3);
+  T("A2 exam answer indexes valid", EXAM2.horen.every(x=>x.a>=0&&x.a<x.o.length)&&EXAM2.lesen.every(x=>x.a>=0&&x.a<x.o.length));
+  T("A2 exam options distinct", [...EXAM2.horen,...EXAM2.lesen].every(x=>new Set(x.o).size===x.o.length&&x.o.length>=3));
+  T("A2 exam writing has models", EXAM2.schreiben.every(x=>x.task&&x.model&&x.model.length>40));
   T("exam total maths", (function(){const b=JSON.stringify(S.exam);S.exam={horen:{score:5,of:5},lesen:{score:4,of:5},schreiben:{score:4,of:4},sprechen:{score:5,of:6}};const t=examTotal();S.exam=b?JSON.parse(b):undefined;return t.got===18&&t.of===20})());
   return {out,fails};
 }
@@ -3658,42 +3863,83 @@ const EXAM={
   {task:"اطلب حاجة في مطعم أو محل.",tip:"Ich möchte bitte einen Kaffee und ein Wasser. Was kostet das?"}
  ]
 };
-function examRes(){return S.exam||(S.exam={});}
-function examPartScore(k){const r=examRes();return (r[k]&&r[k].of)?r[k]:null;}
-function examTotal(){let got=0,of=0;["horen","lesen","schreiben","sprechen"].forEach(k=>{const p=examPartScore(k);if(p){got+=p.score;of+=p.of}});return {got,of};}
+// المصدر: المحتوى ده مكتوب أصلي هنا. المفردات والمواضيع مبنية على (أ) كلمات وحدات A1/A2 اللي في نفس التطبيق،
+// و(ب) مواضيع Goethe A2 المعروفة: مواعيد، سكن، إعلانات، مواصلات، شغل، حياة يومية.
+// مش منقول من أي امتحان أو كتاب، ومفيش مراجع ألماني بشري راجعه — الفحص آلي للشكل بس (اختيارات منفصلة، إجابة صح، نماذج موجودة).
+const EXAM2={
+ horen:[
+  {de:"Der Zug nach Hamburg hat zwanzig Minuten Verspätung.",q:"القطر اتأخر قد إيه؟",o:["٢٠ دقيقة","١٢ دقيقة","ساعتين"],a:0},
+  {de:"Ich hätte gern ein Zimmer für zwei Nächte, möglichst ruhig.",q:"بيطلب إيه؟",o:["أوضة لليلتين وهادية","أوضة ليلة واحدة","أوضة في الدور الأرضي"],a:0},
+  {de:"Du, ich kann heute nicht kommen. Ich muss länger arbeiten.",q:"ليه مش جاي؟",o:["لازم يشتغل وقت أطول","رايح للدكتور","مسافر بكرة"],a:0},
+  {de:"Die Prüfung findet am Montag um neun Uhr im Raum 204 statt.",q:"الامتحان فين؟",o:["قاعة ٢٠٤","قاعة ٢٤","قاعة ٢٠٤ يوم الأحد"],a:0},
+  {de:"Nehmen Sie die Tabletten zweimal täglich nach dem Essen.",q:"الدوا بيتاخد إمتى؟",o:["مرتين في اليوم بعد الأكل","مرة في اليوم قبل الأكل","تلات مرات بعد الأكل"],a:0}
+ ],
+ lesen:[
+  {t:"Liebe Frau Klein, leider kann ich am Dienstag nicht zum Termin kommen. Können wir einen neuen Termin am Donnerstag um 15 Uhr machen? Mit freundlichen Grüßen, Ahmed Saleh",q:"هو عايز إيه؟",o:["ميعاد جديد الخميس ٣ العصر","يلغي الميعاد خالص","ميعاد الثلاثاء الصبح"],a:0},
+  {t:"Supermarkt Sonnenmarkt: Diese Woche alle Getränke 20% billiger. Das Angebot gilt bis Samstag.",q:"العرض لحد إمتى؟",o:["لحد السبت","لحد الأحد","لحد الجمعة"],a:0},
+  {t:"Wohnung zu vermieten: 2 Zimmer, 55 m², dritte Etage, 650 Euro plus Nebenkosten. Ab 1. März frei.",q:"الشقة هتبقى فاضية إمتى؟",o:["من أول مارس","من أول مايو","فاضية دلوقتي"],a:0},
+  {t:"Sehr geehrte Fahrgäste, wegen Bauarbeiten fährt die Linie 7 heute nur bis zur Haltestelle Marktplatz.",q:"خط ٧ بيروح لحد فين النهاردة؟",o:["لحد محطة Marktplatz","لحد آخر الخط","مش شغال خالص"],a:0},
+  {t:"Kurs: Deutsch für den Beruf. Dienstag und Donnerstag, 18 bis 20 Uhr. Anmeldung im Büro oder online.",q:"الكورس إمتى؟",o:["الثلاثاء والخميس من ٦ لـ٨ مساءً","الاتنين والأربع من ٦ لـ٨","كل يوم الصبح"],a:0}
+ ],
+ schreiben:[
+  {task:"صاحبك عزمك على حفلة يوم السبت. اكتب رسالة قصيرة (٣٠-٤٠ كلمة): اعتذر بلطف لأن عندك شغل، واقترح يوم تاني.",model:"Hallo Omar,\n\nvielen Dank für die Einladung! Leider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Hast du am Sonntag Zeit? Dann trinken wir zusammen einen Kaffee.\n\nLiebe Grüße\nAhmed"},
+  {task:"اكتب إيميل قصير رسمي لمكتب الكورس (٣٥-٤٥ كلمة): انت مسجّل في كورس A2 ومحتاج تغيّر الموعد لأنه بيتعارض مع شغلك.",model:"Sehr geehrte Damen und Herren,\n\nich bin im Kurs A2 angemeldet. Leider kann ich den Termin am Dienstag nicht wahrnehmen, weil ich arbeiten muss. Ist ein Wechsel in den Abendkurs möglich?\n\nMit freundlichen Grüßen\nAhmed Saleh"}
+ ],
+ sprechen:[
+  {task:"عرّف نفسك بالتفصيل: اسمك، سنّك، شغلك، ساكن فين، وبتتعلم ألماني ليه.",tip:"Ich heiße Ahmed. Ich bin 38 Jahre alt und arbeite als Buchhalter. Ich wohne in Kairo. Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte."},
+  {task:"اسأل اللي قدامك ٣ أسئلة عن يومه: بيصحى امتى، بيروح الشغل إزاي، وبيعمل إيه في الويكند.",tip:"Wann stehst du normalerweise auf? Wie fährst du zur Arbeit? Was machst du am Wochenende?"},
+  {task:"اتفقوا مع بعض على رحلة يوم السبت: فين، امتى، وإزاي هتروحوا — اقترح ووافق أو اعترض.",tip:"Wollen wir am Samstag ans Meer fahren? Treffen wir uns um neun am Bahnhof? Ich schlage vor, dass wir mit dem Zug fahren. Einverstanden!"}
+ ]
+};
+function examRes(which){const key=which==="a2"?"exam2":"exam"; return S[key]||(S[key]={});}
+function examPartScore(k,which){const r=examRes(which);return (r[k]&&r[k].of)?r[k]:null;}
+function examTotal(which){let got=0,of=0;["horen","lesen","schreiben","sprechen"].forEach(k=>{const p=examPartScore(k,which);if(p){got+=p.score;of+=p.of}});return {got,of};}
 function viewExam(){
   setNav("#/me");
   const rows=[["horen",IC.head+" سماع · Hören",5,"تسمع جملة وتختار معناها"],["lesen",IC.book+" قراءة · Lesen",5,"تقرا نص قصير وتجاوب"],["schreiben",IC.pen+" كتابة · Schreiben",4,"تكتب رسالتين وتقارن بالنموذج"],["sprechen",IC.mic+" كلام · Sprechen",6,"تتكلم ٣ مواقف وتقيّم نفسك"]];
   let h=head("امتحان A1 تجريبي","#/");
   h+='<main><div class="card"><h3>بنفس أقسام امتحان Goethe A1</h3><div class="mut">كل قسم لوحده وله نتيجة. الترتيب مش مهم، وتقدر تعيد أي قسم في أي وقت. ده تدريب مش امتحان رسمي.</div></div>';
-  rows.forEach(([k,t,of,d])=>{const p=examPartScore(k);h+=`<div class="card"><h3>${t}</h3><div class="mut">${d}</div><div class="row"><button class="btn" onclick="location.hash='#/exam/${k}'">${p?"أعد القسم":"ابدأ القسم"}</button>${p?`<b>${p.score} من ${p.of}</b>`:""}</div></div>`;});
+  rows.forEach(([k,t,of,d])=>{const p=examPartScore(k);h+=`<div class="card"><h3>${t}</h3><div class="mut">${d}</div><div class="row"><button class="btn" onclick="location.hash='#/exam/${k}'">${p?"أعد القسم":"ابدأ القسم"}</button>${p?`<b>${ar(p.score)} من ${ar(p.of)}</b>`:""}</div></div>`;});
   const tot=examTotal();
-  if(tot.of) h+=`<div class="card"><h3>المجموع</h3><div class="big">${tot.got} من ${tot.of}</div><div class="mut">ده مجموع اللي عملته لحد دلوقتي، مش درجة نهائية.</div></div>`;
+  if(tot.of) h+=`<div class="card"><h3>المجموع</h3><div class="big">${ar(tot.got)} من ${ar(tot.of)}</div><div class="mut">ده مجموع اللي عملته لحد دلوقتي، مش درجة نهائية.</div></div>`;
   h+='</main>';
   app.innerHTML=h;
 }
-function viewExamPart(k){
+function viewExam2(){
   setNav("#/me");
-  const back="#/exam";
+  const rows=[["horen",IC.head+" سماع · Hören",5,"تسمع جملة قصيرة وتختار معناها"],["lesen",IC.book+" قراءة · Lesen",5,"تقرا نص قصير (إيميل، إعلان، لافتة) وتجاوب"],["schreiben",IC.pen+" كتابة · Schreiben",4,"تكتب رسالتين وتقارن بالنموذج"],["sprechen",IC.mic+" كلام · Sprechen",6,"تتكلم ٣ مواقف وتقيّم نفسك"]];
+  let h=head("امتحان A2 تجريبي","#/");
+  h+='<main><div class="card"><h3>بنفس أقسام امتحان Goethe A2</h3><div class="mut">أربع أقسام، كل قسم لوحده وله نتيجة. تقدر تعيد أي قسم في أي وقت. ده تدريب مش امتحان رسمي.</div></div>';
+  rows.forEach(([k,t,of,d])=>{const p=examPartScore(k,"a2");h+=`<div class="card"><h3>${t}</h3><div class="mut">${d}</div><div class="row"><button class="btn" onclick="location.hash='#/exam2/${k}'">${p?"أعد القسم":"ابدأ القسم"}</button>${p?`<b>${ar(p.score)} من ${ar(p.of)}</b>`:""}</div></div>`;});
+  const tot=examTotal("a2");
+  if(tot.of) h+=`<div class="card"><h3>المجموع</h3><div class="big">${ar(tot.got)} من ${ar(tot.of)}</div><div class="mut">مجموع اللي عملته لحد دلوقتي، مش درجة نهائية.</div></div>`;
+  h+='</main>';
+  app.innerHTML=h;
+}
+function viewExamPart(k,which){
+  setNav("#/me");
+  const EX=(which==="a2")?EXAM2:EXAM;
+  const back=(which==="a2")?"#/exam2":"#/exam";
+  const lvl=(which==="a2")?"A2":"A1";
   if(k==="horen"||k==="lesen"){
-    const items=EXAM[k], title=k==="horen"?"امتحان · سماع":"امتحان · قراءة";
+    const items=EX[k], title=k==="horen"?"امتحان "+lvl+" · سماع":"امتحان "+lvl+" · قراءة";
     let i=0,right=0;
     const draw=()=>{
       if(i>=items.length){
-        const r=examRes(); r[k]={score:right,of:items.length,day:dayStr(new Date())}; save();
-        app.innerHTML=head(title,back)+`<main><div class="card"><h3>خلصت القسم</h3><div class="big">${right} من ${items.length}</div><div class="row"><button class="btn" onclick="location.hash='${back}'">رجوع للامتحان</button><button class="btn alt" onclick="location.hash='#/exam/${k}'">إعادة</button></div></div></main>`;
+        const r=examRes(which); r[k]={score:right,of:items.length,day:dayStr(new Date())}; save();
+        app.innerHTML=head(title,back)+`<main><div class="card"><h3>خلصت القسم</h3><div class="big">${ar(right)} من ${ar(items.length)}</div><div class="row"><button class="btn" onclick="location.hash='${back}'">رجوع للامتحان</button><button class="btn alt" onclick="location.hash='#/exam/${k}'">إعادة</button></div></div></main>`;
         return;
       }
       const it=items[i];
       const idx=shuffle(it.o.map((_,n)=>n));
-      let h=head(title,back)+`<main><div class="card"><div class="mut">سؤال ${i+1} من ${items.length}</div>`;
+      let h=head(title,back)+`<main><div class="card"><div class="mut">سؤال ${ar(i+1)} من ${ar(items.length)}</div>`;
       if(k==="horen"){
         h+=`<button class="btn gold" id="play">🔊 اسمع الجملة</button><div class="mut" id="heard">لو مش سامع، دوس تاني. الزرار البطيء بيشغلها على 0.75.</div>`;
       }else{
         h+=`<div class="card" style="background:#f6f8ff"><b style="direction:ltr;display:block;text-align:left">${esc(it.t)}</b></div>`;
       }
       h+=`<h3>${esc(it.q)}</h3>`;
-      idx.forEach((n,pos)=>{h+=`<button class="btn alt opt" data-n="${n}" style="width:100%;margin:6px 0">${esc(it.o[n])}</button>`;});
+      idx.forEach((n,pos)=>{h+=`<button class="btn alt opt" data-n="${n}" style="width:100%;margin:6px 0">${/[A-Za-zÄÖÜäöüß]/.test(it.o[n])?`<span dir="ltr" class="de">${esc(it.o[n])}</span>`:esc(it.o[n])}</button>`;});
       h+='</div></main>';
       app.innerHTML=h;
       if(k==="horen"){
@@ -3713,17 +3959,17 @@ function viewExamPart(k){
     draw();return;
   }
   // writing and speaking: tasks with model answer and self-rating
-  const items=EXAM[k], title=k==="schreiben"?"امتحان · كتابة":"امتحان · كلام";
+  const items=EX[k], title=k==="schreiben"?"امتحان "+lvl+" · كتابة":"امتحان "+lvl+" · كلام";
   let i=0,score=0;
   const per=k==="schreiben"?2:2;
   const draw=()=>{
     if(i>=items.length){
-      const r=examRes(); r[k]={score:score,of:items.length*per,day:dayStr(new Date())}; save();
-      app.innerHTML=head(title,back)+`<main><div class="card"><h3>خلصت القسم</h3><div class="big">${score} من ${items.length*per}</div><div class="mut">التقييم منك لنفسك، وده اللي بيوريك مستواك الحقيقي.</div><div class="row"><button class="btn" onclick="location.hash='${back}'">رجوع للامتحان</button><button class="btn alt" onclick="location.hash='#/exam/${k}'">إعادة</button></div></div></main>`;
+      const r=examRes(which); r[k]={score:score,of:items.length*per,day:dayStr(new Date())}; save();
+      app.innerHTML=head(title,back)+`<main><div class="card"><h3>خلصت القسم</h3><div class="big">${ar(score)} من ${ar(items.length*per)}</div><div class="mut">التقييم منك لنفسك، وده اللي بيوريك مستواك الحقيقي.</div><div class="row"><button class="btn" onclick="location.hash='${back}'">رجوع للامتحان</button><button class="btn alt" onclick="location.hash='#/exam/${k}'">إعادة</button></div></div></main>`;
       return;
     }
     const it=items[i];
-    let h=head(title,back)+`<main><div class="card"><div class="mut">${k==="schreiben"?"مهمة":"موقف"} ${i+1} من ${items.length}</div><h3>${esc(it.task)}</h3>`;
+    let h=head(title,back)+`<main><div class="card"><div class="mut">${k==="schreiben"?"مهمة":"موقف"} ${ar(i+1)} من ${ar(items.length)}</div><h3>${esc(it.task)}</h3>`;
     if(k==="schreiben"){h+=`<textarea id="ans" rows="5" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccd;font:inherit;direction:ltr" placeholder="Schreib hier..."></textarea>`;}
     else{h+=`<button class="btn gold" id="say">${IC.mic} اسمع المثال (لو حبيت)</button>`;}
     h+=`<div class="card" style="background:#f7f7fb"><div class="mut">نموذج إجابة</div><b style="direction:ltr;display:block;text-align:left;white-space:pre-line">${esc(it.model||it.tip)}</b>${it.hint?`<div class="mut">${esc(it.hint)}</div>`:""}</div>`;
@@ -3761,17 +4007,17 @@ function viewDash(){
   const pct=Math.min(100,Math.round(sec/GOAL*100));
   let h=head("لوحتي","#/");
   h+='<main>';
-  h+=`<div class="card"><h3>هدف النهاردة</h3><div class="mut">${doneMin} من ${goalMin} دقيقة · ${pct}٪</div><div style="height:10px;background:#dde3f0;border-radius:6px;overflow:hidden;margin:8px 0"><div style="height:100%;width:${pct}%;background:var(--gold)"></div></div><div class="mut">${pct>=100?"خلصت هدف النهاردة ✓":"فاضل "+Math.max(0,goalMin-doneMin)+" دقيقة"}</div></div>`;
-  h+=`<div class="card row"><div><b>سلسلة الأيام: ${streak()}</b><div class="mut">${streak()?"كمّل كل يوم عشان السلسلة متتقطعش":"ابدأ النهاردة"}</div></div><div><b>${S.stars} ${IC.star}</b><div class="mut">نجوم</div></div></div>`;
+  h+=`<div class="card"><h3>هدف النهاردة</h3><div class="mut">${ar(doneMin)} من ${ar(goalMin)} دقيقة · ${ar(pct)}٪</div><div style="height:10px;background:#dde3f0;border-radius:6px;overflow:hidden;margin:8px 0"><div style="height:100%;width:${pct}%;background:var(--gold)"></div></div><div class="mut">${pct>=100?"خلصت هدف النهاردة ✓":"فاضل "+ar(Math.max(0,goalMin-doneMin))+" دقيقة"}</div></div>`;
+  h+=`<div class="card row"><div><b>سلسلة الأيام: ${ar(streak())}</b><div class="mut">${streak()?"كمّل كل يوم عشان السلسلة متتقطعش":"ابدأ النهاردة"}</div></div><div><b>${ar(S.stars)} ${IC.star}</b><div class="mut">نجوم</div></div></div>`;
   h+='<div class="card"><h3>الكلمات لكل مستوى</h3><div class="mut">الكلمات اللي في الوحدات اللي خلّصتها أو عرفتها من اختبار تحديد المستوى.</div>';
   order.forEach(L=>{
     const x=lv[L];
     const wp=x.words?Math.round(x.known/x.words*100):0;
-    h+=`<div style="margin:10px 0"><b>${L}</b> <span class="mut">· ${x.done} من ${x.units} وحدة · ${x.known} من ${x.words} كلمة (${wp}٪)</span><div style="height:8px;background:#e9edf6;border-radius:5px;overflow:hidden;margin-top:4px"><div style="height:100%;width:${wp}%;background:#4b7bec"></div></div></div>`;
+    h+=`<div style="margin:10px 0"><b>${L}</b> <span class="mut">· ${ar(x.done)} من ${ar(x.units)} وحدة · ${ar(x.known)} من ${ar(x.words)} كلمة (${ar(wp)}٪)</span><div style="height:8px;background:#e9edf6;border-radius:5px;overflow:hidden;margin-top:4px"><div style="height:100%;width:${wp}%;background:#4b7bec"></div></div></div>`;
   });
   h+='</div>';
   const due=dueKeys().length;
-  h+=`<div class="card"><h3>المراجعة</h3><div class="mut">${due?due+" كلمة مستحقة للمراجعة النهاردة":"مفيش مراجعة مستحقة دلوقتي"}</div>${due?`<button class="btn" onclick="location.hash='#/review'">راجع</button>`:""}</div>`;
+  h+=`<div class="card"><h3>المراجعة</h3><div class="mut">${due?ar(due)+" كلمة مستحقة للمراجعة النهاردة":"مفيش مراجعة مستحقة دلوقتي"}</div>${due?`<button class="btn" onclick="location.hash='#/review'">راجع</button>`:""}</div>`;
   h+='</main>';
   app.innerHTML=h;
 }
