@@ -3132,7 +3132,192 @@ const UNITS = [
   {o:"Kann ich dir helfen?",oa:"أقدر أساعدك؟",me:["Danke, lass mich das zuerst allein versuchen.","Danke, lass mich das zuerst allein versuchen bin.","Danke, lass mich das zuerst allein zu versuchen.","Danke, lässt mich das zuerst allein versuchen."]},
   {o:"Und wenn es nicht klappt?",oa:"ولو مظبطش؟",me:["Dann lasse ich es noch einmal kontrollieren.","Dann lasse ich es noch einmal kontrolliert.","Dann lasse ich es noch einmal zu kontrollieren.","Dann ich lasse es noch einmal kontrollieren."]}
  ]}
+},
+{
+ id:"b1-33", lvl:"B1", t:"قبل ما يحصل حاجة: nachdem + الماضي الأسبق", de:"Plusquamperfekt mit nachdem",
+ intro:`<p><span class="de">Plusquamperfekt</span> هو «الماضي اللي قبل الماضي»: حاجة خلصت قبل حاجة تانية في الماضي.</p>
+ <p>بيتبني من <span class="de">hatte / war</span> + التصريف التالت: <span class="de">ich hatte gegessen</span> · <span class="de">er war gekommen</span>.</p>
+ <p>ومع <span class="de">nachdem</span> الترتيب ثابت: الجملة اللي فيها <span class="de">nachdem</span> بتاخد <span class="de">Plusquamperfekt</span>، والتانية بتاخد الماضي العادي: <span class="de">Präteritum</span> أو <span class="de">Perfekt</span>.</p>
+ <p><span class="de">Nachdem ich gegessen hatte, ging ich spazieren.</span> (بعد ما أكلت، خرجت أتمشى) · <span class="de">Nachdem er angekommen war, rief er mich an.</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> <span class="de">nachdem</span> + <span class="de">hatte/war</span> + التصريف التالت، والفعل في آخر الجملة التابعة.</div>`,
+ ex:{de:"Nachdem ich gegessen hatte, ging ich spazieren.",ar:"بعد ما أكلت، خرجت أتمشى."},
+ words:[W("vorher","قبل كده"),W("zuvor","قبلها مباشرة"),W("nachher","بعد كده (قريب)"),W("zuerst","في الأول"),W("danach","بعدها"),W("schließlich","في الآخر"),W("inzwischen","في الوقت ده"),W("bereits","بالفعل"),W("sofort","على طول"),W("endlich","أخيرًا"),W("plötzlich","فجأة"),W("damals","ساعتها"),W("anschließend","وبعد كده على طول"),W("mittlerweile","دلوقتي بقالي فترة"),W("gleichzeitig","في نفس اللحظة"),W("rechtzeitig","في الميعاد (مش متأخر)")],
+ phrases:[["Nachdem ich gegessen hatte, ging ich spazieren.","بعد ما أكلت، خرجت أتمشى."],["Nachdem er angekommen war, rief er mich an.","بعد ما وصل، اتصل بي."],["Nachdem sie die Prüfung bestanden hatte, war sie froh.","بعد ما نجحت في الامتحان، بقت مبسوطة."],["Nachdem wir das Haus gekauft hatten, zogen wir ein.","بعد ما اشترينا البيت، سكنا فيه."],["Nachdem es aufgehört hatte zu regnen, gingen wir raus.","بعد ما المطر وقف، خرجنا."],["Ich hatte die Tür abgeschlossen, bevor ich schlafen ging.","كنت قفلت الباب قبل ما أنام."]],
+ gaps:[
+  {s:"Nachdem ich gegessen ___, ging ich spazieren.",a:"hatte",o:["hatte","habe","bin","wurde"]},
+  {s:"Nachdem er angekommen ___, rief er mich an.",a:"war",o:["war","hatte","ist","wird"]},
+  {s:"Nachdem sie die Prüfung ___ hatte, war sie froh.",a:"bestanden",o:["bestanden","bestehen","besteht","bestand"]},
+  {s:"___ ich gefrühstückt hatte, ging ich zur Arbeit.",a:"Nachdem",o:["Nachdem","Dass","Ob","Damit"]},
+  {s:"Nachdem es aufgehört ___, gingen wir raus.",a:"hatte",o:["hatte","war","ist","wird"]},
+  {s:"Nachdem wir das Haus ___ hatten, zogen wir ein.",a:"gekauft",o:["gekauft","kaufen","kauft","kaufte"]},
+  {s:"Ich ___ die Tür abgeschlossen, bevor ich schlafen ging.",a:"hatte",o:["hatte","habe","bin","wurde"]}
+ ],
+ tiles:[["Ich hatte vorher schon gegessen","كنت أكلت قبل كده"],["Er war früher angekommen","هو كان وصل قبل كده"],["Sie hatte die Prüfung bestanden","هي كانت نجحت في الامتحان"],["Danach ging ich sofort nach Hause","وبعدها رجعت البيت على طول"]],
+ qs:[
+  {q:"<span class='de'>Plusquamperfekt</span> بيستخدم إمتى؟",o:["لحاجة خلصت قبل حاجة تانية في الماضي","للمستقبل","للأمر","للحاضر بس"],a:0},
+  {q:"«بعد ما أكلت، خرجت أتمشى» بالألماني؟",o:["Nachdem ich gegessen hatte, ging ich spazieren.","Nachdem ich gegessen habe, ging ich spazieren.","Nachdem ich aß, ging ich spazieren.","Nachdem ich gegessen war, ging ich spazieren."],a:0},
+  {q:"الفعل المساعد مع <span class='de'>ankommen</span> في الماضي الأسبق؟",o:["war","hatte","wurde","bin"],a:0},
+  {q:"<span class='de'>nachdem</span> بياخد أي زمن؟",o:["الماضي الأسبق (hatte/war + Partizip)","المضارع","المستقبل","الأمر"],a:0},
+  {q:"«بعد ما اشترينا البيت، سكنا فيه» بالألماني؟",o:["Nachdem wir das Haus gekauft hatten, zogen wir ein.","Nachdem wir das Haus kaufen, zogen wir ein.","Nachdem wir das Haus gekauft haben, zogen wir ein.","Nachdem wir kauften das Haus, zogen wir ein."],a:0},
+  {q:"إيه معنى <span class='de'>rechtzeitig</span>؟",o:["في ميعاده","فجأة","أخيرًا","بالفعل"],a:0},
+  {q:"كلمة «في نفس الوقت» بالألماني؟",o:["gleichzeitig","mittlerweile","inzwischen","anschließend"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن يوم طويل",turns:[
+  {o:"Warum bist du so spät gekommen?",oa:"إنت جيت متأخر ليه؟",me:["Nachdem ich den Bus verpasst hatte, musste ich laufen.","Nachdem ich den Bus verpasst habe, musste ich laufen.","Nachdem ich verpasste den Bus, musste ich laufen.","Nachdem ich den Bus verpasst war, musste ich laufen."]},
+  {o:"Und was hast du vorher gemacht?",oa:"وعملت إيه قبل كده؟",me:["Zuerst hatte ich gearbeitet, danach bin ich losgegangen.","Zuerst ich hatte gearbeitet, danach bin ich losgegangen.","Zuerst hatte ich gearbeitet, danach ich bin losgegangen.","Zuerst habe gearbeitet ich, danach bin ich losgegangen."]},
+  {o:"Hast du dann noch gefrühstückt?",oa:"وفطرت بعد كده؟",me:["Nein, ich hatte keine Zeit mehr.","Nein, ich hatte kein Zeit mehr.","Nein, ich habe keine Zeit mehr gehabt war.","Nein, ich keine Zeit mehr hatte."]},
+  {o:"Und wann warst du endlich da?",oa:"ووصلت أخيرًا إمتى؟",me:["Ich war um zehn da, nachdem ich eine Stunde gelaufen war.","Ich war um zehn da, nachdem ich eine Stunde gelaufen bin.","Ich bin um zehn da, nachdem ich eine Stunde gelaufen war.","Ich war um zehn da, nachdem ich eine Stunde laufe war."]}
+ ]}
 }
+,
+{
+ id:"b1-34", lvl:"B1", t:"الماضي المتخيل: كان نفسي أعمل", de:"Konjunktiv II der Vergangenheit",
+ intro:`<p>في الوحدة ١٧ اتعلمت الشرط غير الحقيقي في الحاضر (<span class="de">Wenn ich reich wäre</span>). النهارده الماضي: حاجة **كانت** ممكن تحصل وما حصلتش.</p>
+ <p>التركيب: <span class="de">hätte / wäre</span> + التصريف التالت: <span class="de">Ich hätte mehr gelernt.</span> · <span class="de">Ich wäre gekommen.</span></p>
+ <p>ومع الأفعال المساعدة: <span class="de">Ich hätte besser aufpassen sollen.</span> · <span class="de">Das hätte ich nicht gemacht.</span></p>
+ <p>الجملة الشرطية: <span class="de">Wenn ich das gewusst hätte, wäre ich gekommen.</span> (لو كنت عرفت، كنت جيت)</p>
+ <div class="note"><b>القاعدة في سطر:</b> <span class="de">hätte/wäre</span> + التصريف التالت في آخر الجملة. ومع <span class="de">wenn</span>: <span class="de">Wenn … gewusst hätte, wäre …</span>.</div>`,
+ ex:{de:"Wenn ich das gewusst hätte, wäre ich gekommen.",ar:"لو كنت عرفت كده، كنت جيت."},
+ words:[W("bereuen","يندم على"),W("verpassen","يفوّت"),W("bedauern","يتأسف على"),W("entschuldigen","يعتذر لشخص"),W("wünschen","يتمنى"),W("leider","للأسف"),W("schade","يا خسارة"),W("sonst","وإلا / غير كده"),W("beinahe","كدت (قربت)"),W("fast","تقريبًا"),W("eigentlich","في الحقيقة"),W("unbedingt","لازم خالص"),W("Gelegenheit","فرصة","die","Gelegenheiten"),W("Fehler","الغلطة","der","Fehler"),W("Chance","الفرصة السانحة","die","Chancen"),W("Erfahrung","الخبرة","die","Erfahrungen")],
+ phrases:[["Wenn ich das gewusst hätte, wäre ich gekommen.","لو كنت عرفت كده، كنت جيت."],["Ich hätte mehr lernen sollen.","كان المفروض أذاكر أكتر."],["Wir wären früher gekommen, wenn wir Zeit gehabt hätten.","كنا هنستعجل لو كان عندنا وقت."],["Das hätte ich nicht gemacht.","أنا ما كنتش هعمل كده."],["Es wäre schön gewesen, dich zu sehen.","كان هيبقى حلو أشوفك."],["Wenn du mich gefragt hättest, hätte ich dir geholfen.","لو كنت سألتني، كنت ساعدتك."]],
+ gaps:[
+  {s:"Wenn ich das ___ hätte, wäre ich gekommen.",a:"gewusst",o:["gewusst","wissen","weiß","wusste"]},
+  {s:"Ich ___ besser aufpassen sollen.",a:"hätte",o:["hätte","hatte","habe","würde"]},
+  {s:"Wir wären früher gekommen, wenn wir Zeit ___ hätten.",a:"gehabt",o:["gehabt","haben","hat","hatte"]},
+  {s:"Ohne deine Hilfe ___ ich das nicht geschafft.",a:"hätte",o:["hätte","hatte","habe","würde"]},
+  {s:"Das ___ ich nicht gemacht.",a:"hätte",o:["hätte","hatte","habe","werde"]},
+  {s:"Wenn du mich gefragt ___, hätte ich dir geholfen.",a:"hättest",o:["hättest","hast","hattest","würdest"]},
+  {s:"Es ___ schön gewesen, dich zu sehen.",a:"wäre",o:["wäre","war","ist","wird"]}
+ ],
+ tiles:[["Ich hätte mehr lernen sollen","كان المفروض أذاكر أكتر"],["Das hätte ich nicht gemacht","ما كنتش هعمل كده"],["Wir wären früher gekommen","كنا جينا بدري"],["Es wäre schön gewesen","كان هيبقى حلو"]],
+ qs:[
+  {q:"«كان المفروض أذاكر أكتر» بالألماني؟",o:["Ich hätte mehr lernen sollen.","Ich hatte mehr lernen sollen.","Ich würde mehr lernen sollen.","Ich habe mehr lernen gesollt."],a:0},
+  {q:"الماضي المتخيل بيتبني من إيه؟",o:["hätte/wäre + التصريف التالت","hatte/war + المصدر","werde + المصدر","würde + التصريف التالت"],a:0},
+  {q:"«لو كنت عرفت، كنت جيت» بالألماني؟",o:["Wenn ich das gewusst hätte, wäre ich gekommen.","Wenn ich das gewusst hatte, war ich gekommen.","Wenn ich das wusste hätte, wäre ich gekommen.","Wenn ich das gewusst hätte, würde ich gekommen."],a:0},
+  {q:"الفعل المساعد مع <span class='de'>fahren</span> في الماضي المتخيل؟",o:["wäre","hätte","würde","hatte"],a:0},
+  {q:"إيه معنى <span class='de'>bereuen</span>؟",o:["يندم على","يفوّت","يتمنى","يعتذر"],a:0},
+  {q:"كلمة «الفرصة» بالألماني؟",o:["die Gelegenheit","der Fehler","die Erfahrung","der Wunsch"],a:0},
+  {q:"«ما كنتش هعمل كده» بالألماني؟",o:["Das hätte ich nicht gemacht.","Das hatte ich nicht gemacht.","Das würde ich nicht gemacht.","Das habe ich nicht gemacht hätte."],a:0}
+ ],
+ dlg:{title:"بنتكلم عن فرصة فاتت",turns:[
+  {o:"Warum hast du die Stelle nicht genommen?",oa:"ليه ماخدتش الوظيفة؟",me:["Ich hätte mehr Mut haben sollen.","Ich hätte mehr Mut haben gesollt.","Ich hatte mehr Mut haben sollen.","Ich würde mehr Mut haben sollen."]},
+  {o:"Bereust du das?",oa:"إنت نادم على كده؟",me:["Ja, ich bereue es, dass ich abgesagt habe.","Ja, ich bereue es, dass ich absage hätte.","Ja, ich bereue, dass ich abgesagt haben.","Ja, ich bereue es, dass ich hatte abgesagt."]},
+  {o:"Und was hättest du anders gemacht?",oa:"وكنت هتعمل إيه غير كده؟",me:["Ich wäre früher hingegangen und hätte gefragt.","Ich wäre früher hingegangen und hätte fragen.","Ich war früher hingegangen und hätte gefragt.","Ich würde früher hingehen und hätte gefragt."]},
+  {o:"Hast du daraus etwas gelernt?",oa:"اتعلمت حاجة من ده؟",me:["Ja, ich hätte die Gelegenheit nicht verpassen sollen.","Ja, ich hätte die Gelegenheit nicht verpasst sollen.","Ja, ich hatte die Gelegenheit nicht verpassen sollen.","Ja, ich hätte die Gelegenheit nicht verpassen gesollt."]}
+ ]}
+}
+,
+{
+ id:"b1-35", lvl:"B1", t:"النتيجة والشرط: sodass و falls", de:"sodass / falls",
+ intro:`<p><span class="de">sodass</span> = «لدرجة إن / فـ» — بتقول النتيجة: <span class="de">Es regnete stark, sodass wir zu Hause blieben.</span> (المطر كان جامد، فقعدنا في البيت)</p>
+ <p><span class="de">so … dass</span> نفس الفكرة مع صفة: <span class="de">Er spricht so leise, dass ich ihn nicht verstehe.</span></p>
+ <p><span class="de">falls</span> = «لو / في حالة إن» — شرط محتمل: <span class="de">Falls es morgen regnet, bleiben wir zu Hause.</span></p>
+ <p>الاتنين روابط تابعة، فالفعل بيروح آخر الجملة: <span class="de">…, sodass wir blieben</span> · <span class="de">Falls du kommst, …</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> <span class="de">sodass</span> للنتيجة · <span class="de">falls</span> للشرط المحتمل · الفعل آخر الجملة التابعة في الاتنين.</div>`,
+ ex:{de:"Es regnete stark, sodass wir zu Hause blieben.",ar:"المطر كان جامد، فقعدنا في البيت."},
+ words:[W("Folge","النتيجة المترتبة","die","Folgen"),W("Ursache","السبب اللي ورّا حاجة","die","Ursachen"),W("Ergebnis","النتيجة","das","Ergebnisse"),W("die Frist","المدة المحددة"),W("Notfall","الطارئ","der","Notfälle"),W("Vorhersage","توقعات الجو","die","Vorhersagen"),W("regnen","يمطر"),W("stürmen","تعصف (ريح شديدة)"),W("absagen","يلغي (ميعاد)"),W("stattfinden","يحصل / يُقام"),W("teilnehmen","يشارك (في كورس/نشاط)"),W("vorbereiten","يحضّر"),W("garantieren","يضمن"),W("Warnung","التحذير","die","Warnungen"),W("Verspätung","التأخير (الوصول متأخر)","die","Verspätungen"),W("Ausnahme","الاستثناء","die","Ausnahmen")],
+ phrases:[["Es regnete stark, sodass wir zu Hause blieben.","المطر كان جامد، فقعدنا في البيت."],["Er spricht so leise, dass ich ihn nicht verstehe.","هو بيتكلم واطي لدرجة إني مش بفهمه."],["Falls es morgen regnet, bleiben wir zu Hause.","لو مطرت بكرة، هنقعد في البيت."],["Der Kurs fällt aus, falls sich niemand anmeldet.","الكورس هيتلغي لو محدش سجّل."],["Die Straße war gesperrt, sodass wir einen Umweg fuhren.","الطريق كان مقفول، فخدنا طريق أطول."],["Falls du Fragen hast, ruf mich an.","لو عندك أسئلة، كلمني."]],
+ gaps:[
+  {s:"Es regnete stark, ___ wir zu Hause blieben.",a:"sodass",o:["sodass","deshalb","trotzdem","danach"]},
+  {s:"Er spricht so leise, ___ ich ihn nicht verstehe.",a:"dass",o:["dass","damit","als","ob"]},
+  {s:"___ es morgen regnet, bleiben wir zu Hause.",a:"Falls",o:["Falls","Ob","Als","Bis"]},
+  {s:"Die Straße war gesperrt, ___ wir einen Umweg fuhren.",a:"sodass",o:["sodass","trotzdem","deshalb","danach"]},
+  {s:"___ du Fragen hast, ruf mich an.",a:"Falls",o:["Falls","Ob","Dass","Sodass"]},
+  {s:"Sie war so müde, ___ sie sofort einschlief.",a:"dass",o:["dass","damit","ob","als"]},
+  {s:"Der Kurs fällt aus, ___ sich niemand anmeldet.",a:"falls",o:["falls","ob","dass","damit"]}
+ ],
+ tiles:[["Wir bleiben heute zu Hause","هنقعد في البيت النهاردة"],["Der Kurs fällt leider aus","الكورس للأسف اتلغى"],["Ich rufe dich später an","هكلمك بعدين"],["Die Straße war gesperrt","الطريق كان مقفول"]],
+ qs:[
+  {q:"<span class='de'>sodass</span> بتعبّر عن إيه؟",o:["النتيجة","السبب","الوقت","الغرض"],a:0},
+  {q:"«لو مطرت بكرة، هنقعد في البيت» بالألماني؟",o:["Falls es morgen regnet, bleiben wir zu Hause.","Falls es morgen regnet, wir bleiben zu Hause.","Falls morgen regnet es, bleiben wir zu Hause.","Falls es morgen regnen, bleiben wir zu Hause."],a:0},
+  {q:"<span class='de'>falls</span> معناها إيه؟",o:["لو / في حالة إن","عشان","رغم إن","بعد ما"],a:0},
+  {q:"«بيتكلم واطي لدرجة إني مش بفهمه» بالألماني؟",o:["Er spricht so leise, dass ich ihn nicht verstehe.","Er spricht so leise, sodass ich ihn nicht verstehe bin.","Er spricht so leise, damit ich ihn nicht verstehe.","Er spricht so leise, als ich ihn nicht verstehe."],a:0},
+  {q:"الفعل في الجملة اللي فيها <span class='de'>sodass</span> بيروح فين؟",o:["آخر الجملة","تانى كلمة","أول الجملة","بعد الفاعل على طول"],a:0},
+  {q:"إيه معنى <span class='de'>absagen</span>؟",o:["يلغي","يشارك","يضمن","يجهّز"],a:0},
+  {q:"كلمة «الاستثناء» بالألماني؟",o:["die Ausnahme","die Warnung","die Ursache","die Folge"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن خطة رحلة",turns:[
+  {o:"Was machen wir, wenn es regnet?",oa:"هنعمل إيه لو مطرت؟",me:["Falls es regnet, bleiben wir im Hotel.","Falls es regnet, wir bleiben im Hotel.","Falls regnet es, bleiben wir im Hotel.","Falls es regnen, bleiben wir im Hotel."]},
+  {o:"Und wenn der Zug Verspätung hat?",oa:"ولو القطر اتأخر؟",me:["Dann rufe ich an, sodass niemand wartet.","Dann rufe ich an, sodass niemand warten.","Dann rufe ich an, damit niemand wartet ist.","Dann rufe ich an, sodass wartet niemand."]},
+  {o:"Ist die Tour überhaupt gebucht?",oa:"الجولة محجوزة أصلًا؟",me:["Ja, sie findet statt, falls genug Leute kommen.","Ja, sie findet statt, falls genug Leute kommen ist.","Ja, sie stattfindet, falls genug Leute kommen.","Ja, sie findet statt, ob genug Leute kommen."]},
+  {o:"Und was ist die Folge davon?",oa:"والنتيجة بتاعة ده إيه؟",me:["Die Folge ist, dass wir früher losfahren müssen.","Die Folge ist, dass wir früher losfahren gemusst.","Die Folge ist, sodass wir früher losfahren müssen.","Die Folge ist, damit wir früher losfahren müssen."]}
+ ]}
+}
+,
+{
+ id:"b1-36", lvl:"B1", t:"الاسم من الفعل (Nominalisierung)", de:"Nominalisierung",
+ intro:`<p>الألماني بيحب يحوّل الفعل لاسم: <span class="de">lesen → das Lesen</span> · <span class="de">arbeiten → die Arbeit</span> · <span class="de">entscheiden → die Entscheidung</span>.</p>
+ <p>المصدر لما يبقى اسم بيتكتب بحرف كبير وبياخد أداة: <span class="de">das Lesen</span> · <span class="de">beim Essen</span> · <span class="de">zum Arbeiten</span> · <span class="de">nach dem Kochen</span>.</p>
+ <p>وفي نهايات بتعمل اسم من فعل: <span class="de">-ung</span> (<span class="de">die Verbesserung</span>) · <span class="de">-heit/-keit</span> · <span class="de">-nis</span> (<span class="de">das Verständnis</span>).</p>
+ <p>ده بيفيدك في الكلام الرسمي والإيميلات: <span class="de">Nach der Prüfung…</span> بدل <span class="de">Nachdem ich geprüft habe…</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> المصدر كاسم = حرف كبير + أداة (<span class="de">das Lesen</span>)، والفعل اللي بيتحول بـ<span class="de">-ung</span> بيبقى مؤنث (<span class="de">die Entscheidung</span>).</div>`,
+ ex:{de:"Das Lesen macht Spaß.",ar:"القراية ممتعة."},
+ words:[W("Entwicklung","التطور","die","Entwicklungen"),W("Verbesserung","التحسين","die","Verbesserungen"),W("Renovierung","التجديد (الترميم)","die","Renovierungen"),W("Verständnis","التفهّم","das"),W("Erklärung","التوضيح","die","Erklärungen"),W("Vorbereitung","الاستعداد","die","Vorbereitungen"),W("Bedeutung","المعنى","die","Bedeutungen"),W("die Erlaubnis","الإذن"),W("Erlebnis","التجربة اللي عشتها","das","Erlebnisse"),W("Einigung","الاتفاق","die","Einigungen"),W("Wohnung","الشقة","die","Wohnungen"),W("Rechnung","الحساب / الفاتورة","die","Rechnungen"),W("Bestellung","الطلب (الأوردر)","die","Bestellungen"),W("Anmeldung","التسجيل","die","Anmeldungen"),W("Kündigung","إلغاء العقد","die","Kündigungen"),W("Prüfung","امتحان","die","Prüfungen")],
+ phrases:[["Das Lesen macht Spaß.","القراية ممتعة."],["Beim Kochen höre ich Musik.","وأنا بطخي بسمع موسيقى."],["Nach dem Essen gehen wir schlafen.","بعد الأكل هننام."],["Die Entscheidung war schwierig.","القرار كان صعب."],["Ich danke dir für dein Verständnis.","شكرًا على فهمك."],["Zum Arbeiten brauche ich Ruhe.","عشان أشتغل محتاج هدوء."]],
+ gaps:[
+  {s:"___ Lesen macht Spaß.",a:"Das",o:["Das","Der","Die","Den"]},
+  {s:"Beim ___ höre ich Musik.",a:"Kochen",o:["Kochen","Koch","gekocht","kochen"]},
+  {s:"Nach dem ___ gehen wir schlafen.",a:"Essen",o:["Essen","isst","gegessen","essen"]},
+  {s:"Die ___ war schwierig.",a:"Entscheidung",o:["Entscheidung","entscheiden","entschieden","Entscheid"]},
+  {s:"Ich danke dir für dein ___.",a:"Verständnis",o:["Verständnis","verstehen","verstanden","Verstand"]},
+  {s:"Zum ___ brauche ich Ruhe.",a:"Arbeiten",o:["Arbeiten","arbeitet","gearbeitet","Arbeit"]},
+  {s:"Die ___ der Wohnung dauert lange.",a:"Renovierung",o:["Renovierung","renovieren","renoviert","Renovier"]}
+ ],
+ tiles:[["Das Lesen macht Spaß","القراية ممتعة"],["Beim Kochen höre ich Musik","وأنا بطخي بسمع موسيقى"],["Die Einigung war schwierig","الاتفاق كان صعب"],["Ich danke dir für dein Verständnis","شكرًا على تفهّمك"]],
+ qs:[
+  {q:"إزاي بنعمل اسم من الفعل <span class='de'>entscheiden</span>؟",o:["die Entscheidung","das Entscheidenheit","der Entscheidnis","die Entscheid"],a:0},
+  {q:"«وأنا بطخي بسمع موسيقى» بالألماني؟",o:["Beim Kochen höre ich Musik.","Beim kochen höre ich Musik.","Bei dem kochen höre ich Musik.","Beim gekocht höre ich Musik."],a:0},
+  {q:"المصدر لما يبقى اسم بيتكتب إزاي؟",o:["بحرف كبير وبياخد أداة","بحرف صغير","من غير أداة","بس في الآخر"],a:0},
+  {q:"«شكرًا على فهمك» بالألماني؟",o:["Ich danke dir für dein Verständnis.","Ich danke dir für dein verstehen.","Ich danke dir für deinen Verständnis.","Ich danke dir für dein verstanden."],a:0},
+  {q:"<span class='de'>-ung</span> بتعمل أسماء بأي جنس؟",o:["مؤنث (die)","مذكر (der)","محايد (das)","على حسب الكلمة"],a:0},
+  {q:"إيه معنى <span class='de'>die Kündigung</span>؟",o:["إلغاء العقد","التسجيل","الفاتورة","الطلب"],a:0},
+  {q:"كلمة «التحضير» بالألماني؟",o:["die Vorbereitung","die Verbesserung","die Erklärung","die Bedeutung"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن شغل البيت",turns:[
+  {o:"Was machst du am Wochenende?",oa:"هتعمل إيه في الويكند؟",me:["Nach der Renovierung brauche ich eine Pause.","Nach der renovieren brauche ich eine Pause.","Nach dem Renovierung brauche ich eine Pause.","Nach der renoviert brauche ich eine Pause."]},
+  {o:"Und die Wohnung ist fertig?",oa:"والشقة خلصت؟",me:["Ja, die Verbesserung hat lange gedauert.","Ja, die verbessern hat lange gedauert.","Ja, der Verbesserung hat lange gedauert.","Ja, die verbessert hat lange gedauert."]},
+  {o:"Brauchst du Hilfe?",oa:"محتاج مساعدة؟",me:["Danke, dein Verständnis hilft mir schon.","Danke, dein verstehen hilft mir schon.","Danke, deinen Verständnis hilft mir schon.","Danke, dein verstanden hilft mir schon."]},
+  {o:"Und was ist dein Plan für Montag?",oa:"وخطتك للاتنين إيه؟",me:["Die Anmeldung beim Kurs ist meine erste Aufgabe.","Die anmelden beim Kurs ist meine erste Aufgabe.","Der Anmeldung beim Kurs ist meine erste Aufgabe.","Die angemeldet beim Kurs ist meine erste Aufgabe."]}
+ ]}
+}
+,
+{
+ id:"b1-37", lvl:"B1", t:"التصريف التالت كصفة: الكتاب المقروء", de:"Partizip II als Adjektiv",
+ intro:`<p>التصريف التالت (<span class="de">gelesen</span>) لما ييجي قبل الاسم بيشتغل صفة وبياخد نهاية: <span class="de">das gelesene Buch</span> · <span class="de">die geöffnete Tür</span>.</p>
+ <p>والنهاية بتتبع الأداة والحالة زي أي صفة — وده اسمه <span class="de">Adjektivdeklination</span>، وخدتها في الوحدة ٢٠: <span class="de">ein bekanntes Problem</span> · <span class="de">die geputzten Fenster</span> · <span class="de">der angekommene Zug</span>.</p>
+ <p>المعنى: الحاجة خلصت وبقت كده. <span class="de">das frisch gebackene Brot</span> = العيش اللي لسه مستوي.</p>
+ <p>وفيه صفات جاية من التصريف التالت وبتتقال كده على طول: <span class="de">bekannt, beliebt, verletzt, begeistert, überzeugt.</span></p>
+ <div class="note"><b>القاعدة في سطر:</b> التصريف التالت + نهاية الصفة قبل الاسم: <span class="de">das gelesene Buch</span> · <span class="de">ein bekanntes Problem</span>.</div>`,
+ ex:{de:"Das gelesene Buch liegt auf dem Tisch.",ar:"الكتاب المقروء على الترابيزة."},
+ words:[W("gebacken","مستوي (مخبوز)"),W("geputzt","منضّف"),W("geöffnet","مفتوح"),W("geschlossen","مقفول (الباب)"),W("verletzt","مصاب"),W("begeistert","متحمس"),W("überzeugt","مقتنع"),W("beliebt","محبوب"),W("berühmt","مشهور"),W("gebraucht","مستعمل"),W("gelöst","محلول"),W("geprüft","مراجَع (متأكد منه)"),W("unterschrieben","موقّع"),W("gedruckt","مطبوع"),W("gewaschen","مغسول"),W("getrocknet","مجفف")],
+ phrases:[["Das gelesene Buch liegt auf dem Tisch.","الكتاب المقروء على الترابيزة."],["Die geöffnete Tür war kaputt.","الباب المفتوح كان باظ."],["Ein bekanntes Problem ist leichter zu lösen.","المشكلة المعروفة أسهل في حلها."],["Die geputzten Fenster sind neu.","الشبابيك المنضفة جديدة."],["Der gerade angekommene Zug fährt nach Berlin.","القطر اللي وصل حالًا رايح برلين."],["Ich sehe das frisch gebackene Brot.","أنا شايف العيش اللي لسه مستوي."]],
+ gaps:[
+  {s:"Das ist eine gut ___ Arbeit.",a:"gemachte",o:["gemachte","gemacht","machen","macht"]},
+  {s:"Das ___ Buch liegt auf dem Tisch.",a:"gelesene",o:["gelesene","gelesen","lesen","liest"]},
+  {s:"Der gerade ___ Zug fährt nach Berlin.",a:"angekommene",o:["angekommene","angekommen","ankommen","kommt an"]},
+  {s:"Die ___ Tür war kaputt.",a:"geöffnete",o:["geöffnete","geöffnet","öffnen","öffnet"]},
+  {s:"Ich sehe das frisch ___ Brot.",a:"gebackene",o:["gebackene","gebacken","backen","backt"]},
+  {s:"Die ___ Fenster sind neu.",a:"geputzten",o:["geputzten","geputzt","putzen","putzt"]},
+  {s:"Ein ___ Problem ist leichter zu lösen.",a:"bekanntes",o:["bekanntes","bekannt","bekennen","kennt"]}
+ ],
+ tiles:[["Das gelesene Buch liegt hier","الكتاب المقروء هنا"],["Die geöffnete Tür war kaputt","الباب المفتوح كان باظ"],["Die geputzten Fenster sind neu","الشبابيك المنضفة جديدة"],["Ein bekanntes Problem ist leichter","المشكلة المعروفة أسهل"]],
+ qs:[
+  {q:"«الكتاب المقروء» بالألماني؟",o:["das gelesene Buch","das gelesen Buch","das lesende Buch","das gelesenene Buch"],a:0},
+  {q:"التصريف التالت لما يبقى صفة بياخد إيه؟",o:["نهاية الصفة حسب الأداة والحالة","مفيش نهاية خالص","بس -e","بس -en"],a:0},
+  {q:"«الباب المفتوح كان باظ» بالألماني؟",o:["Die geöffnete Tür war kaputt.","Die geöffnet Tür war kaputt.","Die öffnende Tür war kaputt.","Die geöffnetes Tür war kaputt."],a:0},
+  {q:"إيه معنى <span class='de'>verletzt</span>؟",o:["مصاب","محبوب","مشهور","مقتنع"],a:0},
+  {q:"«الشبابيك المنضفة» بالألماني؟",o:["die geputzten Fenster","die geputzt Fenster","die putzenden Fenster","die geputztes Fenster"],a:0},
+  {q:"كلمة «محجوز» بالألماني؟",o:["reserviert","bestellt","verpackt","gebraucht"],a:0},
+  {q:"<span class='de'>ein ___ Problem</span> — إيه الصح؟",o:["bekanntes","bekannt","bekannte","bekannter"],a:0}
+ ],
+ dlg:{title:"بنتكلم عن شغل خلص",turns:[
+  {o:"Ist das Brot schon fertig?",oa:"العيش خلص؟",me:["Ja, das frisch gebackene Brot riecht gut.","Ja, das frisch gebacken Brot riecht gut.","Ja, das frisch backende Brot riecht gut.","Ja, das frisch gebackenes Brot riecht gut."]},
+  {o:"Und die Fenster?",oa:"والشبابيك؟",me:["Die geputzten Fenster sehen viel besser aus.","Die geputzt Fenster sehen viel besser aus.","Die putzenden Fenster sehen viel besser aus.","Die geputztes Fenster sehen viel besser aus."]},
+  {o:"Wart ihr mit dem Ergebnis zufrieden?",oa:"كنتوا راضيين عن النتيجة؟",me:["Wir waren von der gelösten Aufgabe begeistert.","Wir waren von der gelöst Aufgabe begeistert.","Wir waren von der lösenden Aufgabe begeistert.","Wir waren von der gelöste Aufgabe begeistert."]},
+  {o:"Was macht ihr als Nächstes?",oa:"هتعملوا إيه بعد كده؟",me:["Die reservierten Tische sind schon fertig.","Die reserviert Tische sind schon fertig.","Die reservierende Tische sind schon fertig.","Die reserviertes Tische sind schon fertig."]}
+ ]}
+}
+
 ];
 // ترتيب الوحدات حسب المستوى: A0 ثم A1 ثم A2 ثم B1. الفرز مستقر، فالترتيب جوّه كل مستوى زي ما هو،
 // والأرقام (ids) ثابتة عشان تقدم المستخدم وروابط المراجعة مايتلخبطوش.
@@ -3405,6 +3590,7 @@ function menuHtml(){
    <a href="#/dash" onclick="closeMenu()">لوحة المتابعة</a>
    <a href="#/exam" onclick="closeMenu()">امتحان A1 تجريبي</a>
    <a href="#/exam2" onclick="closeMenu()">امتحان A2 تجريبي</a>
+    <a href="#/exam3" onclick="closeMenu()">امتحان B1 تجريبي</a>
    <a href="#/place" onclick="closeMenu()">اختبار تحديد المستوى</a>
    <a href="#/me" onclick="closeMenu()">أنا والإعدادات</a>
    <div class="card" style="margin-top:10px"><h3>حجم الخط</h3>
@@ -3456,7 +3642,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":ar(i+1)}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+ar(st.best)+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة ٥٣ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة ٥٩ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3720,7 +3906,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة ٥٣ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة ٥٩ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
@@ -3761,7 +3947,8 @@ function route(){
     case "listen":return viewListen(p[1]);
    case "dict":return viewDict(p[1]);
    case "me":return viewMe();    case "exam":return p[1]?viewExamPart(p[1],"a1"):viewExam();
-   case "exam2":return p[1]?viewExamPart(p[1],"a2"):viewExam2();    case "dash":return viewDash();
+   case "exam2":return p[1]?viewExamPart(p[1],"a2"):viewExam2();
+   case "exam3":return p[1]?viewExamPart(p[1],"b1"):viewExam3();    case "dash":return viewDash();
    default:return viewHome();
   }
 }
@@ -3900,7 +4087,34 @@ const EXAM2={
   {task:"اتفقوا مع بعض على رحلة يوم السبت: فين، امتى، وإزاي هتروحوا — اقترح ووافق أو اعترض.",tip:"Wollen wir am Samstag ans Meer fahren? Treffen wir uns um neun am Bahnhof? Ich schlage vor, dass wir mit dem Zug fahren. Einverstanden!"}
  ]
 };
-function examRes(which){const key=which==="a2"?"exam2":"exam"; return S[key]||(S[key]={});}
+
+const EXAM3={
+ horen:[
+  {de:"Könnten Sie mir bitte sagen, wann der nächste Zug nach Köln fährt?",q:"بيعمل إيه؟",o:["بيسأل عن ميعاد قطر كولونيا","بيشتري تذكرة","بيشتكي من التأخير"],a:0},
+  {de:"Ich hätte die Rechnung lieber per E-Mail, wenn das möglich ist.",q:"بيطلب إيه؟",o:["الفاتورة على الإيميل","الفاتورة بالبريد العادي","خصم على الحساب"],a:0},
+  {de:"Leider kann ich am Freitag nicht kommen, ich muss meine Mutter zum Arzt bringen.",q:"ليه مش جاي يوم الجمعة؟",o:["لازم يودي والدته للدكتور","مسافر بره البلد","عنده اجتماع شغل"],a:0},
+  {de:"Wenn Sie möchten, kann ich Ihnen das Formular auch online schicken.",q:"بيعرض إيه؟",o:["يبعت الفورم أونلاين","يملا الفورم بنفسه","تروح المكتب بكرة"],a:0},
+  {de:"Der Kurs fällt diese Woche aus und beginnt nächste Woche wieder.",q:"الكورس هيحصل فيه إيه؟",o:["متوقف الأسبوع ده وبيرجع اللي جاي","خلص خالص","اتأخر ساعة"],a:0}
+ ],
+ lesen:[
+  {t:"Wichtige Mitteilung: Am Samstag bleibt die Praxis geschlossen. In Notfällen rufen Sie bitte die Nummer 112 an.",q:"إيه اللي هيحصل يوم السبت؟",o:["العيادة مقفولة","العيادة بتفتح بدري","العيادة اتنقلت مكان تاني"],a:0},
+  {t:"Kurs B1: Dienstag und Donnerstag, 18:00 bis 19:30 Uhr. Anmeldung nur mit Personalausweis.",q:"التسجيل محتاج إيه؟",o:["البطاقة الشخصية","شهادة الميلاد","تذكرة القطر"],a:0},
+  {t:"Sehr geehrte Damen und Herren, ich habe mich für den Kurs angemeldet, aber noch keine Bestätigung erhalten.",q:"بيشتكي من إيه؟",o:["مفيش تأكيد على التسجيل","الكورس غالي","المدرس مش موجود"],a:0},
+  {t:"Wohnung frei ab 1. März, zwei Zimmer, 60 Quadratmeter, 750 Euro plus Nebenkosten.",q:"الشقة بكام؟",o:["٧٥٠ يورو + مصاريف إضافية","٧٥٠ يورو شاملة كل حاجة","٦٠ يورو في الشهر"],a:0},
+  {t:"Bitte bringen Sie zum Termin alle Unterlagen mit. Ohne Unterlagen kann der Termin nicht stattfinden.",q:"إيه الشرط الأساسي؟",o:["لازم تجيب كل الأوراق","الميعاد اتأجل","لازم تدفع الأول"],a:0}
+ ],
+ schreiben:[
+  {task:"اكتب إيميل رسمي لمكتب الكورس (٦٠–٨٠ كلمة): انت مسجّل في كورس B1 ومحتاج تأجّل البداية لشهر جاي بسبب الشغل، واسأل لو ده ممكن.",model:"Sehr geehrte Damen und Herren,\n\nich bin für den B1-Kurs am 5. Januar angemeldet. Leider kann ich aus beruflichen Gründen nicht regelmäßig teilnehmen. Ist es möglich, den Kurs erst im nächsten Monat zu beginnen?\n\nVielen Dank im Voraus.\nMit freundlichen Grüßen\nAhmed Saleh"},
+  {task:"اكتب رأيك (٦٠–٨٠ كلمة): السكن في وسط المدينة أحسن ولا في الضواحي؟ اذكر رأيك وسببين ومثال.",model:"Ich wohne lieber in der Stadt, weil ich dort alles ohne Auto erreichen kann. Außerdem gibt es mehr Arbeit und mehr Angebote. Natürlich ist es teurer und lauter, aber für mich ist das kein Problem. Meine Wohnung in Kairo liegt zum Beispiel direkt an einer Metro-Station."}
+ ],
+ sprechen:[
+  {task:"قدّم نفسك ومهاراتك في دقيقة: الاسم، الشغل، الخبرة، وليه بتتعلم ألماني.",tip:"Ich heiße Ahmed und bin Buchhalter. Ich arbeite seit zehn Jahren in einer Firma. Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte."},
+  {task:"اتكلم عن الموبايل في الشغل: رأيك إيه؟ اذكر مميزات وعيوب.",tip:"Ich denke, das Handy ist im Büro manchmal nötig, zum Beispiel für E-Mails. Aber es kann auch ablenken. Meiner Meinung nach sollte man es in Besprechungen ausschalten."},
+  {task:"اتفق مع زميلك على تنظيم يوم تدريب في الشغل: امتى، فين، ومين المسؤول.",tip:"Wie wäre es am Dienstag um zehn Uhr? Wir könnten den Besprechungsraum nehmen. Ich könnte die Einladung schicken, wenn du willst."}
+ ]
+};
+
+function examRes(which){const key=which==="a2"?"exam2":(which==="b1"?"exam3":"exam"); return S[key]||(S[key]={});}
 function examPartScore(k,which){const r=examRes(which);return (r[k]&&r[k].of)?r[k]:null;}
 function examTotal(which){let got=0,of=0;["horen","lesen","schreiben","sprechen"].forEach(k=>{const p=examPartScore(k,which);if(p){got+=p.score;of+=p.of}});return {got,of};}
 function viewExam(){
@@ -3925,11 +4139,22 @@ function viewExam2(){
   h+='</main>';
   app.innerHTML=h;
 }
+
+function viewExam3(){
+  setNav("#/me");
+  const rows=[["horen",IC.head+" سماع · Hören",5,"تسمع جملة أو حوار قصير وتختار المعنى"],["lesen",IC.book+" قراءة · Lesen",5,"تقرا إعلان أو إيميل قصير وتجاوب"],["schreiben",IC.pen+" كتابة · Schreiben",2,"تكتب إيميل رسمي ورأي، وتقارن بالنموذج"],["sprechen",IC.mic+" كلام · Sprechen",3,"تتكلم ٣ مواقف وتقيّم نفسك"]];
+  let h=head("امتحان B1 تجريبي","#/");
+  h+='<main><div class="card"><h3>بنفس أقسام امتحان Goethe B1</h3><div class="mut">أربع أقسام، كل قسم لوحده وله نتيجة. تقدر تعيد أي قسم في أي وقت. ده تدريب مش امتحان رسمي.</div></div>';
+  rows.forEach(([k,t,of,d])=>{const p=examPartScore(k,"b1");h+=`<div class="card"><h3>${t}</h3><div class="mut">${d}</div><div class="row"><button class="btn" onclick="location.hash='#/exam3/${k}'">${p?"أعد القسم":"ابدأ القسم"}</button>${p?`<b>${ar(p.score)} من ${ar(p.of)}</b>`:""}</div></div>`;});
+  const tot=examTotal("b1");
+  h+=`<div class="card"><h3>الإجمالي</h3><div class="big">${ar(tot.got)} من ${ar(tot.of||20)}</div><div class="mut">الدرجة بتتجمع من الأقسام اللي خلصتها بس.</div></div></main>`;
+  app.innerHTML=h;
+}
 function viewExamPart(k,which){
   setNav("#/me");
-  const EX=(which==="a2")?EXAM2:EXAM;
-  const back=(which==="a2")?"#/exam2":"#/exam";
-  const lvl=(which==="a2")?"A2":"A1";
+  const EX=(which==="a2")?EXAM2:(which==="b1"?EXAM3:EXAM);
+  const back=(which==="a2")?"#/exam2":(which==="b1"?"#/exam3":"#/exam");
+  const lvl=(which==="a2")?"A2":(which==="b1"?"B1":"A1");
   if(k==="horen"||k==="lesen"){
     const items=EX[k], title=k==="horen"?"امتحان "+lvl+" · سماع":"امتحان "+lvl+" · قراءة";
     let i=0,right=0;
@@ -3962,7 +4187,7 @@ function viewExamPart(k,which){
         if(n===it.a){right++;b.style.background="#d6f5d6";}
         else{b.style.background="#ffd9d9";document.querySelectorAll(".opt").forEach(x=>{if(+x.dataset.n===it.a)x.style.background="#d6f5d6"})}
         document.querySelectorAll(".opt").forEach(x=>x.disabled=true);
-        setTimeout(()=>{i++;draw()},n===it.a?450:1200);
+        setTimeout(()=>{ if(location.hash.indexOf("#/exam")!==0) return; i++;draw(); },n===it.a?450:1200);
       });
     };
     draw();return;
