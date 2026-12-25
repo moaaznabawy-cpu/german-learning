@@ -3150,7 +3150,7 @@ const UNITS = [
   {s:"___ ich gefrühstückt hatte, ging ich zur Arbeit.",a:"Nachdem",o:["Nachdem","Dass","Ob","Damit"]},
   {s:"Nachdem es aufgehört ___, gingen wir raus.",a:"hatte",o:["hatte","war","ist","wird"]},
   {s:"Nachdem wir das Haus ___ hatten, zogen wir ein.",a:"gekauft",o:["gekauft","kaufen","kauft","kaufte"]},
-  {s:"Ich ___ die Tür abgeschlossen, bevor ich schlafen ging.",a:"hatte",o:["hatte","habe","bin","wurde"]}
+  {s:"Nachdem ich die Tür abgeschlossen ___, ging ich schlafen.",a:"hatte",o:["hatte","habe","hat","wurde"]}
  ],
  tiles:[["Ich hatte vorher schon gegessen","كنت أكلت قبل كده"],["Er war früher angekommen","هو كان وصل قبل كده"],["Sie hatte die Prüfung bestanden","هي كانت نجحت في الامتحان"],["Danach ging ich sofort nach Hause","وبعدها رجعت البيت على طول"]],
  qs:[
@@ -3182,12 +3182,12 @@ const UNITS = [
  phrases:[["Wenn ich das gewusst hätte, wäre ich gekommen.","لو كنت عرفت كده، كنت جيت."],["Ich hätte mehr lernen sollen.","كان المفروض أذاكر أكتر."],["Wir wären früher gekommen, wenn wir Zeit gehabt hätten.","كنا هنستعجل لو كان عندنا وقت."],["Das hätte ich nicht gemacht.","أنا ما كنتش هعمل كده."],["Es wäre schön gewesen, dich zu sehen.","كان هيبقى حلو أشوفك."],["Wenn du mich gefragt hättest, hätte ich dir geholfen.","لو كنت سألتني، كنت ساعدتك."]],
  gaps:[
   {s:"Wenn ich das ___ hätte, wäre ich gekommen.",a:"gewusst",o:["gewusst","wissen","weiß","wusste"]},
-  {s:"Ich ___ besser aufpassen sollen.",a:"hätte",o:["hätte","hatte","habe","würde"]},
+  {s:"Wenn ich du wäre, ___ ich besser aufpassen sollen.",a:"hätte",o:["hätte","hatte","habe","würde"]},
   {s:"Wir wären früher gekommen, wenn wir Zeit ___ hätten.",a:"gehabt",o:["gehabt","haben","hat","hatte"]},
   {s:"Ohne deine Hilfe ___ ich das nicht geschafft.",a:"hätte",o:["hätte","hatte","habe","würde"]},
-  {s:"Das ___ ich nicht gemacht.",a:"hätte",o:["hätte","hatte","habe","werde"]},
+  {s:"Wenn du mich vorher gefragt hättest, ___ ich das nicht gemacht.",a:"hätte",o:["hätte","hatte","habe","werde"]},
   {s:"Wenn du mich gefragt ___, hätte ich dir geholfen.",a:"hättest",o:["hättest","hast","hattest","würdest"]},
-  {s:"Es ___ schön gewesen, dich zu sehen.",a:"wäre",o:["wäre","war","ist","wird"]}
+  {s:"Der Abend ___ schöner gewesen, wenn wir mehr Zeit gehabt hätten.",a:"wäre",o:["wäre","war","ist","wird"]}
  ],
  tiles:[["Ich hätte mehr lernen sollen","كان المفروض أذاكر أكتر"],["Das hätte ich nicht gemacht","ما كنتش هعمل كده"],["Wir wären früher gekommen","كنا جينا بدري"],["Es wäre schön gewesen","كان هيبقى حلو"]],
  qs:[
@@ -3642,7 +3642,7 @@ function viewHome(){
     const st=S.units[u.id]||{}; const done=st.done;
     h+=`<button class="unit ${done?"done":""}" onclick="location.hash='#/unit/${u.id}'"><span class="n">${done?"✓":ar(i+1)}</span><span class="t">${ttl(u.t)}<div class="s"><span class="de">${esc(u.de)}</span>${S.known[u.id]&&!done?" · عرفتها في الاختبار":""}${st.best!=null?" · أحسن نتيجة "+ar(st.best)+"%":""}</div></span></button>`;
   });
-  h+=`<div class="card mut" style="margin-top:14px">النسخة ٥٩ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
+  h+=`<div class="card mut" style="margin-top:14px">النسخة ٦٠ فيها المستويات A0 وA1 وA2 وB1: الجمل التابعة، الماضي البسيط للأفعال المساعدة، جمل الوصل، السفر، ومحادثات أطول. هنزود كلمات ومحادثات أكتر في النسخة الجاية.</div></main>`;
   app.innerHTML=h; updRing($("#ring"));
 }
 
@@ -3906,7 +3906,7 @@ function viewMe(){
   <input id="impfile" type="file" accept="application/json,.json" style="display:none">
   <textarea id="rs" placeholder="أو الصق النص هنا للاستعادة"></textarea><button class="btn alt" id="imp">استعادة</button>
   <button class="btn alt" id="rst" style="color:#c0392b;border-color:#c0392b">مسح كل التقدم</button></div>
-  <div class="card mut">النسخة ٥٩ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
+  <div class="card mut">النسخة ٦٠ · الشرح بالعربي المصري، والمحتوى الألماني بالألماني القياسي (Hochdeutsch). المحتوى مكتوب أصلي ومش من كتاب أو امتحان رسمي.</div></main>`;
   $("#nmsave").onclick=()=>{const v=($("#nm").value||"").trim().slice(0,24);S.name=v||"Alex";save();toast("تم حفظ الاسم");viewMe()};
   $("#imp").onclick=()=>{try{const o=JSON.parse($("#rs").value);S=Object.assign(blank(),o);save();toast("تمت الاستعادة");location.hash="#/"}catch(e){toast("النص مش صحيح")}};
   $("#expfile").onclick=()=>{
